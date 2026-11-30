@@ -64,6 +64,8 @@ their earlier ones. Players' contributions are then combined:
   character, day or gear.
 - **Readings stay apart** in `rank_scan`: only identical readings merge, so no player's reading
   replaces another's.
+- **Prerequisites are intersected** in `quest_prerequisites`: a quest keeps only the quests every
+  character seen accepting it had done first, so one character without a quest drops it from the list.
 - **Every record says how many players' files it came from** (`sources`).
 
 Positions are `{instance, uiMap, mapX, mapY, worldX, worldY}`: `mapX`/`mapY` are 0-1 across the
@@ -120,6 +122,13 @@ of that class saw.
 - `approached[objectId]`, objects players walked up to without opening (herbs, veins, mailboxes):
   `name`, `times`, `positions`, `sources`. An object ID is a kind of object, so every Copper Vein
   shares one, and its positions are everywhere it grows.
+- `hidden[questId]`, quests turned in or offered at an NPC inside a dungeon or other instance, where the
+  game hides every NPC's identity from add-ons, so EG Link can't file them under `npcs` and counts them
+  by instance instead: `takes` (the quest was turned in there) and `offers` (it was offered there), each
+  `[instanceId]` with the visits, added over sources, and `sources`. The instance ID is the instance's
+  map ID, as the game gives it inside (389 Ragefire Chasm, 48 Blackfathom Deeps). A visit counts a quest
+  at most once a minute in each list. Recorded by EG Link 0.2.22 and later and uploaded by the app 0.18.4
+  and later, so builds before 1.60.1.71139 have an empty `hidden`.
 
 ## flights
 
@@ -496,7 +505,8 @@ answer for that one reading, never a fit across readings:
 | `armorEffectivenessFits` | `1` when every damage reduction the reading's armor tooltip gives (`C_PaperDollInfo.GetArmorEffectiveness`, for attackers from the character's effective level to 3 levels above it) is within 0.0001 of armor / (armor + 400 + 85 x attacker level), else `0` | 1 or 0 |
 
 From two readings of one character at one level and form, with the same talents and auras (for
-`formAttackPowerPerAgility`, the same talents and gear) and different totals of the stat (one count per pair):
+`formAttackPowerPerAgility` and `blockValuePerStrength`, the same talents and gear) and different totals of
+the stat (one count per pair):
 
 | Fact | What it is | Unit |
 |---|---|---|
@@ -505,6 +515,7 @@ From two readings of one character at one level and form, with the same talents 
 | `regenPerSpirit` | the same for mana regen (the game's regen while not casting) and spirit | mana per second per point |
 | `rangedAttackPowerPerAgility` | the same for ranged attack power and agility | attack power per point |
 | `formAttackPowerPerAgility` | the same for agility and the attack power the game's stat conversions leave out: what the form itself gives per point of agility (Cat Form's 1; 0 out of forms). Readings may differ in auras, so a reading whose agility a negative modifier lowers doesn't pair, and a pair whose attack power falls as agility rises doesn't count. A flat attack power bonus on the reading with more agility still skews it | attack power per point |
+| `blockValuePerStrength` | the same for the shield's block value (`GetShieldBlock`) and strength, from readings that both have a block chance above 0 (a shield worn) | block value per point |
 
 From one reading and the form's agreed rate (one count per reading). The agreed rate is the value of
 the pair fact above most pairs in that form gave (on a tie, the smallest); a form with no pair of its
@@ -524,6 +535,51 @@ stat totals 0 or less (a sheet read before the game had loaded the character, ev
 reading can't give (no mana, no ranged attack power, no Defense value, an unsettled weapon skill, a pane
 call EG Link didn't record before 0.2.38) is left out of it, so a one-reading fact's counts can add up
 to fewer than `readings`.
+
+## quest_prerequisites
+
+The quests a quest needs done first, which the server checks and never tells the client (Hamuul
+Runetotem's quest 1489 needs Altered Beings, 880), learned from the order in which players' characters
+did and accepted quests (EG Link 0.2.44 and later, uploaded by the app 0.18.0 and later). Only counts and
+quest IDs are published: never a character, its quest log or a day.
+
+- `quests[questId]`: `characters` (how many characters were seen accepting it), `members` (how many
+  Efficient Games members those characters belong to) and `before`, the quests every one of those
+  characters had done before accepting it, in ascending order, perhaps empty.
+
+A quest is listed once characters of at least 2 members have accepted it. `before` is everything those
+characters all had done, so it holds the quest's real prerequisites and, while few characters are seen,
+quests they happened to share (their starting zone's, say); it shrinks as more characters are seen. A
+quest the game first reported done at the moment the character accepted this one counts as done before.
+The same character in two saved files counts twice in `characters`, and once in `members`.
+
+## probes
+
+Counts from probes: temporary tests EG Link runs to answer a question about the game that players'
+normal play can (EG Link 0.2.40 and later, uploaded by the app 0.17.0 and later). A probe keeps counts
+only, under keys that name no character, creature, time or free text. Each new probe is described here
+before or with the EG Link release that starts it. When a release ends one, the builds already published
+keep its counts.
+
+- `probes[probe]`: `keys[key]`, each key's count added over sources, `sources`, and `collectedOn`
+  (`first` and `last`, the days of the uploads it came from).
+
+The probes so far:
+
+- `groupChecks` (since 0.2.40; 0.2.39 kept it but never uploaded it): why corpses looted in a group read
+  empty (`loot`'s `empty` under a `|group` key), and whether a group member can loot their own quest
+  item from a corpse the loot method gave someone else. One count per creature that died while the
+  character was in a group and wasn't tapped by another, keyed `<method>|<read>|<first>|<after>`:
+  - `method`: the group's loot method at the death, the game's name for it: `Freeforall`,
+    `Roundrobin`, `Masterlooter`, `Group`, `Needbeforegreed` or `Personal`; a number for one the game's
+    list lacks, `unknown` when the game didn't say.
+  - `read`: whether the game said a second after the death that the character could loot the corpse:
+    `yes`, `no` or `unknown`.
+  - `first`: who had opened the corpse before that: `other` (another group member running EG Link),
+    `self` or `none`.
+  - `after`: what the character's first loot window on the corpse held: `quest` (quest items only, no
+    coin), `more` (coin, a currency or any other item) or `none` (no window within 120 seconds of the
+    death, or before a logout or reload).
 
 ## texts.&lt;locale&gt;
 

@@ -8,7 +8,7 @@ map.
 ## Datasets
 
 Each client build gets a folder, `data/<product>/<clientBuild>/`, holding what players recorded on
-that build. The last five datasets come from the game's caches of the server's answers, one file per
+that build. The last six datasets come from the game's caches of the server's answers, one file per
 client language (`quests.enUS.json`):
 
 | Dataset | What it holds |
@@ -34,6 +34,8 @@ client language (`quests.enUS.json`):
 | `barber` | What a barber offers each race, sex and class: its categories, options and choices, with their order and colour swatches |
 | `hunter_pets` | Beasts hunters tamed or cast Beast Lore on: the pet's family, levels, abilities, swing time, diet and training points; and Beast Training's cost per pet ability |
 | `character_stats` | What players' own character sheets say about each race, class, level and form: base stats, base dodge, parry and crit, base health, mana and regen, and the game's stat conversions |
+| `quest_prerequisites` | The quests every character seen accepting a quest had done first, which holds the quests the server requires before it |
+| `probes` | Counts from temporary tests EG Link runs to answer a question about the game, such as why corpses looted in a group read empty |
 | `quests.<locale>` | Every quest as the server describes it: text, levels, objectives, rewards |
 | `creature_details.<locale>` | Every creature's name, title, type, family, rank, models and quest drops |
 | `object_details.<locale>` | Every game object's name, type, model, size and quest drops |
