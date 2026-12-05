@@ -1,32 +1,32 @@
 {
  "levelCap": {
   "maxLevelForLatestExpansion": {
-   "60": 10
+   "60": 11
   },
   "maxLevelForPlayerExpansion": {
-   "60": 10
+   "60": 11
   },
   "maxPlayerLevel": {
-   "60": 10
+   "60": 11
   }
  },
  "meta": {
   "attribution": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
   "clientBuild": "1.60.1.71139",
   "collectedOn": {
-   "first": "2026-12-02",
-   "last": "2026-12-04"
+   "first": "2026-12-03",
+   "last": "2026-12-05"
   },
   "dataset": "game_rules",
   "license": "CC BY 4.0",
   "product": "wowf",
   "schemaVersion": 1,
-  "sources": 10
+  "sources": 11
  },
  "professionCaps": {
   "129": {
    "1": {
-    "75": 5
+    "75": 6
    },
    "2": {
     "150": 2
@@ -41,6 +41,9 @@
   "164": {
    "2": {
     "150": 2
+   },
+   "3": {
+    "225": 1
    },
    "4": {
     "300": 1
@@ -96,7 +99,7 @@
     "225": 3
    },
    "4": {
-    "300": 3
+    "300": 4
    }
   },
   "186": {
@@ -110,7 +113,7 @@
     "225": 1
    },
    "4": {
-    "300": 1
+    "300": 2
    }
   },
   "197": {
@@ -151,7 +154,7 @@
   },
   "356": {
    "1": {
-    "75": 3
+    "75": 4
    },
    "2": {
     "150": 2
@@ -458,7 +461,7 @@
     "2": 2
    },
    "14": {
-    "2": 1
+    "2": 2
    },
    "15": {
     "3": 2
@@ -487,13 +490,16 @@
     "2": 2
    },
    "14": {
-    "2": 2
+    "2": 3
    },
    "15": {
     "2": 2
    },
    "16": {
     "3": 2
+   },
+   "20": {
+    "4": 1
    }
   },
   "14": {
@@ -523,6 +529,9 @@
    },
    "18": {
     "3": 1
+   },
+   "20": {
+    "4": 1
    }
   },
   "15": {
@@ -1617,37 +1626,55 @@
     "0": 2
    },
    "42": {
-    "0": 2
+    "0": 3
+   },
+   "43": {
+    "1": 1
+   },
+   "44": {
+    "1": 1
    },
    "45": {
-    "1": 2
+    "1": 3
+   },
+   "46": {
+    "1": 1
    },
    "47": {
-    "1": 2
+    "1": 3
    },
    "48": {
-    "1": 2
+    "1": 3
    },
    "49": {
-    "1": 2
+    "1": 3
    },
    "50": {
-    "1": 2
+    "1": 3
    },
    "51": {
     "2": 2
    },
    "52": {
-    "2": 2
+    "2": 3
    },
    "53": {
-    "2": 2
+    "2": 3
    },
    "54": {
-    "2": 2
+    "2": 3
    },
    "55": {
-    "2": 2
+    "2": 3
+   },
+   "56": {
+    "3": 1
+   },
+   "58": {
+    "4": 1
+   },
+   "59": {
+    "4": 1
    },
    "60": {
     "4": 1
@@ -1984,38 +2011,50 @@
    }
   },
   "60": {
+   "36": {
+    "0": 1
+   },
+   "40": {
+    "0": 1
+   },
+   "41": {
+    "0": 1
+   },
    "45": {
     "0": 1
    },
+   "46": {
+    "0": 1
+   },
    "50": {
-    "1": 1
+    "1": 2
    },
    "52": {
-    "1": 2
+    "1": 3
    },
    "53": {
     "1": 1
    },
    "54": {
-    "1": 2
+    "1": 3
    },
    "55": {
-    "1": 2
+    "1": 3
    },
    "56": {
-    "1": 2
+    "1": 3
    },
    "57": {
-    "1": 2
+    "1": 3
    },
    "58": {
-    "2": 2
+    "2": 3
    },
    "59": {
-    "2": 1
+    "2": 2
    },
    "60": {
-    "2": 2
+    "2": 3
    }
   }
  },
@@ -2041,11 +2080,11 @@
        "isAccountUnlock": false,
        "name": "1 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 750
     },
     "2": {
@@ -2065,11 +2104,11 @@
        "isAccountUnlock": false,
        "name": "2 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 1650
     },
     "3": {
@@ -2089,11 +2128,11 @@
        "isAccountUnlock": false,
        "name": "3 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 2700
     },
     "4": {
@@ -2113,11 +2152,11 @@
        "isAccountUnlock": false,
        "name": "4 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 3900
     },
     "5": {
@@ -2137,11 +2176,11 @@
        "isAccountUnlock": false,
        "name": "5 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 5250
     },
     "6": {
@@ -2161,11 +2200,11 @@
        "isAccountUnlock": false,
        "name": "6 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 6750
     },
     "7": {
@@ -2185,11 +2224,11 @@
        "isAccountUnlock": false,
        "name": "7 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 8400
     },
     "8": {
@@ -2209,7 +2248,7 @@
        "isAccountUnlock": false,
        "name": "8 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       },
       {
@@ -2227,11 +2266,11 @@
        "isAccountUnlock": false,
        "name": "8 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 10200
     },
     "9": {
@@ -2251,11 +2290,11 @@
        "isAccountUnlock": false,
        "name": "9 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 12150
     },
     "10": {
@@ -2275,11 +2314,11 @@
        "isAccountUnlock": false,
        "name": "10 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 14250
     },
     "11": {
@@ -2308,11 +2347,11 @@
        "isAccountUnlock": false,
        "name": "11 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 16600
     },
     "12": {
@@ -2332,7 +2371,7 @@
        "isAccountUnlock": false,
        "name": "12 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       },
       {
@@ -2350,11 +2389,11 @@
        "isAccountUnlock": false,
        "name": "12 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 19100
     },
     "13": {
@@ -2374,7 +2413,7 @@
        "isAccountUnlock": false,
        "name": "13 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       },
       {
@@ -2392,11 +2431,11 @@
        "isAccountUnlock": false,
        "name": "13 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 21750
     },
     "14": {
@@ -2416,18 +2455,18 @@
        "isAccountUnlock": false,
        "name": "14 등급 보상",
        "renownRewardID": 0,
-       "sources": 1,
+       "sources": 2,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 24750
     }
    },
    "maxLevel": 14,
-   "name": "PvP Rank Points",
+   "name": "플레이어 간 전투 등급 점수",
    "renownLevelThreshold": 750,
-   "sources": 10
+   "sources": 11
   },
   "2802": {
    "expansionID": 0,
@@ -2436,75 +2475,75 @@
     "15": {
      "rewards": [
       {
-       "description": "Join a shootout with your air rifle. You and other players with this rifle can Stun each other. Even keeps score!|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+       "description": "공기총으로 총격전에 참여할 수 있도록 합니다. 자신을 비롯해 공기총을 가진 플레이어는 서로를 기절시킬 수 있습니다. 심지어 점수도 기록됩니다!|n|n|cFFFFFFFF보상을 획득하려면 톱니항에 있는 여관주인 와일리를 찾아가야 합니다.|R",
        "icon": 135614,
        "isAccountUnlock": false,
        "itemID": 276236,
        "renownRewardID": 0,
        "rewardType": 1,
-       "sources": 10,
+       "sources": 11,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 15
     },
     "25": {
      "rewards": [
       {
-       "description": "Summons a tiny spectral bear cub as your companion.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+       "description": "작은 새끼 유령 곰 친구를 소환합니다.|n|n|cFFFFFFFF보상을 획득하려면 톱니항에 있는 여관주인 와일리를 찾아가야 합니다.|R",
        "icon": 294471,
        "isAccountUnlock": false,
        "itemID": 277714,
        "name": "Spectral Bear Cub",
        "renownRewardID": 0,
        "rewardType": 1,
-       "sources": 10,
+       "sources": 11,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 25
     },
     "40": {
      "rewards": [
       {
-       "description": "Show your dedication with this spectral bear-themed tabard.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+       "description": "테마 휘장으로 유령 곰을 향한 헌신을 드러냅니다.|n|n|cFFFFFFFF보상을 획득하려면 톱니항에 있는 여관주인 와일리를 찾아가야 합니다.|R",
        "icon": 7941423,
        "isAccountUnlock": false,
        "itemID": 277717,
        "name": "Spectral Bear Tabard",
        "renownRewardID": 0,
        "rewardType": 1,
-       "sources": 10,
+       "sources": 11,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 40
     },
     "55": {
      "rewards": [
       {
-       "description": "Summons and dismisses an Epic rideable spectral bear mount that moves at 100% increased speed.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+       "description": "영웅 등급의 유령 곰 탈것에 올라타거나 내립니다. 탑승 시 이동 속도가 100%만큼 증가합니다.|n|n|cFFFFFFFF보상을 획득하려면 톱니항에 있는 여관주인 와일리를 찾아가야 합니다.|R",
        "icon": 3753812,
        "isAccountUnlock": false,
        "itemID": 277718,
        "name": "Reins of the Spectral Bear",
        "renownRewardID": 0,
        "rewardType": 1,
-       "sources": 10,
+       "sources": 11,
        "uiOrder": 0
       }
      ],
-     "sources": 10,
+     "sources": 11,
      "totalReputation": 55
     }
    },
    "maxLevel": 90,
-   "name": "Legacy Track",
+   "name": "유산 경로",
    "renownLevelThreshold": 1,
-   "sources": 10
+   "sources": 11
   }
  },
  "rewardSpells": {
@@ -2598,6 +2637,17 @@
   },
   "5307": {
    "17039": {
+    "genericUnlock": false,
+    "hideSpellLearnText": false,
+    "isBoostSpell": false,
+    "isSpellLearned": false,
+    "isTradeskill": false,
+    "sources": 1,
+    "type": 3
+   }
+  },
+  "5658": {
+   "2652": {
     "genericUnlock": false,
     "hideSpellLearnText": false,
     "isBoostSpell": false,
@@ -2833,7 +2883,7 @@
  },
  "standings": {
   "1": {
-   "-42000..-6000": 4
+   "-42000..-6000": 5
   },
   "2": {
    "-6000..-3000": 1
@@ -2842,13 +2892,13 @@
    "-3000..0": 2
   },
   "4": {
-   "0..3000": 8
+   "0..3000": 9
   },
   "5": {
-   "3000..9000": 10
+   "3000..9000": 11
   },
   "6": {
-   "9000..21000": 6
+   "9000..21000": 7
   },
   "7": {
    "21000..42000": 1
@@ -3074,7 +3124,7 @@
    }
   },
   "18960": {
-   "count": 15,
+   "count": 16,
    "positions": [
     {
      "instance": 1,
@@ -3097,7 +3147,7 @@
    "subZones": {
     "enUS": {
      "Ironband's Compound": 1,
-     "Nighthaven": 9,
+     "Nighthaven": 10,
      "Sentinel Hill": 1,
      "Stonard": 1,
      "The Bulwark": 1,
@@ -3109,7 +3159,7 @@
     "enUS": {
      "Dun Morogh": 1,
      "Ironforge": 2,
-     "Moonglade": 9,
+     "Moonglade": 10,
      "Swamp of Sorrows": 1,
      "Tirisfal Glades": 1,
      "Westfall": 1
@@ -3239,7 +3289,7 @@
    "5": 2
   },
   "53": {
-   "5": 2
+   "5": 3
   },
   "54": {
    "5": 2
@@ -3260,7 +3310,7 @@
    "5": 2
   },
   "60": {
-   "5": 2
+   "5": 3
   }
  }
 }

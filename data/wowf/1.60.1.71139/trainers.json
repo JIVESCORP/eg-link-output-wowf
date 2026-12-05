@@ -3,14 +3,14 @@
   "attribution": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
   "clientBuild": "1.60.1.71139",
   "collectedOn": {
-   "first": "2026-12-02",
-   "last": "2026-12-04"
+   "first": "2026-12-03",
+   "last": "2026-12-05"
   },
   "dataset": "trainers",
   "license": "CC BY 4.0",
   "product": "wowf",
   "schemaVersion": 1,
-  "sources": 10
+  "sources": 11
  },
  "trainers": {
   "328": {
@@ -10680,7 +10680,7 @@
    "trainerType": 0
   },
   "2704": {
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-04",
    "name": "Hanashi",
    "positions": [
     {
@@ -10700,13 +10700,14 @@
       }
      },
      "costs": {
-      "5": 1000
+      "5": 1000,
+      "6": 900
      },
      "icon": 132392,
      "level": 0,
      "name": "One-Handed Axes",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 196
     },
     "197": {
@@ -10716,13 +10717,14 @@
       }
      },
      "costs": {
-      "5": 1000
+      "5": 1000,
+      "6": 900
      },
      "icon": 132395,
      "level": 0,
      "name": "Two-Handed Axes",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 197
     },
     "227": {
@@ -10732,13 +10734,14 @@
       }
      },
      "costs": {
-      "5": 1000
+      "5": 1000,
+      "6": 900
      },
      "icon": 135145,
      "level": 0,
      "name": "Staves",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 227
     },
     "264": {
@@ -10748,13 +10751,14 @@
       }
      },
      "costs": {
-      "5": 1000
+      "5": 1000,
+      "6": 900
      },
      "icon": 135493,
      "level": 0,
      "name": "Bows",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 264
     },
     "2567": {
@@ -10764,17 +10768,18 @@
       }
      },
      "costs": {
-      "5": 1000
+      "5": 1000,
+      "6": 900
      },
      "icon": 135426,
      "level": 0,
      "name": "Thrown",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 2567
     }
    },
-   "sources": 2,
+   "sources": 3,
    "tradeskill": false,
    "trainerType": 0
   },
@@ -12403,11 +12408,11 @@
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.765,
-     "mapY": 0.2764,
+     "mapX": 0.7641,
+     "mapY": 0.2787,
      "uiMap": 1456,
-     "worldX": -1042.3,
-     "worldY": -281.8
+     "worldX": -1044,
+     "worldY": -280.8
     }
    ],
    "services": {
@@ -15075,6 +15080,2688 @@
      "level": 0,
      "name": "Ferocious Bite",
      "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1328618
+    },
+    "1328829": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 5400
+     },
+     "icon": 366937,
+     "level": 0,
+     "name": "Poised",
+     "rankText": "Passive",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1328829
+    }
+   },
+   "sources": 1,
+   "tradeskill": false,
+   "trainerType": 0
+  },
+  "3034": {
+   "lastSeen": "2026-12-04",
+   "name": "Sheal Runetotem",
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.7738,
+     "mapY": 0.2732,
+     "uiMap": 1456,
+     "worldX": -1040.1,
+     "worldY": -291
+    }
+   ],
+   "services": {
+    "99": {
+     "abilities": [
+      "Bear Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 270
+     },
+     "icon": 132121,
+     "level": 0,
+     "name": "Demoralizing Roar",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 99
+    },
+    "339": {
+     "costs": {
+      "6": 180
+     },
+     "icon": 136100,
+     "level": 0,
+     "name": "Entangling Roots",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 339
+    },
+    "467": {
+     "costs": {
+      "6": 90
+     },
+     "icon": 136104,
+     "level": 0,
+     "name": "Thorns",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 467
+    },
+    "740": {
+     "costs": {
+      "6": 4140
+     },
+     "icon": 136107,
+     "level": 0,
+     "name": "Tranquility",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 740
+    },
+    "769": {
+     "abilities": [
+      "Swipe"
+     ],
+     "costs": {
+      "6": 6300
+     },
+     "icon": 134296,
+     "level": 0,
+     "name": "Swipe",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 769
+    },
+    "770": {
+     "costs": {
+      "6": 1350
+     },
+     "icon": 136033,
+     "level": 0,
+     "name": "Faerie Fire",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 770
+    },
+    "774": {
+     "costs": {
+      "6": 90
+     },
+     "icon": 136081,
+     "level": 0,
+     "name": "Rejuvenation",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 774
+    },
+    "778": {
+     "abilities": [
+      "Faerie Fire (Rank 1)"
+     ],
+     "costs": {
+      "6": 4140
+     },
+     "icon": 136033,
+     "level": 0,
+     "name": "Faerie Fire",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 778
+    },
+    "779": {
+     "abilities": [
+      "Bear Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 1260
+     },
+     "icon": 134296,
+     "level": 0,
+     "name": "Swipe",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 779
+    },
+    "780": {
+     "abilities": [
+      "Swipe"
+     ],
+     "costs": {
+      "6": 3870
+     },
+     "icon": 134296,
+     "level": 0,
+     "name": "Swipe",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 780
+    },
+    "782": {
+     "abilities": [
+      "Thorns (Rank 1)"
+     ],
+     "costs": {
+      "6": 810
+     },
+     "icon": 136104,
+     "level": 0,
+     "name": "Thorns",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 782
+    },
+    "783": {
+     "costs": {
+      "6": 4140
+     },
+     "icon": 132144,
+     "level": 0,
+     "name": "Travel Form",
+     "rankText": "Shapeshift",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 783
+    },
+    "1058": {
+     "abilities": [
+      "Rejuvenation (Rank 1)"
+     ],
+     "costs": {
+      "6": 270
+     },
+     "icon": 136081,
+     "level": 0,
+     "name": "Rejuvenation",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1058
+    },
+    "1062": {
+     "abilities": [
+      "Entangling Roots (Rank 1)"
+     ],
+     "costs": {
+      "6": 1350
+     },
+     "icon": 136100,
+     "level": 0,
+     "name": "Entangling Roots",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1062
+    },
+    "1075": {
+     "abilities": [
+      "Thorns (Rank 2)"
+     ],
+     "costs": {
+      "6": 3870
+     },
+     "icon": 136104,
+     "level": 0,
+     "name": "Thorns",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1075
+    },
+    "1126": {
+     "costs": {
+      "6": 9
+     },
+     "icon": 136078,
+     "level": 0,
+     "name": "Mark of the Wild",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1126
+    },
+    "1430": {
+     "abilities": [
+      "Rejuvenation (Rank 2)"
+     ],
+     "costs": {
+      "6": 1260
+     },
+     "icon": 136081,
+     "level": 0,
+     "name": "Rejuvenation",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1430
+    },
+    "1735": {
+     "abilities": [
+      "Demoralizing Roar"
+     ],
+     "costs": {
+      "6": 2160
+     },
+     "icon": 132121,
+     "level": 0,
+     "name": "Demoralizing Roar",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1735
+    },
+    "1822": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 3870
+     },
+     "icon": 132122,
+     "level": 0,
+     "name": "Rake",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1822
+    },
+    "1823": {
+     "abilities": [
+      "Rake"
+     ],
+     "costs": {
+      "6": 6300
+     },
+     "icon": 132122,
+     "level": 0,
+     "name": "Rake",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1823
+    },
+    "1824": {
+     "abilities": [
+      "Rake"
+     ],
+     "costs": {
+      "6": 12600
+     },
+     "icon": 132122,
+     "level": 0,
+     "name": "Rake",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1824
+    },
+    "1850": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 3960
+     },
+     "icon": 132120,
+     "level": 0,
+     "name": "Dash",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1850
+    },
+    "2090": {
+     "abilities": [
+      "Rejuvenation (Rank 3)"
+     ],
+     "costs": {
+      "6": 2970
+     },
+     "icon": 136081,
+     "level": 0,
+     "name": "Rejuvenation",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 2090
+    },
+    "2091": {
+     "abilities": [
+      "Rejuvenation (Rank 4)"
+     ],
+     "costs": {
+      "6": 4050
+     },
+     "icon": 136081,
+     "level": 0,
+     "name": "Rejuvenation",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 2091
+    },
+    "2637": {
+     "costs": {
+      "6": 1350
+     },
+     "icon": 136090,
+     "level": 0,
+     "name": "Hibernate",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 2637
+    },
+    "2782": {
+     "costs": {
+      "6": 3870
+     },
+     "icon": 135952,
+     "level": 0,
+     "name": "Remove Curse",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 2782
+    },
+    "2893": {
+     "costs": {
+      "6": 3960
+     },
+     "icon": 136068,
+     "level": 0,
+     "name": "Abolish Poison",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 2893
+    },
+    "2908": {
+     "costs": {
+      "6": 2970
+     },
+     "icon": 132163,
+     "level": 0,
+     "name": "Soothe Animal",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 2908
+    },
+    "2912": {
+     "costs": {
+      "6": 2160
+     },
+     "icon": 135753,
+     "level": 0,
+     "name": "Starfire",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 2912
+    },
+    "3029": {
+     "abilities": [
+      "Claw (Rank 1)"
+     ],
+     "costs": {
+      "6": 4050
+     },
+     "icon": 132140,
+     "level": 0,
+     "name": "Claw",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 3029
+    },
+    "3627": {
+     "abilities": [
+      "Rejuvenation (Rank 5)"
+     ],
+     "costs": {
+      "6": 6300
+     },
+     "icon": 136081,
+     "level": 0,
+     "name": "Rejuvenation",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 3627
+    },
+    "5177": {
+     "abilities": [
+      "Wrath (Rank 1)"
+     ],
+     "costs": {
+      "6": 90
+     },
+     "icon": 136006,
+     "level": 0,
+     "name": "Wrath",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5177
+    },
+    "5178": {
+     "abilities": [
+      "Wrath (Rank 2)"
+     ],
+     "costs": {
+      "6": 810
+     },
+     "icon": 136006,
+     "level": 0,
+     "name": "Wrath",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5178
+    },
+    "5179": {
+     "abilities": [
+      "Wrath (Rank 3)"
+     ],
+     "costs": {
+      "6": 2970
+     },
+     "icon": 136006,
+     "level": 0,
+     "name": "Wrath",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5179
+    },
+    "5180": {
+     "abilities": [
+      "Wrath (Rank 4)"
+     ],
+     "costs": {
+      "6": 4140
+     },
+     "icon": 136006,
+     "level": 0,
+     "name": "Wrath",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5180
+    },
+    "5186": {
+     "abilities": [
+      "Healing Touch (Rank 1)"
+     ],
+     "costs": {
+      "6": 180
+     },
+     "icon": 136041,
+     "level": 0,
+     "name": "Healing Touch",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5186
+    },
+    "5187": {
+     "abilities": [
+      "Healing Touch (Rank 2)"
+     ],
+     "costs": {
+      "6": 810
+     },
+     "icon": 136041,
+     "level": 0,
+     "name": "Healing Touch",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5187
+    },
+    "5188": {
+     "abilities": [
+      "Healing Touch (Rank 3)"
+     ],
+     "costs": {
+      "6": 2160
+     },
+     "icon": 136041,
+     "level": 0,
+     "name": "Healing Touch",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5188
+    },
+    "5189": {
+     "abilities": [
+      "Healing Touch (Rank 4)"
+     ],
+     "costs": {
+      "6": 3960
+     },
+     "icon": 136041,
+     "level": 0,
+     "name": "Healing Touch",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5189
+    },
+    "5195": {
+     "abilities": [
+      "Entangling Roots (Rank 2)"
+     ],
+     "costs": {
+      "6": 4050
+     },
+     "icon": 136100,
+     "level": 0,
+     "name": "Entangling Roots",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5195
+    },
+    "5196": {
+     "abilities": [
+      "Entangling Roots (Rank 3)"
+     ],
+     "costs": {
+      "6": 8100
+     },
+     "icon": 136100,
+     "level": 0,
+     "name": "Entangling Roots",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5196
+    },
+    "5201": {
+     "abilities": [
+      "Claw (Rank 2)"
+     ],
+     "costs": {
+      "6": 8100
+     },
+     "icon": 132140,
+     "level": 0,
+     "name": "Claw",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5201
+    },
+    "5209": {
+     "abilities": [
+      "Bear Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 4050
+     },
+     "icon": 132117,
+     "level": 0,
+     "name": "Challenging Roar",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5209
+    },
+    "5211": {
+     "abilities": [
+      "Bear Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 810
+     },
+     "icon": 132114,
+     "level": 0,
+     "name": "Bash",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5211
+    },
+    "5221": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 2160
+     },
+     "icon": 136231,
+     "level": 0,
+     "name": "Shred",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5221
+    },
+    "5225": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 5400
+     },
+     "icon": 132328,
+     "level": 0,
+     "name": "Track Humanoids",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5225
+    },
+    "5229": {
+     "abilities": [
+      "Bear Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 720
+     },
+     "icon": 132126,
+     "level": 0,
+     "name": "Enrage",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5229
+    },
+    "5232": {
+     "abilities": [
+      "Mark of the Wild (Rank 1)"
+     ],
+     "costs": {
+      "6": 270
+     },
+     "icon": 136078,
+     "level": 0,
+     "name": "Mark of the Wild",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5232
+    },
+    "5234": {
+     "abilities": [
+      "Mark of the Wild (Rank 3)"
+     ],
+     "costs": {
+      "6": 4140
+     },
+     "icon": 136078,
+     "level": 0,
+     "name": "Mark of the Wild",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5234
+    },
+    "6756": {
+     "abilities": [
+      "Mark of the Wild (Rank 2)"
+     ],
+     "costs": {
+      "6": 2160
+     },
+     "icon": 136078,
+     "level": 0,
+     "name": "Mark of the Wild",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6756
+    },
+    "6778": {
+     "abilities": [
+      "Healing Touch (Rank 5)"
+     ],
+     "costs": {
+      "6": 5400
+     },
+     "icon": 136041,
+     "level": 0,
+     "name": "Healing Touch",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6778
+    },
+    "6780": {
+     "abilities": [
+      "Wrath (Rank 5)"
+     ],
+     "costs": {
+      "6": 8100
+     },
+     "icon": 136006,
+     "level": 0,
+     "name": "Wrath",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6780
+    },
+    "6783": {
+     "abilities": [
+      "Prowl"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 132089,
+     "level": 0,
+     "name": "Prowl",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6783
+    },
+    "6785": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 5400
+     },
+     "icon": 132141,
+     "level": 0,
+     "name": "Ravage",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6785
+    },
+    "6787": {
+     "abilities": [
+      "Ravage (Rank 1)"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 132141,
+     "level": 0,
+     "name": "Ravage",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6787
+    },
+    "6798": {
+     "abilities": [
+      "Bash"
+     ],
+     "costs": {
+      "6": 4140
+     },
+     "icon": 132114,
+     "level": 0,
+     "name": "Bash",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6798
+    },
+    "6800": {
+     "abilities": [
+      "Shred"
+     ],
+     "costs": {
+      "6": 4140
+     },
+     "icon": 136231,
+     "level": 0,
+     "name": "Shred",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6800
+    },
+    "6808": {
+     "abilities": [
+      "Maul"
+     ],
+     "costs": {
+      "6": 1350
+     },
+     "icon": 132136,
+     "level": 0,
+     "name": "Maul",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6808
+    },
+    "6809": {
+     "abilities": [
+      "Maul"
+     ],
+     "costs": {
+      "6": 3960
+     },
+     "icon": 132136,
+     "level": 0,
+     "name": "Maul",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6809
+    },
+    "8903": {
+     "abilities": [
+      "Healing Touch (Rank 6)"
+     ],
+     "costs": {
+      "6": 8100
+     },
+     "icon": 136041,
+     "level": 0,
+     "name": "Healing Touch",
+     "rankText": "Rank 7",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8903
+    },
+    "8905": {
+     "abilities": [
+      "Wrath (Rank 6)"
+     ],
+     "costs": {
+      "6": 14400
+     },
+     "icon": 136006,
+     "level": 0,
+     "name": "Wrath",
+     "rankText": "Rank 7",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8905
+    },
+    "8907": {
+     "abilities": [
+      "Mark of the Wild (Rank 4)"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 136078,
+     "level": 0,
+     "name": "Mark of the Wild",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8907
+    },
+    "8910": {
+     "abilities": [
+      "Rejuvenation (Rank 6)"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 136081,
+     "level": 0,
+     "name": "Rejuvenation",
+     "rankText": "Rank 7",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8910
+    },
+    "8914": {
+     "abilities": [
+      "Thorns (Rank 3)"
+     ],
+     "costs": {
+      "6": 6300
+     },
+     "icon": 136104,
+     "level": 0,
+     "name": "Thorns",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8914
+    },
+    "8918": {
+     "abilities": [
+      "Tranquility (Rank 1)"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 136107,
+     "level": 0,
+     "name": "Tranquility",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8918
+    },
+    "8921": {
+     "costs": {
+      "6": 90
+     },
+     "icon": 136096,
+     "level": 0,
+     "name": "Moonfire",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8921
+    },
+    "8924": {
+     "abilities": [
+      "Moonfire (Rank 1)"
+     ],
+     "costs": {
+      "6": 270
+     },
+     "icon": 136096,
+     "level": 0,
+     "name": "Moonfire",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8924
+    },
+    "8925": {
+     "abilities": [
+      "Moonfire (Rank 2)"
+     ],
+     "costs": {
+      "6": 1260
+     },
+     "icon": 136096,
+     "level": 0,
+     "name": "Moonfire",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8925
+    },
+    "8926": {
+     "abilities": [
+      "Moonfire (Rank 3)"
+     ],
+     "costs": {
+      "6": 2970
+     },
+     "icon": 136096,
+     "level": 0,
+     "name": "Moonfire",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8926
+    },
+    "8927": {
+     "abilities": [
+      "Moonfire (Rank 4)"
+     ],
+     "costs": {
+      "6": 4050
+     },
+     "icon": 136096,
+     "level": 0,
+     "name": "Moonfire",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8927
+    },
+    "8928": {
+     "abilities": [
+      "Moonfire (Rank 5)"
+     ],
+     "costs": {
+      "6": 6300
+     },
+     "icon": 136096,
+     "level": 0,
+     "name": "Moonfire",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8928
+    },
+    "8929": {
+     "abilities": [
+      "Moonfire (Rank 6)"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 136096,
+     "level": 0,
+     "name": "Moonfire",
+     "rankText": "Rank 7",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8929
+    },
+    "8936": {
+     "costs": {
+      "6": 720
+     },
+     "icon": 136085,
+     "level": 0,
+     "name": "Regrowth",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8936
+    },
+    "8938": {
+     "abilities": [
+      "Regrowth (Rank 1)"
+     ],
+     "costs": {
+      "6": 1350
+     },
+     "icon": 136085,
+     "level": 0,
+     "name": "Regrowth",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8938
+    },
+    "8939": {
+     "abilities": [
+      "Regrowth (Rank 2)"
+     ],
+     "costs": {
+      "6": 3870
+     },
+     "icon": 136085,
+     "level": 0,
+     "name": "Regrowth",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8939
+    },
+    "8940": {
+     "abilities": [
+      "Regrowth (Rank 3)"
+     ],
+     "costs": {
+      "6": 4140
+     },
+     "icon": 136085,
+     "level": 0,
+     "name": "Regrowth",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8940
+    },
+    "8941": {
+     "abilities": [
+      "Regrowth (Rank 4)"
+     ],
+     "costs": {
+      "6": 7200
+     },
+     "icon": 136085,
+     "level": 0,
+     "name": "Regrowth",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8941
+    },
+    "8949": {
+     "abilities": [
+      "Starfire (Rank 1)"
+     ],
+     "costs": {
+      "6": 3960
+     },
+     "icon": 135753,
+     "level": 0,
+     "name": "Starfire",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8949
+    },
+    "8950": {
+     "abilities": [
+      "Starfire (Rank 2)"
+     ],
+     "costs": {
+      "6": 6300
+     },
+     "icon": 135753,
+     "level": 0,
+     "name": "Starfire",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8950
+    },
+    "8951": {
+     "abilities": [
+      "Starfire (Rank 3)"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 135753,
+     "level": 0,
+     "name": "Starfire",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8951
+    },
+    "8955": {
+     "abilities": [
+      "Soothe Animal (Rank 1)"
+     ],
+     "costs": {
+      "6": 8100
+     },
+     "icon": 132163,
+     "level": 0,
+     "name": "Soothe Animal",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8955
+    },
+    "8972": {
+     "abilities": [
+      "Maul"
+     ],
+     "costs": {
+      "6": 6300
+     },
+     "icon": 132136,
+     "level": 0,
+     "name": "Maul",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8972
+    },
+    "8983": {
+     "abilities": [
+      "Bash"
+     ],
+     "costs": {
+      "6": 14400
+     },
+     "icon": 132114,
+     "level": 0,
+     "name": "Bash",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8983
+    },
+    "8992": {
+     "abilities": [
+      "Shred"
+     ],
+     "costs": {
+      "6": 8100
+     },
+     "icon": 136231,
+     "level": 0,
+     "name": "Shred",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8992
+    },
+    "8998": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 4050
+     },
+     "icon": 132118,
+     "level": 0,
+     "name": "Cower",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8998
+    },
+    "9000": {
+     "abilities": [
+      "Cower"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 132118,
+     "level": 0,
+     "name": "Cower",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9000
+    },
+    "9005": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 7200
+     },
+     "icon": 132142,
+     "level": 0,
+     "name": "Pounce",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9005
+    },
+    "9490": {
+     "abilities": [
+      "Demoralizing Roar"
+     ],
+     "costs": {
+      "6": 5400
+     },
+     "icon": 132121,
+     "level": 0,
+     "name": "Demoralizing Roar",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9490
+    },
+    "9492": {
+     "abilities": [
+      "Rip"
+     ],
+     "costs": {
+      "6": 4050
+     },
+     "icon": 132152,
+     "level": 0,
+     "name": "Rip",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9492
+    },
+    "9493": {
+     "abilities": [
+      "Rip"
+     ],
+     "costs": {
+      "6": 7200
+     },
+     "icon": 132152,
+     "level": 0,
+     "name": "Rip",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9493
+    },
+    "9634": {
+     "abilities": [
+      "Bear Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 132276,
+     "level": 0,
+     "name": "Dire Bear Form",
+     "rankText": "Shapeshift",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9634
+    },
+    "9745": {
+     "abilities": [
+      "Maul"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 132136,
+     "level": 0,
+     "name": "Maul",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9745
+    },
+    "9747": {
+     "abilities": [
+      "Demoralizing Roar"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 132121,
+     "level": 0,
+     "name": "Demoralizing Roar",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9747
+    },
+    "9749": {
+     "abilities": [
+      "Faerie Fire (Rank 2)"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 136033,
+     "level": 0,
+     "name": "Faerie Fire",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9749
+    },
+    "9750": {
+     "abilities": [
+      "Regrowth (Rank 5)"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 136085,
+     "level": 0,
+     "name": "Regrowth",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9750
+    },
+    "9752": {
+     "abilities": [
+      "Rip"
+     ],
+     "costs": {
+      "6": 12600
+     },
+     "icon": 132152,
+     "level": 0,
+     "name": "Rip",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9752
+    },
+    "9754": {
+     "abilities": [
+      "Swipe"
+     ],
+     "costs": {
+      "6": 12600
+     },
+     "icon": 134296,
+     "level": 0,
+     "name": "Swipe",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9754
+    },
+    "9756": {
+     "abilities": [
+      "Thorns (Rank 4)"
+     ],
+     "costs": {
+      "6": 12600
+     },
+     "icon": 136104,
+     "level": 0,
+     "name": "Thorns",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9756
+    },
+    "9758": {
+     "abilities": [
+      "Healing Touch (Rank 7)"
+     ],
+     "costs": {
+      "6": 12600
+     },
+     "icon": 136041,
+     "level": 0,
+     "name": "Healing Touch",
+     "rankText": "Rank 8",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9758
+    },
+    "9821": {
+     "abilities": [
+      "Dash"
+     ],
+     "costs": {
+      "6": 14400
+     },
+     "icon": 132120,
+     "level": 0,
+     "name": "Dash",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9821
+    },
+    "9823": {
+     "abilities": [
+      "Pounce (Rank 1)"
+     ],
+     "costs": {
+      "6": 14400
+     },
+     "icon": 132142,
+     "level": 0,
+     "name": "Pounce",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9823
+    },
+    "9827": {
+     "abilities": [
+      "Pounce"
+     ],
+     "costs": {
+      "6": 22500
+     },
+     "icon": 132142,
+     "level": 0,
+     "name": "Pounce",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9827
+    },
+    "9829": {
+     "abilities": [
+      "Shred"
+     ],
+     "costs": {
+      "6": 14400
+     },
+     "icon": 136231,
+     "level": 0,
+     "name": "Shred",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9829
+    },
+    "9830": {
+     "abilities": [
+      "Shred"
+     ],
+     "costs": {
+      "6": 21600
+     },
+     "icon": 136231,
+     "level": 0,
+     "name": "Shred",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9830
+    },
+    "9833": {
+     "abilities": [
+      "Moonfire (Rank 7)"
+     ],
+     "costs": {
+      "6": 14400
+     },
+     "icon": 136096,
+     "level": 0,
+     "name": "Moonfire",
+     "rankText": "Rank 8",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9833
+    },
+    "9834": {
+     "abilities": [
+      "Moonfire (Rank 8)"
+     ],
+     "costs": {
+      "6": 20700
+     },
+     "icon": 136096,
+     "level": 0,
+     "name": "Moonfire",
+     "rankText": "Rank 9",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9834
+    },
+    "9835": {
+     "abilities": [
+      "Moonfire (Rank 9)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 136096,
+     "level": 58,
+     "name": "Moonfire",
+     "rankText": "Rank 10",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9835
+    },
+    "9839": {
+     "abilities": [
+      "Rejuvenation (Rank 7)"
+     ],
+     "costs": {
+      "6": 14400
+     },
+     "icon": 136081,
+     "level": 0,
+     "name": "Rejuvenation",
+     "rankText": "Rank 8",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9839
+    },
+    "9840": {
+     "abilities": [
+      "Rejuvenation (Rank 8)"
+     ],
+     "costs": {
+      "6": 20700
+     },
+     "icon": 136081,
+     "level": 0,
+     "name": "Rejuvenation",
+     "rankText": "Rank 9",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9840
+    },
+    "9841": {
+     "abilities": [
+      "Rejuvenation (Rank 9)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 136081,
+     "level": 58,
+     "name": "Rejuvenation",
+     "rankText": "Rank 10",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9841
+    },
+    "9849": {
+     "abilities": [
+      "Claw"
+     ],
+     "costs": {
+      "6": 15300
+     },
+     "icon": 132140,
+     "level": 0,
+     "name": "Claw",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9849
+    },
+    "9850": {
+     "abilities": [
+      "Claw (Rank 4)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 132140,
+     "level": 58,
+     "name": "Claw",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9850
+    },
+    "9852": {
+     "abilities": [
+      "Entangling Roots (Rank 4)"
+     ],
+     "costs": {
+      "6": 15300
+     },
+     "icon": 136100,
+     "level": 0,
+     "name": "Entangling Roots",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9852
+    },
+    "9853": {
+     "abilities": [
+      "Entangling Roots (Rank 5)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 136100,
+     "level": 58,
+     "name": "Entangling Roots",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9853
+    },
+    "9856": {
+     "abilities": [
+      "Regrowth (Rank 6)"
+     ],
+     "costs": {
+      "6": 15300
+     },
+     "icon": 136085,
+     "level": 0,
+     "name": "Regrowth",
+     "rankText": "Rank 7",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9856
+    },
+    "9857": {
+     "abilities": [
+      "Regrowth (Rank 7)"
+     ],
+     "costs": {
+      "6": 21600
+     },
+     "icon": 136085,
+     "level": 0,
+     "name": "Regrowth",
+     "rankText": "Rank 8",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9857
+    },
+    "9858": {
+     "abilities": [
+      "Regrowth (Rank 8)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 136085,
+     "level": 60,
+     "name": "Regrowth",
+     "rankText": "Rank 9",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9858
+    },
+    "9862": {
+     "abilities": [
+      "Tranquility (Rank 2)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 136107,
+     "level": 0,
+     "name": "Tranquility",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9862
+    },
+    "9863": {
+     "abilities": [
+      "Tranquility (Rank 3)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 136107,
+     "level": 60,
+     "name": "Tranquility",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9863
+    },
+    "9866": {
+     "abilities": [
+      "Ravage (Rank 2)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 132141,
+     "level": 0,
+     "name": "Ravage",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9866
+    },
+    "9867": {
+     "abilities": [
+      "Ravage (Rank 3)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 132141,
+     "level": 58,
+     "name": "Ravage",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9867
+    },
+    "9875": {
+     "abilities": [
+      "Starfire (Rank 4)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 135753,
+     "level": 0,
+     "name": "Starfire",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9875
+    },
+    "9876": {
+     "abilities": [
+      "Starfire (Rank 5)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 135753,
+     "level": 58,
+     "name": "Starfire",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9876
+    },
+    "9880": {
+     "abilities": [
+      "Maul"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 132136,
+     "level": 0,
+     "name": "Maul",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9880
+    },
+    "9881": {
+     "abilities": [
+      "Maul (Rank 6)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 132136,
+     "level": 58,
+     "name": "Maul",
+     "rankText": "Rank 7",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9881
+    },
+    "9884": {
+     "abilities": [
+      "Mark of the Wild (Rank 5)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 136078,
+     "level": 0,
+     "name": "Mark of the Wild",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9884
+    },
+    "9885": {
+     "abilities": [
+      "Mark of the Wild (Rank 6)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 136078,
+     "level": 60,
+     "name": "Mark of the Wild",
+     "rankText": "Rank 7",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9885
+    },
+    "9888": {
+     "abilities": [
+      "Healing Touch (Rank 8)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 136041,
+     "level": 0,
+     "name": "Healing Touch",
+     "rankText": "Rank 9",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9888
+    },
+    "9889": {
+     "abilities": [
+      "Healing Touch (Rank 9)"
+     ],
+     "costs": {
+      "6": 22500
+     },
+     "icon": 136041,
+     "level": 0,
+     "name": "Healing Touch",
+     "rankText": "Rank 10",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9889
+    },
+    "9892": {
+     "abilities": [
+      "Cower"
+     ],
+     "costs": {
+      "6": 20700
+     },
+     "icon": 132118,
+     "level": 0,
+     "name": "Cower",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9892
+    },
+    "9894": {
+     "abilities": [
+      "Rip"
+     ],
+     "costs": {
+      "6": 20700
+     },
+     "icon": 132152,
+     "level": 0,
+     "name": "Rip",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9894
+    },
+    "9896": {
+     "abilities": [
+      "Rip (Rank 5)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 132152,
+     "level": 60,
+     "name": "Rip",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9896
+    },
+    "9898": {
+     "abilities": [
+      "Demoralizing Roar"
+     ],
+     "costs": {
+      "6": 20700
+     },
+     "icon": 132121,
+     "level": 0,
+     "name": "Demoralizing Roar",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9898
+    },
+    "9901": {
+     "abilities": [
+      "Soothe Animal (Rank 2)"
+     ],
+     "costs": {
+      "6": 21600
+     },
+     "icon": 132163,
+     "level": 0,
+     "name": "Soothe Animal",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9901
+    },
+    "9904": {
+     "abilities": [
+      "Rake"
+     ],
+     "costs": {
+      "6": 21600
+     },
+     "icon": 132122,
+     "level": 0,
+     "name": "Rake",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9904
+    },
+    "9907": {
+     "abilities": [
+      "Faerie Fire (Rank 3)"
+     ],
+     "costs": {
+      "6": 21600
+     },
+     "icon": 136033,
+     "level": 0,
+     "name": "Faerie Fire",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9907
+    },
+    "9908": {
+     "abilities": [
+      "Swipe"
+     ],
+     "costs": {
+      "6": 21600
+     },
+     "icon": 134296,
+     "level": 0,
+     "name": "Swipe",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9908
+    },
+    "9910": {
+     "abilities": [
+      "Thorns (Rank 5)"
+     ],
+     "costs": {
+      "6": 21600
+     },
+     "icon": 136104,
+     "level": 0,
+     "name": "Thorns",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9910
+    },
+    "9912": {
+     "abilities": [
+      "Wrath (Rank 7)"
+     ],
+     "costs": {
+      "6": 21600
+     },
+     "icon": 136006,
+     "level": 0,
+     "name": "Wrath",
+     "rankText": "Rank 8",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9912
+    },
+    "9913": {
+     "abilities": [
+      "Prowl (Rank 2)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 132089,
+     "level": 60,
+     "name": "Prowl",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 9913
+    },
+    "16689": {
+     "abilities": [
+      "Entangling Roots (Rank 1)"
+     ],
+     "costs": {
+      "6": 270
+     },
+     "icon": 136063,
+     "level": 0,
+     "name": "Nature's Grasp",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 16689
+    },
+    "16810": {
+     "abilities": [
+      "Nature's Grasp (Rank 1)",
+      "Entangling Roots (Rank 2)"
+     ],
+     "costs": {
+      "6": 1350
+     },
+     "icon": 136063,
+     "level": 0,
+     "name": "Nature's Grasp",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 16810
+    },
+    "16811": {
+     "abilities": [
+      "Nature's Grasp (Rank 2)",
+      "Entangling Roots (Rank 3)"
+     ],
+     "costs": {
+      "6": 4050
+     },
+     "icon": 136063,
+     "level": 0,
+     "name": "Nature's Grasp",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 16811
+    },
+    "16812": {
+     "abilities": [
+      "Nature's Grasp (Rank 3)",
+      "Entangling Roots (Rank 4)"
+     ],
+     "costs": {
+      "6": 8100
+     },
+     "icon": 136063,
+     "level": 0,
+     "name": "Nature's Grasp",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 16812
+    },
+    "16813": {
+     "abilities": [
+      "Nature's Grasp (Rank 4)",
+      "Entangling Roots (Rank 5)"
+     ],
+     "costs": {
+      "6": 15300
+     },
+     "icon": 136063,
+     "level": 0,
+     "name": "Nature's Grasp",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 16813
+    },
+    "16864": {
+     "costs": {
+      "6": 2160
+     },
+     "icon": 136017,
+     "level": 0,
+     "name": "Omen of Clarity",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 16864
+    },
+    "16914": {
+     "costs": {
+      "6": 9000
+     },
+     "icon": 136018,
+     "level": 0,
+     "name": "Hurricane",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 16914
+    },
+    "17329": {
+     "abilities": [
+      "Nature's Grasp (Rank 5)",
+      "Entangling Roots (Rank 6)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 136063,
+     "level": 58,
+     "name": "Nature's Grasp",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 17329
+    },
+    "17401": {
+     "abilities": [
+      "Hurricane (Rank 1)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 136018,
+     "level": 0,
+     "name": "Hurricane",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 17401
+    },
+    "17402": {
+     "abilities": [
+      "Hurricane (Rank 2)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 136018,
+     "level": 60,
+     "name": "Hurricane",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 17402
+    },
+    "18657": {
+     "abilities": [
+      "Hibernate (Rank 1)"
+     ],
+     "costs": {
+      "6": 8100
+     },
+     "icon": 136090,
+     "level": 0,
+     "name": "Hibernate",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 18657
+    },
+    "18658": {
+     "abilities": [
+      "Hibernate (Rank 2)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 136090,
+     "level": 58,
+     "name": "Hibernate",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 18658
+    },
+    "20484": {
+     "costs": {
+      "6": 2160
+     },
+     "icon": 136080,
+     "level": 0,
+     "name": "Rebirth",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20484
+    },
+    "20719": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 132914,
+     "level": 0,
+     "name": "Feline Grace",
+     "rankText": "Passive",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20719
+    },
+    "20739": {
+     "abilities": [
+      "Rebirth (Rank 1)"
+     ],
+     "costs": {
+      "6": 4140
+     },
+     "icon": 136080,
+     "level": 0,
+     "name": "Rebirth",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20739
+    },
+    "20742": {
+     "abilities": [
+      "Rebirth (Rank 2)"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 136080,
+     "level": 0,
+     "name": "Rebirth",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20742
+    },
+    "20747": {
+     "abilities": [
+      "Rebirth (Rank 3)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 136080,
+     "level": 0,
+     "name": "Rebirth",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20747
+    },
+    "20748": {
+     "abilities": [
+      "Rebirth (Rank 4)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 136080,
+     "level": 60,
+     "name": "Rebirth",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20748
+    },
+    "22568": {
+     "abilities": [
+      "Ferocious Bite"
+     ],
+     "costs": {
+      "6": 5400
+     },
+     "icon": 132127,
+     "level": 0,
+     "name": "Ferocious Bite",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 22568
+    },
+    "22812": {
+     "costs": {
+      "6": 12600
+     },
+     "icon": 136097,
+     "level": 0,
+     "name": "Barkskin",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 22812
+    },
+    "22827": {
+     "abilities": [
+      "Ferocious Bite"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 132127,
+     "level": 0,
+     "name": "Ferocious Bite",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 22827
+    },
+    "22828": {
+     "abilities": [
+      "Ferocious Bite (Rank 3)"
+     ],
+     "costs": {
+      "6": 15300
+     },
+     "icon": 132127,
+     "level": 0,
+     "name": "Ferocious Bite",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 22828
+    },
+    "22829": {
+     "abilities": [
+      "Ferocious Bite"
+     ],
+     "costs": {
+      "6": 22500
+     },
+     "icon": 132127,
+     "level": 0,
+     "name": "Ferocious Bite",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 22829
+    },
+    "22842": {
+     "abilities": [
+      "Bear Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 7200
+     },
+     "icon": 132091,
+     "level": 0,
+     "name": "Frenzied Regeneration",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 22842
+    },
+    "24974": {
+     "abilities": [
+      "Insect Swarm"
+     ],
+     "costs": {
+      "6": 4140
+     },
+     "icon": 136045,
+     "level": 30,
+     "name": "Insect Swarm",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 24974
+    },
+    "24975": {
+     "abilities": [
+      "Insect Swarm (Rank 2)"
+     ],
+     "costs": {
+      "6": 9000
+     },
+     "icon": 136045,
+     "level": 40,
+     "name": "Insect Swarm",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 24975
+    },
+    "24976": {
+     "abilities": [
+      "Insect Swarm (Rank 3)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 136045,
+     "level": 50,
+     "name": "Insect Swarm",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 24976
+    },
+    "24977": {
+     "abilities": [
+      "Insect Swarm (Rank 4)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 136045,
+     "level": 60,
+     "name": "Insect Swarm",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 24977
+    },
+    "29166": {
+     "costs": {
+      "6": 9000
+     },
+     "icon": 136048,
+     "level": 0,
+     "name": "Innervate",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 29166
+    },
+    "414644": {
+     "abilities": [
+      "Lacerate (Rank 2)"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 132131,
+     "level": 0,
+     "name": "Lacerate",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 414644
+    },
+    "437138": {
+     "costs": {
+      "6": 720
+     },
+     "icon": 132132,
+     "level": 0,
+     "name": "Revive",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 437138
+    },
+    "1235826": {
+     "abilities": [
+      "Lacerate"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 132131,
+     "level": 0,
+     "name": "Lacerate",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1235826
+    },
+    "1235827": {
+     "abilities": [
+      "Lacerate (Rank 4)"
+     ],
+     "costs": {
+      "6": 23400
+     },
+     "icon": 132131,
+     "level": 58,
+     "name": "Lacerate",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1235827
+    },
+    "1237948": {
+     "abilities": [
+      "Revive (Rank 1)"
+     ],
+     "costs": {
+      "6": 3870
+     },
+     "icon": 132132,
+     "level": 0,
+     "name": "Revive",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1237948
+    },
+    "1237949": {
+     "abilities": [
+      "Revive (Rank 2)"
+     ],
+     "costs": {
+      "6": 7200
+     },
+     "icon": 132132,
+     "level": 0,
+     "name": "Revive",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1237949
+    },
+    "1237950": {
+     "abilities": [
+      "Revive (Rank 3)"
+     ],
+     "costs": {
+      "6": 15300
+     },
+     "icon": 132132,
+     "level": 0,
+     "name": "Revive",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1237950
+    },
+    "1237951": {
+     "abilities": [
+      "Revive (Rank 4)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 132132,
+     "level": 60,
+     "name": "Revive",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1237951
+    },
+    "1238069": {
+     "abilities": [
+      "Primal Bite (Rank 1)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 132278,
+     "level": 0,
+     "name": "Primal Bite",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1238069
+    },
+    "1238070": {
+     "abilities": [
+      "Primal Bite (Rank 2)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 132278,
+     "level": 60,
+     "name": "Primal Bite",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1238070
+    },
+    "1238214": {
+     "abilities": [
+      "Wild Growth"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 236153,
+     "level": 50,
+     "name": "Wild Growth",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1238214
+    },
+    "1238215": {
+     "abilities": [
+      "Wild Growth (Rank 2)"
+     ],
+     "costs": {
+      "6": 25200
+     },
+     "icon": 236153,
+     "level": 60,
+     "name": "Wild Growth",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1238215
+    },
+    "1328616": {
+     "abilities": [
+      "Lacerate (Rank 1)"
+     ],
+     "costs": {
+      "6": 6300
+     },
+     "icon": 132131,
+     "level": 0,
+     "name": "Lacerate",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1328616
+    },
+    "1328618": {
+     "abilities": [
+      "Cat Form (Shapeshift)"
+     ],
+     "costs": {
+      "6": 3870
+     },
+     "icon": 132127,
+     "level": 0,
+     "name": "Ferocious Bite",
      "skillRank": 0,
      "sources": 1,
      "spellId": 1328618
@@ -26843,16 +29530,16 @@
    "trainerType": 0
   },
   "3354": {
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-04",
    "name": "Sorek",
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.802,
-     "mapY": 0.3243,
+     "mapX": 0.8016,
+     "mapY": 0.3248,
      "uiMap": 1454,
-     "worldX": 1970.5,
-     "worldY": -4805.5
+     "worldX": 1970,
+     "worldY": -4805
     }
    ],
    "services": {
@@ -26875,13 +29562,14 @@
      "icon": 132337,
      "level": 0,
      "name": "Charge",
+     "rankText": "Rank 1",
      "skillRank": 0,
      "sources": 1,
      "spellId": 100
     },
     "284": {
      "abilities": [
-      "Heroic Strike"
+      "Heroic Strike (Rank 1)"
      ],
      "costs": {
       "6": 180
@@ -26889,13 +29577,14 @@
      "icon": 132282,
      "level": 0,
      "name": "Heroic Strike",
+     "rankText": "Rank 2",
      "skillRank": 0,
      "sources": 1,
      "spellId": 284
     },
     "285": {
      "abilities": [
-      "Heroic Strike"
+      "Heroic Strike (Rank 2)"
      ],
      "costs": {
       "6": 1350
@@ -26903,6 +29592,7 @@
      "icon": 132282,
      "level": 0,
      "name": "Heroic Strike",
+     "rankText": "Rank 3",
      "skillRank": 0,
      "sources": 1,
      "spellId": 285
@@ -27019,7 +29709,7 @@
     },
     "1464": {
      "abilities": [
-      "Slam"
+      "Slam (Rank 1)"
      ],
      "costs": {
       "6": 10800
@@ -27027,13 +29717,14 @@
      "icon": 132340,
      "level": 0,
      "name": "Slam",
+     "rankText": "Rank 2",
      "skillRank": 0,
      "sources": 1,
      "spellId": 1464
     },
     "1608": {
      "abilities": [
-      "Heroic Strike"
+      "Heroic Strike (Rank 3)"
      ],
      "costs": {
       "6": 5760
@@ -27041,6 +29732,7 @@
      "icon": 132282,
      "level": 0,
      "name": "Heroic Strike",
+     "rankText": "Rank 4",
      "skillRank": 0,
      "sources": 1,
      "spellId": 1608
@@ -27096,6 +29788,7 @@
      "icon": 132316,
      "level": 0,
      "name": "Hamstring",
+     "rankText": "Rank 1",
      "skillRank": 0,
      "sources": 1,
      "spellId": 1715
@@ -27153,7 +29846,7 @@
     },
     "5242": {
      "abilities": [
-      "Battle Shout"
+      "Battle Shout (Rank 1)"
      ],
      "costs": {
       "6": 810
@@ -27161,6 +29854,7 @@
      "icon": 132333,
      "level": 0,
      "name": "Battle Shout",
+     "rankText": "Rank 2",
      "skillRank": 0,
      "sources": 1,
      "spellId": 5242
@@ -27183,13 +29877,14 @@
      "icon": 135358,
      "level": 0,
      "name": "Execute",
+     "rankText": "Rank 1",
      "skillRank": 0,
      "sources": 1,
      "spellId": 5308
     },
     "6178": {
      "abilities": [
-      "Charge"
+      "Charge (Rank 1)"
      ],
      "costs": {
       "6": 6840
@@ -27204,7 +29899,7 @@
     },
     "6190": {
      "abilities": [
-      "Demoralizing Shout"
+      "Demoralizing Shout (Rank 1)"
      ],
      "costs": {
       "6": 5760
@@ -27219,7 +29914,7 @@
     },
     "6192": {
      "abilities": [
-      "Battle Shout"
+      "Battle Shout (Rank 2)"
      ],
      "costs": {
       "6": 4950
@@ -27227,6 +29922,7 @@
      "icon": 132333,
      "level": 0,
      "name": "Battle Shout",
+     "rankText": "Rank 3",
      "skillRank": 0,
      "sources": 1,
      "spellId": 6192
@@ -27238,6 +29934,7 @@
      "icon": 136105,
      "level": 0,
      "name": "Thunder Clap",
+     "rankText": "Rank 1",
      "skillRank": 0,
      "sources": 1,
      "spellId": 6343
@@ -27310,7 +30007,7 @@
       "6": 43200
      },
      "icon": 132938,
-     "level": 58,
+     "level": 0,
      "name": "Pummel",
      "rankText": "Rank 2",
      "skillRank": 0,
@@ -27354,6 +30051,7 @@
      "icon": 132333,
      "level": 0,
      "name": "Battle Shout",
+     "rankText": "Rank 1",
      "skillRank": 0,
      "sources": 1,
      "spellId": 6673
@@ -27368,13 +30066,14 @@
      "icon": 132338,
      "level": 0,
      "name": "Cleave",
+     "rankText": "Rank 2",
      "skillRank": 0,
      "sources": 1,
      "spellId": 7369
     },
     "7372": {
      "abilities": [
-      "Hamstring"
+      "Hamstring (Rank 1)"
      ],
      "costs": {
       "6": 11700
@@ -27389,7 +30088,7 @@
     },
     "7373": {
      "abilities": [
-      "Hamstring"
+      "Hamstring (Rank 2)"
      ],
      "costs": {
       "6": 36000
@@ -27461,7 +30160,7 @@
     },
     "7405": {
      "abilities": [
-      "Sunder Armor"
+      "Sunder Armor (Rank 1)"
      ],
      "costs": {
       "6": 4950
@@ -27469,6 +30168,7 @@
      "icon": 132363,
      "level": 0,
      "name": "Sunder Armor",
+     "rankText": "Rank 2",
      "skillRank": 0,
      "sources": 1,
      "spellId": 7405
@@ -27490,7 +30190,7 @@
     },
     "8198": {
      "abilities": [
-      "Thunder Clap"
+      "Thunder Clap (Rank 1)"
      ],
      "costs": {
       "6": 2880
@@ -27535,7 +30235,7 @@
     },
     "8380": {
      "abilities": [
-      "Sunder Armor"
+      "Sunder Armor (Rank 2)"
      ],
      "costs": {
       "6": 12600
@@ -27550,7 +30250,7 @@
     },
     "8820": {
      "abilities": [
-      "Slam"
+      "Slam (Rank 2)"
      ],
      "costs": {
       "6": 17100
@@ -27558,13 +30258,14 @@
      "icon": 132340,
      "level": 0,
      "name": "Slam",
+     "rankText": "Rank 3",
      "skillRank": 0,
      "sources": 1,
      "spellId": 8820
     },
     "11549": {
      "abilities": [
-      "Battle Shout"
+      "Battle Shout (Rank 3)"
      ],
      "costs": {
       "6": 11700
@@ -27572,13 +30273,14 @@
      "icon": 132333,
      "level": 0,
      "name": "Battle Shout",
+     "rankText": "Rank 4",
      "skillRank": 0,
      "sources": 1,
      "spellId": 11549
     },
     "11550": {
      "abilities": [
-      "Battle Shout"
+      "Battle Shout (Rank 4)"
      ],
      "costs": {
       "6": 27000
@@ -27593,7 +30295,7 @@
     },
     "11551": {
      "abilities": [
-      "Battle Shout"
+      "Battle Shout (Rank 5)"
      ],
      "costs": {
       "6": 35100
@@ -27608,7 +30310,7 @@
     },
     "11554": {
      "abilities": [
-      "Demoralizing Shout"
+      "Demoralizing Shout (Rank 2)"
      ],
      "costs": {
       "6": 12600
@@ -27623,7 +30325,7 @@
     },
     "11555": {
      "abilities": [
-      "Demoralizing Shout"
+      "Demoralizing Shout (Rank 3)"
      ],
      "costs": {
       "6": 27900
@@ -27638,7 +30340,7 @@
     },
     "11556": {
      "abilities": [
-      "Demoralizing Shout"
+      "Demoralizing Shout (Rank 4)"
      ],
      "costs": {
       "6": 36000
@@ -27653,7 +30355,7 @@
     },
     "11564": {
      "abilities": [
-      "Heroic Strike"
+      "Heroic Strike (Rank 4)"
      ],
      "costs": {
       "6": 11700
@@ -27668,7 +30370,7 @@
     },
     "11565": {
      "abilities": [
-      "Heroic Strike"
+      "Heroic Strike (Rank 5)"
      ],
      "costs": {
       "6": 20700
@@ -27683,7 +30385,7 @@
     },
     "11566": {
      "abilities": [
-      "Heroic Strike"
+      "Heroic Strike (Rank 6)"
      ],
      "costs": {
       "6": 29700
@@ -27698,7 +30400,7 @@
     },
     "11567": {
      "abilities": [
-      "Heroic Strike"
+      "Heroic Strike (Rank 7)"
      ],
      "costs": {
       "6": 37800
@@ -27749,7 +30451,7 @@
       "6": 44100
      },
      "icon": 132155,
-     "level": 60,
+     "level": 0,
      "name": "Rend",
      "rankText": "Rank 7",
      "skillRank": 0,
@@ -27758,7 +30460,7 @@
     },
     "11578": {
      "abilities": [
-      "Charge"
+      "Charge (Rank 2)"
      ],
      "costs": {
       "6": 28800
@@ -27824,7 +30526,7 @@
       "6": 44100
      },
      "icon": 132223,
-     "level": 60,
+     "level": 0,
      "name": "Overpower",
      "rankText": "Rank 4",
      "skillRank": 0,
@@ -27833,7 +30535,7 @@
     },
     "11596": {
      "abilities": [
-      "Sunder Armor"
+      "Sunder Armor (Rank 3)"
      ],
      "costs": {
       "6": 28800
@@ -27893,7 +30595,7 @@
     },
     "11604": {
      "abilities": [
-      "Slam"
+      "Slam (Rank 3)"
      ],
      "costs": {
       "6": 28800
@@ -27908,7 +30610,7 @@
     },
     "11605": {
      "abilities": [
-      "Slam"
+      "Slam (Rank 4)"
      ],
      "costs": {
       "6": 36000
@@ -27923,7 +30625,7 @@
     },
     "11608": {
      "abilities": [
-      "Cleave"
+      "Cleave (Rank 2)"
      ],
      "costs": {
       "6": 20700
@@ -27938,7 +30640,7 @@
     },
     "11609": {
      "abilities": [
-      "Cleave"
+      "Cleave (Rank 3)"
      ],
      "costs": {
       "6": 32400
@@ -28014,7 +30716,7 @@
       "6": 44100
      },
      "icon": 132338,
-     "level": 60,
+     "level": 0,
      "name": "Cleave",
      "rankText": "Rank 5",
      "skillRank": 0,
@@ -28023,7 +30725,7 @@
     },
     "20616": {
      "abilities": [
-      "Intercept"
+      "Intercept (Rank 1)"
      ],
      "costs": {
       "6": 27000
@@ -28044,7 +30746,7 @@
       "6": 35100
      },
      "icon": 132307,
-     "level": 52,
+     "level": 0,
      "name": "Intercept",
      "rankText": "Rank 3",
      "skillRank": 0,
@@ -28053,7 +30755,7 @@
     },
     "20658": {
      "abilities": [
-      "Execute"
+      "Execute (Rank 1)"
      ],
      "costs": {
       "6": 11700
@@ -28061,13 +30763,14 @@
      "icon": 135358,
      "level": 0,
      "name": "Execute",
+     "rankText": "Rank 2",
      "skillRank": 0,
      "sources": 1,
      "spellId": 20658
     },
     "20660": {
      "abilities": [
-      "Execute"
+      "Execute (Rank 2)"
      ],
      "costs": {
       "6": 20700
@@ -28082,7 +30785,7 @@
     },
     "20661": {
      "abilities": [
-      "Execute"
+      "Execute (Rank 3)"
      ],
      "costs": {
       "6": 29700
@@ -28097,7 +30800,7 @@
     },
     "20662": {
      "abilities": [
-      "Execute"
+      "Execute (Rank 4)"
      ],
      "costs": {
       "6": 37800
@@ -28118,7 +30821,7 @@
       "6": 29700
      },
      "icon": 132355,
-     "level": 0,
+     "level": 48,
      "name": "Mortal Strike",
      "rankText": "Rank 2",
      "skillRank": 0,
@@ -28127,13 +30830,13 @@
     },
     "21552": {
      "abilities": [
-      "Mortal Strike"
+      "Mortal Strike (Rank 2)"
      ],
      "costs": {
       "6": 36000
      },
      "icon": 132355,
-     "level": 0,
+     "level": 54,
      "name": "Mortal Strike",
      "rankText": "Rank 3",
      "skillRank": 0,
@@ -28157,13 +30860,13 @@
     },
     "23892": {
      "abilities": [
-      "Bloodthirst"
+      "Bloodthirst (Rank 1)"
      ],
      "costs": {
       "6": 29700
      },
      "icon": 136012,
-     "level": 48,
+     "level": 0,
      "name": "Bloodthirst",
      "rankText": "Rank 2",
      "skillRank": 0,
@@ -28172,13 +30875,13 @@
     },
     "23893": {
      "abilities": [
-      "Bloodthirst"
+      "Bloodthirst (Rank 2)"
      ],
      "costs": {
       "6": 36000
      },
      "icon": 136012,
-     "level": 54,
+     "level": 0,
      "name": "Bloodthirst",
      "rankText": "Rank 3",
      "skillRank": 0,
@@ -28187,7 +30890,7 @@
     },
     "23894": {
      "abilities": [
-      "Bloodthirst"
+      "Bloodthirst (Rank 3)"
      ],
      "costs": {
       "6": 44100
@@ -28202,7 +30905,7 @@
     },
     "23923": {
      "abilities": [
-      "Shield Slam"
+      "Shield Slam (Rank 1)"
      ],
      "costs": {
       "6": 29700
@@ -28263,6 +30966,7 @@
      "icon": 132340,
      "level": 0,
      "name": "Slam",
+     "rankText": "Rank 1",
      "skillRank": 0,
      "sources": 1,
      "spellId": 1240193
@@ -38715,6 +41419,1428 @@
    "sources": 1,
    "tradeskill": true,
    "trainerType": 2
+  },
+  "4593": {
+   "lastSeen": "2026-12-04",
+   "name": "Christoph Walker",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.4732,
+     "mapY": 0.1553,
+     "uiMap": 1458,
+     "worldX": 1778.5,
+     "worldY": 419.2
+    }
+   ],
+   "services": {
+    "72": {
+     "costs": {
+      "6": 810
+     },
+     "icon": 132357,
+     "level": 0,
+     "name": "Shield Bash",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 72
+    },
+    "100": {
+     "costs": {
+      "6": 90
+     },
+     "icon": 132337,
+     "level": 0,
+     "name": "Charge",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 100
+    },
+    "284": {
+     "abilities": [
+      "Heroic Strike"
+     ],
+     "costs": {
+      "6": 180
+     },
+     "icon": 132282,
+     "level": 0,
+     "name": "Heroic Strike",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 284
+    },
+    "285": {
+     "abilities": [
+      "Heroic Strike"
+     ],
+     "costs": {
+      "6": 1350
+     },
+     "icon": 132282,
+     "level": 0,
+     "name": "Heroic Strike",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 285
+    },
+    "674": {
+     "costs": {
+      "6": 3060
+     },
+     "icon": 132147,
+     "level": 20,
+     "name": "Dual Wield",
+     "rankText": "Passive",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 674
+    },
+    "676": {
+     "abilities": [
+      "Defensive Stance"
+     ],
+     "costs": {
+      "6": 2880
+     },
+     "icon": 132343,
+     "level": 0,
+     "name": "Disarm",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 676
+    },
+    "694": {
+     "costs": {
+      "6": 1350
+     },
+     "icon": 132350,
+     "level": 0,
+     "name": "Mocking Blow",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 694
+    },
+    "750": {
+     "costs": {
+      "6": 20700
+     },
+     "icon": 132736,
+     "level": 40,
+     "name": "Plate Mail",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 750
+    },
+    "772": {
+     "costs": {
+      "6": 90
+     },
+     "icon": 132155,
+     "level": 0,
+     "name": "Rend",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 772
+    },
+    "845": {
+     "costs": {
+      "6": 3060
+     },
+     "icon": 132338,
+     "level": 0,
+     "name": "Cleave",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 845
+    },
+    "871": {
+     "abilities": [
+      "Defensive Stance"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 132362,
+     "level": 0,
+     "name": "Shield Wall",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 871
+    },
+    "1160": {
+     "costs": {
+      "6": 990
+     },
+     "icon": 132366,
+     "level": 0,
+     "name": "Demoralizing Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1160
+    },
+    "1161": {
+     "costs": {
+      "6": 6840
+     },
+     "icon": 132091,
+     "level": 0,
+     "name": "Challenging Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1161
+    },
+    "1464": {
+     "abilities": [
+      "Slam"
+     ],
+     "costs": {
+      "6": 10800
+     },
+     "icon": 132340,
+     "level": 0,
+     "name": "Slam",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1464
+    },
+    "1608": {
+     "abilities": [
+      "Heroic Strike"
+     ],
+     "costs": {
+      "6": 5760
+     },
+     "icon": 132282,
+     "level": 0,
+     "name": "Heroic Strike",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1608
+    },
+    "1671": {
+     "abilities": [
+      "Shield Bash (Rank 1)"
+     ],
+     "costs": {
+      "6": 11700
+     },
+     "icon": 132357,
+     "level": 32,
+     "name": "Shield Bash",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1671
+    },
+    "1672": {
+     "abilities": [
+      "Shield Bash (Rank 2)"
+     ],
+     "costs": {
+      "6": 35100
+     },
+     "icon": 132357,
+     "level": 52,
+     "name": "Shield Bash",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1672
+    },
+    "1680": {
+     "abilities": [
+      "Berserker Stance"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 132369,
+     "level": 0,
+     "name": "Whirlwind",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1680
+    },
+    "1715": {
+     "costs": {
+      "6": 180
+     },
+     "icon": 132316,
+     "level": 0,
+     "name": "Hamstring",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1715
+    },
+    "1719": {
+     "abilities": [
+      "Berserker Stance"
+     ],
+     "costs": {
+      "6": 32400
+     },
+     "icon": 132109,
+     "level": 0,
+     "name": "Recklessness",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1719
+    },
+    "2565": {
+     "abilities": [
+      "Defensive Stance"
+     ],
+     "costs": {
+      "6": 1350
+     },
+     "icon": 132110,
+     "level": 0,
+     "name": "Shield Block",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 2565
+    },
+    "2687": {
+     "costs": {
+      "6": 630
+     },
+     "icon": 132277,
+     "level": 0,
+     "name": "Bloodrage",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 2687
+    },
+    "3127": {
+     "costs": {
+      "6": 90
+     },
+     "icon": 132269,
+     "level": 6,
+     "name": "Parry",
+     "rankText": "Passive",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 3127
+    },
+    "5242": {
+     "abilities": [
+      "Battle Shout"
+     ],
+     "costs": {
+      "6": 810
+     },
+     "icon": 132333,
+     "level": 0,
+     "name": "Battle Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5242
+    },
+    "5246": {
+     "costs": {
+      "6": 4950
+     },
+     "icon": 132154,
+     "level": 0,
+     "name": "Intimidating Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5246
+    },
+    "5308": {
+     "costs": {
+      "6": 5760
+     },
+     "icon": 135358,
+     "level": 0,
+     "name": "Execute",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 5308
+    },
+    "6178": {
+     "abilities": [
+      "Charge"
+     ],
+     "costs": {
+      "6": 6840
+     },
+     "icon": 132337,
+     "level": 0,
+     "name": "Charge",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6178
+    },
+    "6190": {
+     "abilities": [
+      "Demoralizing Shout"
+     ],
+     "costs": {
+      "6": 5760
+     },
+     "icon": 132366,
+     "level": 0,
+     "name": "Demoralizing Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6190
+    },
+    "6192": {
+     "abilities": [
+      "Battle Shout"
+     ],
+     "costs": {
+      "6": 4950
+     },
+     "icon": 132333,
+     "level": 0,
+     "name": "Battle Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6192
+    },
+    "6343": {
+     "costs": {
+      "6": 90
+     },
+     "icon": 136105,
+     "level": 0,
+     "name": "Thunder Clap",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6343
+    },
+    "6546": {
+     "abilities": [
+      "Rend (Rank 1)"
+     ],
+     "costs": {
+      "6": 630
+     },
+     "icon": 132155,
+     "level": 0,
+     "name": "Rend",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6546
+    },
+    "6547": {
+     "abilities": [
+      "Rend (Rank 2)"
+     ],
+     "costs": {
+      "6": 3060
+     },
+     "icon": 132155,
+     "level": 0,
+     "name": "Rend",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6547
+    },
+    "6548": {
+     "abilities": [
+      "Rend (Rank 3)"
+     ],
+     "costs": {
+      "6": 10800
+     },
+     "icon": 132155,
+     "level": 0,
+     "name": "Rend",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6548
+    },
+    "6552": {
+     "abilities": [
+      "Berserker Stance"
+     ],
+     "costs": {
+      "6": 17100
+     },
+     "icon": 132938,
+     "level": 0,
+     "name": "Pummel",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6552
+    },
+    "6554": {
+     "abilities": [
+      "Pummel"
+     ],
+     "costs": {
+      "6": 43200
+     },
+     "icon": 132938,
+     "level": 0,
+     "name": "Pummel",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6554
+    },
+    "6572": {
+     "abilities": [
+      "Defensive Stance"
+     ],
+     "costs": {
+      "6": 990
+     },
+     "icon": 132353,
+     "level": 0,
+     "name": "Revenge",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6572
+    },
+    "6574": {
+     "abilities": [
+      "Revenge (Rank 1)"
+     ],
+     "costs": {
+      "6": 5760
+     },
+     "icon": 132353,
+     "level": 24,
+     "name": "Revenge",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6574
+    },
+    "6673": {
+     "costs": {
+      "6": 9
+     },
+     "icon": 132333,
+     "level": 0,
+     "name": "Battle Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 6673
+    },
+    "7369": {
+     "abilities": [
+      "Cleave (Rank 1)"
+     ],
+     "costs": {
+      "6": 10800
+     },
+     "icon": 132338,
+     "level": 0,
+     "name": "Cleave",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 7369
+    },
+    "7372": {
+     "abilities": [
+      "Hamstring"
+     ],
+     "costs": {
+      "6": 11700
+     },
+     "icon": 132316,
+     "level": 0,
+     "name": "Hamstring",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 7372
+    },
+    "7373": {
+     "abilities": [
+      "Hamstring"
+     ],
+     "costs": {
+      "6": 36000
+     },
+     "icon": 132316,
+     "level": 0,
+     "name": "Hamstring",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 7373
+    },
+    "7379": {
+     "abilities": [
+      "Revenge (Rank 2)"
+     ],
+     "costs": {
+      "6": 12600
+     },
+     "icon": 132353,
+     "level": 34,
+     "name": "Revenge",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 7379
+    },
+    "7384": {
+     "costs": {
+      "6": 810
+     },
+     "icon": 132223,
+     "level": 0,
+     "name": "Overpower",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 7384
+    },
+    "7400": {
+     "abilities": [
+      "Mocking Blow (Rank 1)"
+     ],
+     "costs": {
+      "6": 6840
+     },
+     "icon": 132350,
+     "level": 26,
+     "name": "Mocking Blow",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 7400
+    },
+    "7402": {
+     "abilities": [
+      "Mocking Blow (Rank 2)"
+     ],
+     "costs": {
+      "6": 16200
+     },
+     "icon": 132350,
+     "level": 36,
+     "name": "Mocking Blow",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 7402
+    },
+    "7405": {
+     "abilities": [
+      "Sunder Armor"
+     ],
+     "costs": {
+      "6": 4950
+     },
+     "icon": 132363,
+     "level": 0,
+     "name": "Sunder Armor",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 7405
+    },
+    "7887": {
+     "abilities": [
+      "Overpower (Rank 1)"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 132223,
+     "level": 0,
+     "name": "Overpower",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 7887
+    },
+    "8198": {
+     "abilities": [
+      "Thunder Clap"
+     ],
+     "costs": {
+      "6": 2880
+     },
+     "icon": 136105,
+     "level": 0,
+     "name": "Thunder Clap",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8198
+    },
+    "8204": {
+     "abilities": [
+      "Thunder Clap (Rank 2)"
+     ],
+     "costs": {
+      "6": 9900
+     },
+     "icon": 136105,
+     "level": 28,
+     "name": "Thunder Clap",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8204
+    },
+    "8205": {
+     "abilities": [
+      "Thunder Clap (Rank 3)"
+     ],
+     "costs": {
+      "6": 17100
+     },
+     "icon": 136105,
+     "level": 38,
+     "name": "Thunder Clap",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8205
+    },
+    "8380": {
+     "abilities": [
+      "Sunder Armor"
+     ],
+     "costs": {
+      "6": 12600
+     },
+     "icon": 132363,
+     "level": 0,
+     "name": "Sunder Armor",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8380
+    },
+    "8820": {
+     "abilities": [
+      "Slam"
+     ],
+     "costs": {
+      "6": 17100
+     },
+     "icon": 132340,
+     "level": 0,
+     "name": "Slam",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 8820
+    },
+    "11549": {
+     "abilities": [
+      "Battle Shout"
+     ],
+     "costs": {
+      "6": 11700
+     },
+     "icon": 132333,
+     "level": 0,
+     "name": "Battle Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11549
+    },
+    "11550": {
+     "abilities": [
+      "Battle Shout"
+     ],
+     "costs": {
+      "6": 27000
+     },
+     "icon": 132333,
+     "level": 0,
+     "name": "Battle Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11550
+    },
+    "11551": {
+     "abilities": [
+      "Battle Shout"
+     ],
+     "costs": {
+      "6": 35100
+     },
+     "icon": 132333,
+     "level": 0,
+     "name": "Battle Shout",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11551
+    },
+    "11554": {
+     "abilities": [
+      "Demoralizing Shout"
+     ],
+     "costs": {
+      "6": 12600
+     },
+     "icon": 132366,
+     "level": 0,
+     "name": "Demoralizing Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11554
+    },
+    "11555": {
+     "abilities": [
+      "Demoralizing Shout"
+     ],
+     "costs": {
+      "6": 27900
+     },
+     "icon": 132366,
+     "level": 0,
+     "name": "Demoralizing Shout",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11555
+    },
+    "11556": {
+     "abilities": [
+      "Demoralizing Shout"
+     ],
+     "costs": {
+      "6": 36000
+     },
+     "icon": 132366,
+     "level": 0,
+     "name": "Demoralizing Shout",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11556
+    },
+    "11564": {
+     "abilities": [
+      "Heroic Strike"
+     ],
+     "costs": {
+      "6": 11700
+     },
+     "icon": 132282,
+     "level": 0,
+     "name": "Heroic Strike",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11564
+    },
+    "11565": {
+     "abilities": [
+      "Heroic Strike"
+     ],
+     "costs": {
+      "6": 20700
+     },
+     "icon": 132282,
+     "level": 0,
+     "name": "Heroic Strike",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11565
+    },
+    "11566": {
+     "abilities": [
+      "Heroic Strike"
+     ],
+     "costs": {
+      "6": 29700
+     },
+     "icon": 132282,
+     "level": 0,
+     "name": "Heroic Strike",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11566
+    },
+    "11567": {
+     "abilities": [
+      "Heroic Strike"
+     ],
+     "costs": {
+      "6": 37800
+     },
+     "icon": 132282,
+     "level": 0,
+     "name": "Heroic Strike",
+     "rankText": "Rank 8",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11567
+    },
+    "11572": {
+     "abilities": [
+      "Rend (Rank 4)"
+     ],
+     "costs": {
+      "6": 20700
+     },
+     "icon": 132155,
+     "level": 0,
+     "name": "Rend",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11572
+    },
+    "11573": {
+     "abilities": [
+      "Rend (Rank 5)"
+     ],
+     "costs": {
+      "6": 32400
+     },
+     "icon": 132155,
+     "level": 0,
+     "name": "Rend",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11573
+    },
+    "11574": {
+     "abilities": [
+      "Rend (Rank 6)"
+     ],
+     "costs": {
+      "6": 44100
+     },
+     "icon": 132155,
+     "level": 60,
+     "name": "Rend",
+     "rankText": "Rank 7",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11574
+    },
+    "11578": {
+     "abilities": [
+      "Charge"
+     ],
+     "costs": {
+      "6": 28800
+     },
+     "icon": 132337,
+     "level": 0,
+     "name": "Charge",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11578
+    },
+    "11580": {
+     "abilities": [
+      "Thunder Clap (Rank 4)"
+     ],
+     "costs": {
+      "6": 29700
+     },
+     "icon": 136105,
+     "level": 48,
+     "name": "Thunder Clap",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11580
+    },
+    "11581": {
+     "abilities": [
+      "Thunder Clap (Rank 5)"
+     ],
+     "costs": {
+      "6": 43200
+     },
+     "icon": 136105,
+     "level": 58,
+     "name": "Thunder Clap",
+     "rankText": "Rank 6",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11581
+    },
+    "11584": {
+     "abilities": [
+      "Overpower (Rank 2)"
+     ],
+     "costs": {
+      "6": 27900
+     },
+     "icon": 132223,
+     "level": 0,
+     "name": "Overpower",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11584
+    },
+    "11585": {
+     "abilities": [
+      "Overpower (Rank 3)"
+     ],
+     "costs": {
+      "6": 44100
+     },
+     "icon": 132223,
+     "level": 60,
+     "name": "Overpower",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11585
+    },
+    "11596": {
+     "abilities": [
+      "Sunder Armor"
+     ],
+     "costs": {
+      "6": 28800
+     },
+     "icon": 132363,
+     "level": 0,
+     "name": "Sunder Armor",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11596
+    },
+    "11597": {
+     "abilities": [
+      "Sunder Armor (Rank 4)"
+     ],
+     "costs": {
+      "6": 43200
+     },
+     "icon": 132363,
+     "level": 58,
+     "name": "Sunder Armor",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11597
+    },
+    "11600": {
+     "abilities": [
+      "Revenge (Rank 3)"
+     ],
+     "costs": {
+      "6": 27900
+     },
+     "icon": 132353,
+     "level": 44,
+     "name": "Revenge",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11600
+    },
+    "11601": {
+     "abilities": [
+      "Revenge (Rank 4)"
+     ],
+     "costs": {
+      "6": 36000
+     },
+     "icon": 132353,
+     "level": 54,
+     "name": "Revenge",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11601
+    },
+    "11604": {
+     "abilities": [
+      "Slam"
+     ],
+     "costs": {
+      "6": 28800
+     },
+     "icon": 132340,
+     "level": 0,
+     "name": "Slam",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11604
+    },
+    "11608": {
+     "abilities": [
+      "Cleave"
+     ],
+     "costs": {
+      "6": 20700
+     },
+     "icon": 132338,
+     "level": 0,
+     "name": "Cleave",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11608
+    },
+    "11609": {
+     "abilities": [
+      "Cleave"
+     ],
+     "costs": {
+      "6": 32400
+     },
+     "icon": 132338,
+     "level": 0,
+     "name": "Cleave",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11609
+    },
+    "18499": {
+     "abilities": [
+      "Berserker Stance"
+     ],
+     "costs": {
+      "6": 10800
+     },
+     "icon": 136009,
+     "level": 0,
+     "name": "Berserker Rage",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 18499
+    },
+    "20230": {
+     "costs": {
+      "6": 3060
+     },
+     "icon": 132336,
+     "level": 0,
+     "name": "Retaliation",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20230
+    },
+    "20559": {
+     "abilities": [
+      "Mocking Blow (Rank 3)"
+     ],
+     "costs": {
+      "6": 28800
+     },
+     "icon": 132350,
+     "level": 46,
+     "name": "Mocking Blow",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20559
+    },
+    "20560": {
+     "abilities": [
+      "Mocking Blow (Rank 4)"
+     ],
+     "costs": {
+      "6": 37800
+     },
+     "icon": 132350,
+     "level": 56,
+     "name": "Mocking Blow",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20560
+    },
+    "20569": {
+     "abilities": [
+      "Cleave (Rank 4)"
+     ],
+     "costs": {
+      "6": 44100
+     },
+     "icon": 132338,
+     "level": 60,
+     "name": "Cleave",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20569
+    },
+    "20616": {
+     "abilities": [
+      "Intercept"
+     ],
+     "costs": {
+      "6": 27000
+     },
+     "icon": 132307,
+     "level": 0,
+     "name": "Intercept",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20616
+    },
+    "20617": {
+     "abilities": [
+      "Intercept (Rank 2)"
+     ],
+     "costs": {
+      "6": 35100
+     },
+     "icon": 132307,
+     "level": 52,
+     "name": "Intercept",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20617
+    },
+    "20658": {
+     "abilities": [
+      "Execute"
+     ],
+     "costs": {
+      "6": 11700
+     },
+     "icon": 135358,
+     "level": 0,
+     "name": "Execute",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20658
+    },
+    "20660": {
+     "abilities": [
+      "Execute"
+     ],
+     "costs": {
+      "6": 20700
+     },
+     "icon": 135358,
+     "level": 0,
+     "name": "Execute",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20660
+    },
+    "20661": {
+     "abilities": [
+      "Execute"
+     ],
+     "costs": {
+      "6": 29700
+     },
+     "icon": 135358,
+     "level": 0,
+     "name": "Execute",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20661
+    },
+    "20662": {
+     "abilities": [
+      "Execute"
+     ],
+     "costs": {
+      "6": 37800
+     },
+     "icon": 135358,
+     "level": 0,
+     "name": "Execute",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20662
+    },
+    "21551": {
+     "abilities": [
+      "Mortal Strike (Rank 1)"
+     ],
+     "costs": {
+      "6": 29700
+     },
+     "icon": 132355,
+     "level": 0,
+     "name": "Mortal Strike",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 21551
+    },
+    "21552": {
+     "abilities": [
+      "Mortal Strike"
+     ],
+     "costs": {
+      "6": 36000
+     },
+     "icon": 132355,
+     "level": 0,
+     "name": "Mortal Strike",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 21552
+    },
+    "21553": {
+     "abilities": [
+      "Mortal Strike (Rank 3)"
+     ],
+     "costs": {
+      "6": 44100
+     },
+     "icon": 132355,
+     "level": 60,
+     "name": "Mortal Strike",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 21553
+    },
+    "23892": {
+     "abilities": [
+      "Bloodthirst"
+     ],
+     "costs": {
+      "6": 29700
+     },
+     "icon": 136012,
+     "level": 48,
+     "name": "Bloodthirst",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 23892
+    },
+    "23893": {
+     "abilities": [
+      "Bloodthirst"
+     ],
+     "costs": {
+      "6": 36000
+     },
+     "icon": 136012,
+     "level": 54,
+     "name": "Bloodthirst",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 23893
+    },
+    "23894": {
+     "abilities": [
+      "Bloodthirst"
+     ],
+     "costs": {
+      "6": 44100
+     },
+     "icon": 136012,
+     "level": 60,
+     "name": "Bloodthirst",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 23894
+    },
+    "23923": {
+     "abilities": [
+      "Shield Slam"
+     ],
+     "costs": {
+      "6": 29700
+     },
+     "icon": 134951,
+     "level": 48,
+     "name": "Shield Slam",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 23923
+    },
+    "23924": {
+     "abilities": [
+      "Shield Slam (Rank 2)"
+     ],
+     "costs": {
+      "6": 36000
+     },
+     "icon": 134951,
+     "level": 54,
+     "name": "Shield Slam",
+     "rankText": "Rank 3",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 23924
+    },
+    "23925": {
+     "abilities": [
+      "Shield Slam (Rank 3)"
+     ],
+     "costs": {
+      "6": 44100
+     },
+     "icon": 134951,
+     "level": 60,
+     "name": "Shield Slam",
+     "rankText": "Rank 4",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 23925
+    },
+    "402927": {
+     "costs": {
+      "6": 3060
+     },
+     "icon": 132342,
+     "level": 0,
+     "name": "Victory Rush",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 402927
+    },
+    "1240193": {
+     "costs": {
+      "6": 3060
+     },
+     "icon": 132340,
+     "level": 0,
+     "name": "Slam",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1240193
+    },
+    "1310185": {
+     "costs": {
+      "6": 990
+     },
+     "icon": 136031,
+     "level": 0,
+     "name": "Tactical Mastery",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1310185
+    },
+    "1310200": {
+     "abilities": [
+      "Slam"
+     ],
+     "costs": {
+      "6": 36000
+     },
+     "icon": 132340,
+     "level": 0,
+     "name": "Slam",
+     "rankText": "Rank 5",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 1310200
+    }
+   },
+   "sources": 1,
+   "tradeskill": false,
+   "trainerType": 0
   },
   "4616": {
    "lastSeen": "2026-11-27",
@@ -56551,6 +60677,351 @@
      "skillRank": 40,
      "sources": 1,
      "spellId": 1249633
+    }
+   },
+   "sources": 1,
+   "tradeskill": true,
+   "trainerType": 2
+  },
+  "11048": {
+   "lastSeen": "2026-12-04",
+   "name": "Victor Ward",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.7018,
+     "mapY": 0.2947,
+     "uiMap": 1458,
+     "worldX": 1689.3,
+     "worldY": 199.9
+    }
+   ],
+   "services": {
+    "2385": {
+     "category": "Robes and Vests",
+     "costs": {
+      "5": 50
+     },
+     "icon": 135009,
+     "level": 0,
+     "name": "Brown Linen Vest",
+     "skill": "Tailoring",
+     "skillRank": 10,
+     "sources": 1,
+     "spellId": 2385
+    },
+    "2386": {
+     "category": "Shoes",
+     "costs": {
+      "5": 200
+     },
+     "icon": 132543,
+     "level": 0,
+     "name": "Linen Boots",
+     "skill": "Tailoring",
+     "skillRank": 40,
+     "sources": 1,
+     "spellId": 2386
+    },
+    "2392": {
+     "category": "Shirts",
+     "costs": {
+      "5": 50
+     },
+     "icon": 135029,
+     "level": 0,
+     "name": "Red Linen Shirt",
+     "skill": "Tailoring",
+     "skillRank": 25,
+     "sources": 1,
+     "spellId": 2392
+    },
+    "2393": {
+     "category": "Shirts",
+     "costs": {
+      "5": 25
+     },
+     "icon": 135030,
+     "level": 0,
+     "name": "White Linen Shirt",
+     "skill": "Tailoring",
+     "skillRank": 1,
+     "sources": 1,
+     "spellId": 2393
+    },
+    "2394": {
+     "category": "Shirts",
+     "costs": {
+      "5": 50
+     },
+     "icon": 135023,
+     "level": 0,
+     "name": "Blue Linen Shirt",
+     "skill": "Tailoring",
+     "skillRank": 25,
+     "sources": 1,
+     "spellId": 2394
+    },
+    "2395": {
+     "category": "Robes and Vests",
+     "costs": {
+      "5": 300
+     },
+     "icon": 132715,
+     "level": 0,
+     "name": "Barbaric Linen Vest",
+     "skill": "Tailoring",
+     "skillRank": 40,
+     "sources": 1,
+     "spellId": 2395
+    },
+    "2396": {
+     "category": "Shirts",
+     "costs": {
+      "5": 200
+     },
+     "icon": 135024,
+     "level": 0,
+     "name": "Green Linen Shirt",
+     "skill": "Tailoring",
+     "skillRank": 40,
+     "sources": 1,
+     "spellId": 2396
+    },
+    "2397": {
+     "category": "Cloaks",
+     "costs": {
+      "5": 200
+     },
+     "icon": 133759,
+     "level": 0,
+     "name": "Reinforced Linen Cape",
+     "skill": "Tailoring",
+     "skillRank": 35,
+     "sources": 1,
+     "spellId": 2397
+    },
+    "2402": {
+     "category": "Cloaks",
+     "costs": {
+      "5": 250
+     },
+     "icon": 133762,
+     "level": 0,
+     "name": "Woolen Cape",
+     "skill": "Tailoring",
+     "skillRank": 55,
+     "sources": 1,
+     "spellId": 2402
+    },
+    "2964": {
+     "category": "Reagents",
+     "costs": {
+      "5": 100
+     },
+     "icon": 132913,
+     "level": 0,
+     "name": "Bolt of Woolen Cloth",
+     "skill": "Tailoring",
+     "skillRank": 55,
+     "sources": 1,
+     "spellId": 2964
+    },
+    "3755": {
+     "category": "Bags",
+     "costs": {
+      "5": 100
+     },
+     "icon": 133622,
+     "level": 0,
+     "name": "Linen Bag",
+     "skill": "Tailoring",
+     "skillRank": 5,
+     "sources": 1,
+     "spellId": 3755
+    },
+    "3840": {
+     "category": "Gloves",
+     "costs": {
+      "5": 100
+     },
+     "icon": 132939,
+     "level": 0,
+     "name": "Heavy Linen Gloves",
+     "skill": "Tailoring",
+     "skillRank": 25,
+     "sources": 1,
+     "spellId": 3840
+    },
+    "3841": {
+     "category": "Bracers",
+     "costs": {
+      "5": 200
+     },
+     "icon": 132611,
+     "level": 0,
+     "name": "Green Linen Bracers",
+     "skill": "Tailoring",
+     "skillRank": 35,
+     "sources": 1,
+     "spellId": 3841
+    },
+    "3842": {
+     "category": "Leggings",
+     "costs": {
+      "5": 300
+     },
+     "icon": 134587,
+     "level": 0,
+     "name": "Handstitched Linen Britches",
+     "skill": "Tailoring",
+     "skillRank": 45,
+     "sources": 1,
+     "spellId": 3842
+    },
+    "3908": {
+     "costs": {
+      "5": 10
+     },
+     "icon": 136249,
+     "level": 1,
+     "name": "Apprentice Tailoring",
+     "profession": true,
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 3908,
+     "step": true
+    },
+    "3914": {
+     "category": "Leggings",
+     "costs": {
+      "5": 50
+     },
+     "icon": 134586,
+     "level": 0,
+     "name": "Brown Linen Pants",
+     "skill": "Tailoring",
+     "skillRank": 25,
+     "sources": 1,
+     "spellId": 3914
+    },
+    "7623": {
+     "category": "Robes and Vests",
+     "costs": {
+      "5": 50
+     },
+     "icon": 132662,
+     "level": 0,
+     "name": "Brown Linen Robe",
+     "skill": "Tailoring",
+     "skillRank": 25,
+     "sources": 1,
+     "spellId": 7623
+    },
+    "7624": {
+     "category": "Robes and Vests",
+     "costs": {
+      "5": 50
+     },
+     "icon": 132645,
+     "level": 0,
+     "name": "White Linen Robe",
+     "skill": "Tailoring",
+     "skillRank": 25,
+     "sources": 1,
+     "spellId": 7624
+    },
+    "8465": {
+     "category": "Dressed for the Occasion",
+     "costs": {
+      "5": 50
+     },
+     "icon": 135016,
+     "level": 0,
+     "name": "Simple Dress",
+     "skill": "Tailoring",
+     "skillRank": 25,
+     "sources": 1,
+     "spellId": 8465
+    },
+    "8776": {
+     "category": "Belts",
+     "costs": {
+      "5": 50
+     },
+     "icon": 132494,
+     "level": 0,
+     "name": "Linen Belt",
+     "skill": "Tailoring",
+     "skillRank": 15,
+     "sources": 1,
+     "spellId": 8776
+    },
+    "12045": {
+     "category": "Shoes",
+     "costs": {
+      "5": 50
+     },
+     "icon": 132539,
+     "level": 0,
+     "name": "Simple Linen Boots",
+     "skill": "Tailoring",
+     "skillRank": 20,
+     "sources": 1,
+     "spellId": 12045
+    },
+    "12046": {
+     "category": "Leggings",
+     "costs": {
+      "5": 300
+     },
+     "icon": 134591,
+     "level": 0,
+     "name": "Simple Kilt",
+     "skill": "Tailoring",
+     "skillRank": 50,
+     "sources": 1,
+     "spellId": 12046
+    },
+    "1229504": {
+     "category": "Camping",
+     "costs": {
+      "5": 100
+     },
+     "icon": 132484,
+     "level": 0,
+     "name": "Faction Banner",
+     "rankText": "Tier 1",
+     "skill": "Tailoring",
+     "skillRank": 20,
+     "sources": 1,
+     "spellId": 1229504
+    },
+    "1257368": {
+     "category": "Belts",
+     "costs": {
+      "5": 500
+     },
+     "icon": 236919,
+     "level": 0,
+     "name": "Novice Arcanist's Sash",
+     "skill": "Tailoring",
+     "skillRank": 35,
+     "sources": 1,
+     "spellId": 1257368
+    },
+    "1257369": {
+     "category": "Belts",
+     "costs": {
+      "5": 500
+     },
+     "icon": 236918,
+     "level": 0,
+     "name": "Novice Ardent's Sash",
+     "skill": "Tailoring",
+     "skillRank": 35,
+     "sources": 1,
+     "spellId": 1257369
     }
    },
    "sources": 1,
@@ -75651,6 +80122,50 @@
    "sources": 1,
    "tradeskill": true,
    "trainerType": 2
+  },
+  "265756": {
+   "lastSeen": "2026-12-04",
+   "name": "Genn Fairweather",
+   "positions": [
+    {
+     "instance": 2991,
+     "mapX": 0.5381,
+     "mapY": 0.8124,
+     "uiMap": 2521,
+     "worldX": 1943.4,
+     "worldY": 1238.2
+    }
+   ],
+   "services": {
+    "33388": {
+     "costs": {
+      "5": 900000
+     },
+     "icon": 136103,
+     "level": 40,
+     "name": "Apprentice Riding",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 33388
+    },
+    "33391": {
+     "abilities": [
+      "Apprentice Riding (Apprentice)"
+     ],
+     "costs": {
+      "5": 9000000
+     },
+     "icon": 136103,
+     "level": 60,
+     "name": "Journeyman Riding",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 33391
+    }
+   },
+   "sources": 1,
+   "tradeskill": false,
+   "trainerType": 0
   },
   "265944": {
    "lastSeen": "2026-12-04",

@@ -59,6 +59,20 @@
     "times": 2
    }
   ],
+  "npc:1311": [
+   {
+    "broadcastTextIds": [
+     3402
+    ],
+    "sexes": {
+     "female": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "어서 오십시오. 고독한 은둔자 선술집입니다. 마법에 재능이 있는 친구들이 모여 열정을 불태우는 곳이죠. 아, 화염 마법으로 불을 지른다는 건 아닙니다. 그냥 회포를 푼다는 말씀입죠. 헤헤... 뭘 도와드릴까요, 손님?",
+    "times": 2
+   }
+  ],
   "npc:14726": [
    {
     "broadcastTextIds": [
@@ -109,6 +123,16 @@
     "template": "broadcastText",
     "text": "마을에 다크문 축제가 시작되면 그 놀라운 구경거리들을 하나도 놓치지 마십시오!",
     "times": 1
+   }
+  ],
+  "npc:270581": [
+   {
+    "sexes": {
+     "female": 3
+    },
+    "sources": 1,
+    "text": "반갑습니다, 전사님.\r\n\r\n원하신다면 몸에 마법을 둘러 장비의 형상을 바꾸는 법을 알려 드릴 수 있습니다. 제 도움을 받으시겠습니까?",
+    "times": 3
    }
   ],
   "npc:277042": [
@@ -424,15 +448,15 @@
   "attribution": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
   "clientBuild": "1.60.1.71139",
   "collectedOn": {
-   "first": "2026-12-04",
-   "last": "2026-12-04"
+   "first": "2026-12-05",
+   "last": "2026-12-05"
   },
   "dataset": "texts",
   "license": "CC BY 4.0",
   "locale": "koKR",
   "product": "wowf",
   "schemaVersion": 1,
-  "sources": 1,
+  "sources": 2,
   "withheld": {
    "addon": {
     "books": 0,
