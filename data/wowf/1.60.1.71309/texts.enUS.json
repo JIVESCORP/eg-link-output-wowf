@@ -1,5 +1,20 @@
 {
  "books": {
+  "item:16785": {
+   "1": {
+    "texts": [
+     {
+      "sexes": {
+       "male": 1
+      },
+      "sources": 1,
+      "text": "This 3 page document is blank.",
+      "times": 1
+     }
+    ],
+    "title": "Rexxar's Testament"
+   }
+  },
   "item:5827": {
    "1": {
     "texts": [
@@ -78,6 +93,48 @@
     "times": 2
    }
   ],
+  "npc:10182": [
+   {
+    "broadcastTextIds": [
+     9013
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Greetings, $c. I am Rexxar, champion of the Horde, servant of Thrall, master to the beasts of the wilds.",
+    "times": 1
+   }
+  ],
+  "npc:10267": [
+   {
+    "broadcastTextIds": [
+     5551
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Hi $n!$B$BI have to work on my devices, but eventually... I'm going to need someone to get me dragon eggs!",
+    "times": 2
+   }
+  ],
+  "npc:10305": [
+   {
+    "broadcastTextIds": [
+     11484
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Invention, my dear $c, is two percent bottled inspiration, four percent solar exposure, six percent chance of thunderstorms clearing by mid-afternoon, and ninety-three percent Rumplesnicker.$B$BWait, did that add to one hundred? I've got my notes around here somewhere.",
+    "times": 1
+   }
+  ],
   "npc:10307": [
    {
     "sexes": {
@@ -88,18 +145,80 @@
     "times": 2
    }
   ],
+  "npc:10880": [
+   {
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "text": "Greetings and salutations, hero!  I have the latest news from both continents and points beyond for your consideration.",
+    "times": 1
+   }
+  ],
+  "npc:11044": [
+   {
+    "broadcastTextIds": [
+     7710
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Once, it is true, I was human. What might otherwise be a shortcoming works to our advantage, $n, for I know human weaknesses intimately.",
+    "times": 1
+   }
+  ],
   "npc:11139": [
    {
     "broadcastTextIds": [
      10753
     ],
     "sexes": {
-     "male": 1
+     "male": 2
+    },
+    "sources": 2,
+    "template": "broadcastText",
+    "text": "Where would you like to fly to?",
+    "times": 2
+   }
+  ],
+  "npc:11556": [
+   {
+    "broadcastTextIds": [
+     7138
+    ],
+    "sexes": {
+     "male": 2
     },
     "sources": 1,
     "template": "broadcastText",
-    "text": "Where would you like to fly to?",
+    "text": "We Timbermaw can grant you safe passage through the hold, however, you must prove yourself worthy of our aid.",
+    "times": 2
+   }
+  ],
+  "npc:11798": [
+   {
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "text": "Would you like a flight to Thunder Bluff, courtesy of the Cenarion Circle?",
     "times": 1
+   }
+  ],
+  "npc:11801": [
+   {
+    "broadcastTextIds": [
+     8695
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Don't listen to the hearts of the world - the answer lies within.  You know the truth.",
+    "times": 2
    }
   ],
   "npc:11833": [
@@ -142,18 +261,32 @@
     "times": 1
    }
   ],
+  "npc:11870": [
+   {
+    "broadcastTextIds": [
+     8873
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "I suppose you are here to be trained in the use of a new weapon?  Make it fast, I'm very busy!",
+    "times": 1
+   }
+  ],
   "npc:11900": [
    {
     "broadcastTextIds": [
      10753
     ],
     "sexes": {
-     "male": 1
+     "male": 2
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 1
+    "times": 2
    }
   ],
   "npc:12042": [
@@ -188,12 +321,13 @@
      7376
     ],
     "sexes": {
-     "female": 1
+     "female": 1,
+     "male": 1
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "$g Hey there cutie, you looking for a ride to Grom'gol? I hear it gets mighty steamy down in those jungles, maybe I could join you for a short vacation, show you a real jungle cat. : Come, take a trip to the wonderful, gorgeous, tropical jungles of Stranglethorn. That's right, you too can be spending your time sunbathing by the crystal blue waters while I stand here in this unbearable heat with nothing to look at but my brother Frezza all day! Enjoy your trip!;",
-    "times": 1
+    "times": 2
    }
   ],
   "npc:12137": [
@@ -210,18 +344,49 @@
     "times": 1
    }
   ],
+  "npc:1244": [
+   {
+    "broadcastTextIds": [
+     320921
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "The roots and ferns speak well of you, small one. Although I have many names, I answer to few. But you may call me Rethiel.$B$BAnd you must harken... for these lands weep from festered wounds, and I would charge you to heal them.",
+    "times": 2
+   }
+  ],
   "npc:12740": [
    {
     "broadcastTextIds": [
      10753
     ],
     "sexes": {
-     "male": 5
+     "male": 10
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 5
+    "times": 10
+   }
+  ],
+  "npc:1289": [
+   {
+    "broadcastTextIds": [
+     3376,
+     3377,
+     3382,
+     3383
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Best deals in all of Stormwind my friend, won't find any better. Now, what can I help you with?",
+    "times": 1
    }
   ],
   "npc:13177": [
@@ -406,12 +571,12 @@
      10564
     ],
     "sexes": {
-     "male": 1
+     "male": 5
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "$C, we have a great need for your help in Warsong Gulch against the Silverwing Sentinels.  And there is even greater honor and reputation with the Warsong Outriders to be gained as well!  Do you have the courage to enter battle?",
-    "times": 1
+    "times": 5
    }
   ],
   "npc:15116": [
@@ -466,18 +631,42 @@
     "times": 1
    }
   ],
+  "npc:15350": [
+   {
+    "broadcastTextIds": [
+     10863
+    ],
+    "sexes": {
+     "male": 4
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "War is upon us, $n.  It's time for every member of the Horde to answer the call and join the fight against the cowardly Alliance.",
+    "times": 4
+   }
+  ],
   "npc:16014": [
    {
     "broadcastTextIds": [
      11906
     ],
     "sexes": {
-     "male": 4
+     "male": 7
     },
     "sources": 2,
     "template": "broadcastText",
     "text": "Greetings, friend!  Can I interest you in some ectoplasmic capacitors?  Or perhaps a nice omni-directional spectral assimilator? ",
-    "times": 4
+    "times": 7
+   }
+  ],
+  "npc:16015": [
+   {
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "text": "What?! How did you sneak past my jail...er, minion out there? Well, I suppose it's for the best. Sales have been a little slow lately.\n\nHow may I fulfill your infernal needs, $c?",
+    "times": 1
    }
   ],
   "npc:16227": [
@@ -492,6 +681,35 @@
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
     "times": 2
+   }
+  ],
+  "npc:1937": [
+   {
+    "broadcastTextIds": [
+     296783
+    ],
+    "sexes": {
+     "female": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "The Dark Lady has put the challenge forth. Now it is up to the Royal Apothecary Society to develop a new plague. We shall bring Arthas and his wretched army to their knees.",
+    "times": 2
+   }
+  ],
+  "npc:216289": [
+   {
+    "broadcastTextIds": [
+     5989,
+     254676
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Greetings, young $c.",
+    "times": 1
    }
   ],
   "npc:227853": [
@@ -522,6 +740,34 @@
     "times": 6
    }
   ],
+  "npc:2389": [
+   {
+    "broadcastTextIds": [
+     10753
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Where would you like to fly to?",
+    "times": 2
+   }
+  ],
+  "npc:2399": [
+   {
+    "broadcastTextIds": [
+     8202
+    ],
+    "sexes": {
+     "male": 3
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "You're doing very well in the art of tailoring, I must admit. Now, let's see how good you REALLY are...",
+    "times": 3
+   }
+  ],
   "npc:2425": [
    {
     "broadcastTextIds": [
@@ -534,6 +780,46 @@
     "template": "broadcastText",
     "text": "Do not presume to speak to me as though you are my equal, $c. Sylvanas is my queen, and I will do as she bids.$B$BIf you do not show the proper respect, I assure you, we can find a more than suitable place for you in the Nether.$B$BBut there is no reason we cannot have words if you wish to aid the Dark Lady...",
     "times": 2
+   }
+  ],
+  "npc:2457": [
+   {
+    "broadcastTextIds": [
+     3397
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "No one's ever stolen anything out of here. Not in the whole history of... the whole history!",
+    "times": 1
+   },
+   {
+    "broadcastTextIds": [
+     3405
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Welcome to the Bank of Stormwind. We offer financial accounts and safety deposit boxes for valuable items. Do you already have an account with us $g sir : ma'am;?",
+    "times": 1
+   }
+  ],
+  "npc:250686": [
+   {
+    "broadcastTextIds": [
+     299234
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Praise to the Banshee Queen, it isn't often I have visitors out here.",
+    "times": 1
    }
   ],
   "npc:2519": [
@@ -592,6 +878,20 @@
     "times": 1
    }
   ],
+  "npc:257595": [
+   {
+    "broadcastTextIds": [
+     2821
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Welcome to my Inn, weary traveler. What can I do for you?",
+    "times": 1
+   }
+  ],
   "npc:266484": [
    {
     "broadcastTextIds": [
@@ -603,6 +903,20 @@
     "sources": 1,
     "template": "broadcastText",
     "text": "We paladins must earn our place amongst our Forsaken kin each day, lest we be judged as fanatics like the Scarlet Crusade. The light is not simply a tool of our foes, but a conduit for our righteous fury! It is in our devotion to the Dark Lady and the love of our home that we may channel the light to bring justice to our enemies.\r\n\r\nThe Banshee Queen keeps a close eye on us. Let her. She will see that our resolve shall never waver. We are Forsaken!",
+    "times": 1
+   }
+  ],
+  "npc:268": [
+   {
+    "broadcastTextIds": [
+     322132
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Greetings, $c! I have but one goal: the cataloging and recording of all knowledge related to the history of Duskwood and Darkshire. Perhaps you could help me in my endeavor?",
     "times": 1
    }
   ],
@@ -626,12 +940,12 @@
      321055
     ],
     "sexes": {
-     "male": 2
+     "male": 4
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Greetings, $c.\r\n\r\nI can show you how to weave magic about yourself to change the appearance of your equipment, if you so desire. Do you wish to utilize my services?",
-    "times": 2
+    "times": 4
    }
   ],
   "npc:272633": [
@@ -668,12 +982,26 @@
      10753
     ],
     "sexes": {
-     "male": 12
+     "male": 15
     },
     "sources": 3,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 12
+    "times": 15
+   }
+  ],
+  "npc:2934": [
+   {
+    "broadcastTextIds": [
+     212752
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Knowledge is both tool and weapon to those with the will to use it.",
+    "times": 1
    }
   ],
   "npc:2995": [
@@ -719,7 +1047,8 @@
    },
    {
     "broadcastTextIds": [
-     5989
+     5989,
+     254676
     ],
     "sexes": {
      "male": 1
@@ -899,24 +1228,36 @@
     ],
     "sexes": {
      "female": 1,
-     "male": 1
+     "male": 2
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "I guarantee this bank's security with my own blood, is that good enough for you?",
-    "times": 2
+    "times": 3
    },
    {
     "broadcastTextIds": [
      4621
     ],
     "sexes": {
-     "male": 2
+     "male": 3
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Would you rather trust your goods with a goblin?",
-    "times": 2
+    "times": 3
+   },
+   {
+    "broadcastTextIds": [
+     4617
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Besides the Grunts outside, my brothers and I fought at the battle of Hyjal. Any who seek to steal from the bank must face us first.",
+    "times": 1
    }
   ],
   "npc:3310": [
@@ -925,12 +1266,12 @@
      8122
     ],
     "sexes": {
-     "male": 9
+     "male": 12
     },
     "sources": 3,
     "template": "broadcastText",
     "text": "You haven't lived until you've looked down on the world from the back of a wind rider.",
-    "times": 9
+    "times": 12
    }
   ],
   "npc:3318": [
@@ -965,35 +1306,49 @@
      4617
     ],
     "sexes": {
-     "male": 3
+     "male": 6
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Besides the Grunts outside, my brothers and I fought at the battle of Hyjal. Any who seek to steal from the bank must face us first.",
-    "times": 3
+    "times": 6
    },
    {
     "broadcastTextIds": [
      4621
     ],
     "sexes": {
-     "male": 2
+     "male": 5
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Would you rather trust your goods with a goblin?",
-    "times": 2
+    "times": 5
    },
    {
     "broadcastTextIds": [
      4619
     ],
     "sexes": {
-     "male": 1
+     "male": 2
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "I guarantee this bank's security with my own blood, is that good enough for you?",
+    "times": 2
+   }
+  ],
+  "npc:3363": [
+   {
+    "broadcastTextIds": [
+     8148
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "You need to learn from someone who knows more than I do. Go talk to Josef Gregorian in Undercity. Well, what are you still doing here?",
     "times": 1
    }
   ],
@@ -1039,6 +1394,20 @@
     "times": 1
    }
   ],
+  "npc:3890": [
+   {
+    "broadcastTextIds": [
+     10520
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Throm'ka $c!  Are you ready to fight for the Horde at Warsong Gulch?",
+    "times": 1
+   }
+  ],
   "npc:4314": [
    {
     "broadcastTextIds": [
@@ -1072,12 +1441,12 @@
     ],
     "sexes": {
      "female": 1,
-     "male": 2
+     "male": 6
     },
     "sources": 3,
     "template": "broadcastText",
     "text": "How may I be of service?",
-    "times": 3
+    "times": 7
    }
   ],
   "npc:4552": [
@@ -1108,6 +1477,20 @@
     "times": 1
    }
   ],
+  "npc:4607": [
+   {
+    "broadcastTextIds": [
+     7164
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "What can this insignificant servant do for you, $n? Training perhaps?",
+    "times": 1
+   }
+  ],
   "npc:4949": [
    {
     "broadcastTextIds": [
@@ -1115,12 +1498,80 @@
     ],
     "sexes": {
      "female": 4,
-     "male": 5
+     "male": 9
     },
     "sources": 3,
     "template": "broadcastText",
     "text": "It would be wise to explain to you the depths at which our enemies will go to to hide themselves under our noses.$B$BKnow this first and foremost: our enemy is the Shadow Council. No matter what task I give you, or who I ask you to act against, know that one simple fact.$B$BMany cults exist within the Council, but only to hide its actions against the foolish.$B$BGroups like the Burning Blade, the Argus Wake, and the Searing Blade are all tools of the Council. Consider them one and the same.",
-    "times": 9
+    "times": 13
+   },
+   {
+    "sexes": {
+     "male": 2
+    },
+    "sources": 2,
+    "text": "<Thrall laughs.>\n\nSo much to learn still, skyborne.\n\nYou are too young to remember the wars and bloodshed of ages past. Too young to remember the burden of the curse carried by our people.\n\nOur position with the Alliance right now is a tenuous one. Skirmishes and smaller battles do take place, but there is peace - something our people have not known for millennia. Would you give this up and plunge us into the maw of chaos again but against a new foe? One that will not rest until we are all destroyed?",
+    "times": 2
+   },
+   {
+    "broadcastTextIds": [
+     8319
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 2,
+    "template": "broadcastText",
+    "text": "<Thrall laughs.>$B$BNoted... Now pay attention, $n. The Black Dragonflight brood mother, Onyxia, has been flushed out from her position of power in Stormwind. She has escaped, fleeing to her lair in Dustwallow Marsh.$B$BShe cannot be allowed to live in such close proximity to our capital cities. We must strike before being struck!$B$BI want her destroyed, $n. ",
+    "times": 2
+   },
+   {
+    "broadcastTextIds": [
+     8313
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 2,
+    "template": "broadcastText",
+    "text": "Indeed. The brood mother of the Black Dragonflight had used illusion and trickery to disguise herself as a member of the royal court. Worse yet, she had assumed control of the current Highlord of Stormwind, Bolvar Fordragon.$B$BIt is no wonder that such foolish military decisions had been made. The movement of the Alliance forces as of late had left us scratching our heads. We now understand that the Black Flight was attempting to divide the empire - destroy it from within.",
+    "times": 2
+   },
+   {
+    "broadcastTextIds": [
+     8311
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 2,
+    "template": "broadcastText",
+    "text": "It would appear as if the influence of the Black Dragonflight had extended beyond the borders of the Burning Steppes and into the kingdom of Stormwind itself! The usurper has since been unmasked and ousted.",
+    "times": 2
+   },
+   {
+    "broadcastTextIds": [
+     8317
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 2,
+    "template": "broadcastText",
+    "text": "No, $n, you did not. I do not fault you, however, as yours is a mind much like mine was as a youth: Impetuous, rebellious, and often without a single coherent thought! Traits I can no longer afford to express.$B$BEnough lamenting. $R, I have a task for you; one that you may not survive. ",
+    "times": 2
+   },
+   {
+    "broadcastTextIds": [
+     8309
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 2,
+    "template": "broadcastText",
+    "text": "The Shattered Hand has been able to place spies throughout the upper citadel of Blackrock. Though the information gathering process has been slow, we have made discoveries that cannot be ignored.",
+    "times": 2
    },
    {
     "broadcastTextIds": [
@@ -1133,74 +1584,6 @@
     "template": "broadcastText",
     "text": "All members of the Horde are equal in my eyes, $n. We have all suffered many burdens, and if it were not for wisdom and honor, then we would be no better than the Scourge or my people while our blood was tainted by the demon Mannoroth.$B$BIt is your duty to aid the Horde and to defend our way of life. But it is also your duty to know when quarter and compassion should be given to friend and foe alike.$B$BUnderstand this well. This is the new Horde, not some demon-spawned army who lack freewill.",
     "times": 2
-   },
-   {
-    "sexes": {
-     "male": 1
-    },
-    "sources": 1,
-    "text": "<Thrall laughs.>\n\nSo much to learn still, skyborne.\n\nYou are too young to remember the wars and bloodshed of ages past. Too young to remember the burden of the curse carried by our people.\n\nOur position with the Alliance right now is a tenuous one. Skirmishes and smaller battles do take place, but there is peace - something our people have not known for millennia. Would you give this up and plunge us into the maw of chaos again but against a new foe? One that will not rest until we are all destroyed?",
-    "times": 1
-   },
-   {
-    "broadcastTextIds": [
-     8319
-    ],
-    "sexes": {
-     "male": 1
-    },
-    "sources": 1,
-    "template": "broadcastText",
-    "text": "<Thrall laughs.>$B$BNoted... Now pay attention, $n. The Black Dragonflight brood mother, Onyxia, has been flushed out from her position of power in Stormwind. She has escaped, fleeing to her lair in Dustwallow Marsh.$B$BShe cannot be allowed to live in such close proximity to our capital cities. We must strike before being struck!$B$BI want her destroyed, $n. ",
-    "times": 1
-   },
-   {
-    "broadcastTextIds": [
-     8313
-    ],
-    "sexes": {
-     "male": 1
-    },
-    "sources": 1,
-    "template": "broadcastText",
-    "text": "Indeed. The brood mother of the Black Dragonflight had used illusion and trickery to disguise herself as a member of the royal court. Worse yet, she had assumed control of the current Highlord of Stormwind, Bolvar Fordragon.$B$BIt is no wonder that such foolish military decisions had been made. The movement of the Alliance forces as of late had left us scratching our heads. We now understand that the Black Flight was attempting to divide the empire - destroy it from within.",
-    "times": 1
-   },
-   {
-    "broadcastTextIds": [
-     8311
-    ],
-    "sexes": {
-     "male": 1
-    },
-    "sources": 1,
-    "template": "broadcastText",
-    "text": "It would appear as if the influence of the Black Dragonflight had extended beyond the borders of the Burning Steppes and into the kingdom of Stormwind itself! The usurper has since been unmasked and ousted.",
-    "times": 1
-   },
-   {
-    "broadcastTextIds": [
-     8317
-    ],
-    "sexes": {
-     "male": 1
-    },
-    "sources": 1,
-    "template": "broadcastText",
-    "text": "No, $n, you did not. I do not fault you, however, as yours is a mind much like mine was as a youth: Impetuous, rebellious, and often without a single coherent thought! Traits I can no longer afford to express.$B$BEnough lamenting. $R, I have a task for you; one that you may not survive. ",
-    "times": 1
-   },
-   {
-    "broadcastTextIds": [
-     8309
-    ],
-    "sexes": {
-     "male": 1
-    },
-    "sources": 1,
-    "template": "broadcastText",
-    "text": "The Shattered Hand has been able to place spies throughout the upper citadel of Blackrock. Though the information gathering process has been slow, we have made discoveries that cannot be ignored.",
-    "times": 1
    }
   ],
   "npc:5594": [
@@ -1251,12 +1634,12 @@
      2545
     ],
     "sexes": {
-     "male": 5
+     "male": 7
     },
-    "sources": 2,
+    "sources": 3,
     "template": "broadcastText",
     "text": "It is not yet your time. I shall aid your journey back to the realm of the living... for a price.",
-    "times": 5
+    "times": 7
    }
   ],
   "npc:6568": [
@@ -1271,6 +1654,62 @@
     "template": "broadcastText",
     "text": "If tailoring is your thing, Vizzklick will most definitely have your supplies. Take a look around, $n, and let me know if you wish to purchase something!",
     "times": 1
+   }
+  ],
+  "npc:6726": [
+   {
+    "broadcastTextIds": [
+     10753
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Where would you like to fly to?",
+    "times": 1
+   }
+  ],
+  "npc:6727": [
+   {
+    "broadcastTextIds": [
+     2821
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Welcome to my Inn, weary traveler. What can I do for you?",
+    "times": 1
+   }
+  ],
+  "npc:6739": [
+   {
+    "broadcastTextIds": [
+     2824
+    ],
+    "sexes": {
+     "female": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Rest your weary bones for a spell.",
+    "times": 2
+   }
+  ],
+  "npc:6740": [
+   {
+    "broadcastTextIds": [
+     2821
+    ],
+    "sexes": {
+     "male": 8
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Welcome to my Inn, weary traveler. What can I do for you?",
+    "times": 8
    }
   ],
   "npc:6741": [
@@ -1343,6 +1782,34 @@
     "times": 2
    }
   ],
+  "npc:7683": [
+   {
+    "broadcastTextIds": [
+     4139
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Welcome to Blue Moon Odds and Ends, $c.  If you have any questions, please let me know.",
+    "times": 1
+   }
+  ],
+  "npc:7733": [
+   {
+    "broadcastTextIds": [
+     5983
+    ],
+    "sexes": {
+     "male": 4
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Ah a visitor! Must be an adventurer, we don't get many tourists down this way. Grab a chair and a drink, make yourself comfortable. Say, you look like you have some meat on your bones. You thinkin about competing in the cage matches?",
+    "times": 4
+   }
+  ],
   "npc:7771": [
    {
     "broadcastTextIds": [
@@ -1357,18 +1824,56 @@
     "times": 2
    }
   ],
+  "npc:7775": [
+   {
+    "broadcastTextIds": [
+     4719
+    ],
+    "sexes": {
+     "male": 6
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Hi there! The name's Gregan. What can I do for ya?",
+    "times": 6
+   },
+   {
+    "broadcastTextIds": [
+     4828
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Heh, heh... Quite the inquisitive one, aren't ya, $n? Well, here's what you need to do.$B$BNorth of here, in the old ruins, lives a very disagreeable gnoll by the name of Miblon Snarltooth. He guards the only Evoroot I know of, but he watches it night and day! Seems like he never even sleeps!$B$BWhat you can do, is bribe him. I can sell you some bait that he'll find tasty -- just put it down near him and that will distract him long enough for you to grab the Evoroot. Good luck!",
+    "times": 2
+   },
+   {
+    "broadcastTextIds": [
+     4722
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Sure thing, $n. You look like you can be trusted... Trustworthy! I can spot that a mile away...$B$BAnyway, back to what I was sayin'. Takes one Evoroot plant to make the Videre Elixir. The rest 'a the ingredients are trivial really, but the Evoroot, well, that can be a bit tricky to get.",
+    "times": 2
+   }
+  ],
   "npc:7824": [
    {
     "broadcastTextIds": [
      10753
     ],
     "sexes": {
-     "male": 7
+     "male": 9
     },
     "sources": 3,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 7
+    "times": 9
    }
   ],
   "npc:7853": [
@@ -1425,6 +1930,18 @@
     "template": "broadcastText",
     "text": "Through my studies, I see that defeating the god Hakkar's avatar has weakened him.  But the bulk of his strength remains, lurking at the far end of the Nether.$B$BYou have defeated his avatar once, $n.  Perhaps if you defeat it again you can further weaken the god so that, one day, we might face his true self.$B$BI have prepared a spell that you may use to again summon an avatar of Hakkar within the Sanctum of the Fallen God.  Do you want to confront it once again?",
     "times": 2
+   },
+   {
+    "broadcastTextIds": [
+     4565
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Greetings, $c.  Though time and drink have dulled my outer senses, my inner eyes remain strong.",
+    "times": 1
    }
   ],
   "npc:8587": [
@@ -1469,6 +1986,62 @@
     "times": 1
    }
   ],
+  "npc:8737": [
+   {
+    "broadcastTextIds": [
+     4942
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "It's a secret to everybody... including me!$B$BI'm glad you found me -- it's a good thing I'm not hiding in a bush or underneath a rock, isn't it?",
+    "times": 1
+   }
+  ],
+  "npc:9117": [
+   {
+    "broadcastTextIds": [
+     5185
+    ],
+    "sexes": {
+     "male": 3
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Thanks to you, we can now unlock the secrets of the crystals and the mysterious pylons, $n. If you need more information at any time, please come back and visit me again!",
+    "times": 3
+   }
+  ],
+  "npc:9298": [
+   {
+    "broadcastTextIds": [
+     7307
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Hello! What brings you to Winterspring? These cold and vast lands may seem dismal, but this is a place of many secrets...",
+    "times": 2
+   }
+  ],
+  "npc:9299": [
+   {
+    "broadcastTextIds": [
+     4825
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Very few seek me out... What may I do for you?",
+    "times": 1
+   }
+  ],
   "npc:9356": [
    {
     "broadcastTextIds": [
@@ -1480,6 +2053,20 @@
     "sources": 1,
     "template": "broadcastText",
     "text": "If we are to make these new lands ours then we must have places to rest our battle weary bodies. Lay your axe by the fire and share the stories of your mighty battles.",
+    "times": 1
+   }
+  ],
+  "npc:9467": [
+   {
+    "broadcastTextIds": [
+     4760
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Grumble, grumble...",
     "times": 1
    }
   ],
@@ -1513,6 +2100,16 @@
   ]
  },
  "greeting": {
+  "npc:2121": [
+   {
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "text": "Information... With our scouts and agents, we control the flow of information in Lordaeron. Scourge movements, their holdings, all underneath our watchful eyes...",
+    "times": 1
+   }
+  ],
   "npc:247473": [
    {
     "sexes": {
@@ -1543,6 +2140,36 @@
     "times": 1
    }
   ],
+  "npc:265": [
+   {
+    "sexes": {
+     "male": 4
+    },
+    "sources": 1,
+    "text": "I have sensed your coming for quite some time, $N.  It was written in the pattern of the stars.",
+    "times": 4
+   }
+  ],
+  "npc:382": [
+   {
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "text": "I don't have time to chat, citizen, but if you're willing to give us a hand against the orcs, then I'll find a use for you.",
+    "times": 1
+   }
+  ],
+  "npc:633": [
+   {
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "text": "It's dark times that have come, $c... All too soon will we lose everything... When the Light will forsake all but those who truly walk under the Light.",
+    "times": 2
+   }
+  ],
   "npc:6986": [
    {
     "sexes": {
@@ -1556,11 +2183,11 @@
   "npc:7876": [
    {
     "sexes": {
-     "male": 3
+     "male": 4
     },
-    "sources": 1,
+    "sources": 2,
     "text": "Some people wonder what we're doing out here in the desert.  Well... if I told you, then you'd stay and try to make our profits!",
-    "times": 3
+    "times": 4
    }
   ],
   "object:2076": [
@@ -1578,15 +2205,15 @@
   "attribution": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
   "clientBuild": "1.60.1.71309",
   "collectedOn": {
-   "first": "2026-12-05",
-   "last": "2026-12-06"
+   "first": "2026-12-07",
+   "last": "2026-12-07"
   },
   "dataset": "texts",
   "license": "CC BY 4.0",
   "locale": "enUS",
   "product": "wowf",
   "schemaVersion": 1,
-  "sources": 6,
+  "sources": 7,
   "withheld": {
    "addon": {
     "books": 0,
@@ -1603,6 +2230,49 @@
   }
  },
  "quests": {
+  "5": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:288": 1
+     },
+     "template": "questCache",
+     "text": "I've been stuck hiding in this ghost town for weeks, and I haven't eaten anything but grubs and weeds!  I need some decent food, and I'm willing to trade well for it.$B$BBring me a feast and I'll pay you handsomely.$B$BI heard Chef Grual at the Scarlet Raven Tavern in Darkshire makes very good Dusky Crab Cakes...",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "text": "You need some Crab Cakes, do you?  Well I might be able to cook some up for you...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:288": 1
+     },
+     "template": "questCache",
+     "text": "Speak with Chef Grual.",
+     "times": 1
+    }
+   ]
+  },
   "10": {
    "complete": [
     {
@@ -1646,6 +2316,152 @@
     }
    ]
   },
+  "56": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:264": 1
+     },
+     "template": "questCache",
+     "text": "As Commander of The Night Watch it is my sworn duty to protect the citizens of Darkshire.  Stormwind has retracted their commissioned guards from their posts here, leaving us to our own devices.$b$bIf you feel worthy of the task, we need your help! Assist The Night Watch by venturing forth into Tranquil Gardens, just south of Darkshire, and slaying 8 Skeletal Warriors and 6 Skeletal Mages.  The undead threat must be thwarted!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:264": 1
+     },
+     "text": "Splendid, $N.  For your service to the people of Darkshire you shall be rewarded.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:264": 1
+     },
+     "template": "questCache",
+     "text": "Commander Althea Ebonlocke of Darkshire wants you to kill 8 Skeletal Warriors and 6 Skeletal Mages.",
+     "times": 1
+    }
+   ]
+  },
+  "57": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:264": 1
+     },
+     "template": "questCache",
+     "text": "$n, I'm getting reports of an undead infestation in the forest!  If you're up to the job, journey to the Raven Hill graveyard and slay 15 of those vile Skeletal Fiends and 15 Skeletal Horrors.  There are also reports of skeletons just south of Darkshire, in and around Tranquil Gardens Cemetery.  The undead must be driven from Duskwood!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:264": 1
+     },
+     "template": "questCache",
+     "text": "Commander Althea Ebonlocke of Darkshire wants you to kill 15 Skeletal Fiends and 15 Skeletal Horrors.",
+     "times": 1
+    }
+   ]
+  },
+  "66": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "template": "questCache",
+     "text": "Last night a horrible disturbance rippled through my veins.  I sensed that my granddaughter, Alyssa, was in great danger.  I consulted the cards and Death stared up at me from the table.$b$bAfter taking a long journey through a dark trance I was able to uncover a clue to this terrifying mystery.  A name came to me, the name of Stalvan.$b$bSeek out the Clerk in the Town Hall and see if you can find out more about this character.  I fear for us all.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:267": 1
+     },
+     "text": "Ah so Madame Eva sent you. . . .",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "template": "questCache",
+     "text": "Seek out the Clerk Daltry in the Darkshire Town Hall.",
+     "times": 1
+    }
+   ]
+  },
+  "67": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:267": 1
+     },
+     "template": "questCache",
+     "text": "Stalvan, eh?  Let me check the town registry.$b$bStalvan. . .Stalvan. . .let's see.  Ah, here we go!  I have a record of a Mr. Stalvan Mistmantle.  The last recorded address is the Moonbrook Schoolhouse.  My, talk about outdated!$b$bDo me a favor will you, friend?  If you happen to go out to Moonbrook, let me know if you get any update on this fellow.  I like to keep the records clean.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:267": 1
+     },
+     "template": "questCache",
+     "text": "Travel to the Moonbrook Schoolhouse and bring back any updated information about Stalvan to Clerk Daltry.",
+     "times": 1
+    }
+   ]
+  },
   "82": {
    "progress": [
     {
@@ -1657,6 +2473,262 @@
       "npc:5594": 1
      },
      "text": "You're Junior Surveyor $N, yes?  Quickly now, there is a dire situation at hand!  Do you have the insect parts that Fizzledowser said you would?!",
+     "times": 1
+    }
+   ]
+  },
+  "89": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:341": 1
+     },
+     "template": "questCache",
+     "text": "During the last orc invasion we were forced to smelt our iron down to make bullets, swords and armor.  We sent word to Stormwind for a new shipment of materials but a band of Redridge gnolls hijacked the caravan and ran off into the hills behind Lakeshire.$b$bNow we're coming up short on supplies to get this bridge rebuilt.  If you can bring me 5 iron pikes and 5 iron rivets, $n, I'll make sure you're rewarded. $b$bNow let's get to work!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:341": 1
+     },
+     "text": "Great work, $N.  These supplies will help the bridge effort immensely.  We'll get this beauty shored up in no time.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:341": 1
+     },
+     "template": "questCache",
+     "text": "Bring 5 Iron Pikes and 5 Iron Rivets to Foreman Oslow in Lakeshire.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:341": 1
+     },
+     "text": "This bridge isn't going to build itself!  Now where are those iron pikes and iron rivets?",
+     "times": 1
+    }
+   ]
+  },
+  "90": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "template": "questCache",
+     "text": "Seasoned Wolf Kabobs are a house favorite!  Sure, I can make you some.  But first I'll need the supplies.  Bring me 10 Lean Wolf Flanks. Given the many wolves here in the forest, I am sure finding the Flanks will be no problem.  Fortunately for you, I just received my recent shipment of Stormwind Seasoning Herbs, so all I need are the flanks to get started.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "text": "Very nice work, $N!  Enjoy the delicacy known as Seasoned Wolf Kabob!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "template": "questCache",
+     "text": "Gather 10 Lean Wolf Flanks and return to Chef Grual in Darkshire.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "text": "Were you able to find 10 Lean Wolf Flanks yet?",
+     "times": 1
+    }
+   ]
+  },
+  "91": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:900": 1
+     },
+     "text": "The Court of Lakeshire recognizes your commitment to justice, $N.  By enforcing the laws of the Kingdom you have helped uphold the justice of the land.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:900": 1
+     },
+     "text": "Turn in 10 Shadowhide Pendants to me, and you shall be rewarded.",
+     "times": 1
+    }
+   ]
+  },
+  "93": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "template": "questCache",
+     "text": "I'll let you in on a little secret - Dusky \"Crab\" Cakes are really made from spider legs!  I know it's a bit disgusting, but the cakes have a nice, tangy flavor and make great snacks!  Bring me Gooey Spider Legs and I'll whip you up a few of them.$B$BI hear Venom Web Spiders are a good source - they nest to the north, between the foothills and the river. ",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "text": "Ah yes, a nice clutch of legs you have there!  Let me just get these seasoned with my secret spices (no looking!) and get them to skittering on a skillet for a while...\n\nAnd, although Dusky Crab Cakes are my specialty and I won't give out the recipe, here's the recipe for a dish that's almost as good.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "template": "questCache",
+     "text": "Gather 6 Gooey Spider Legs and bring them to Chef Grual in Darkshire.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "text": "Hail, $N.  Did you get those Gooey Spider Legs yet?",
+     "times": 1
+    }
+   ]
+  },
+  "95": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:311": 1
+     },
+     "template": "questCache",
+     "text": "I used to work one of the farms to the southeast...until Dark Riders from Deadwind Pass descended upon my farm and slaughtered my family when I was away!$B$BWhen I returned I saw a shadowy figure skulking near my barn, burying something.  He fled before I could catch him, and I couldn't linger for I was hot on the heels of the Dark Riders.  So I never discovered what was hidden.$B$BIf you can find what that shadowy figure buried, I would be grateful.  The hiding spot is behind the old stump near my barn.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:311": 1
+     },
+     "template": "questCache",
+     "text": "Go to Sven's Farm and find what was buried behind the old stump.",
+     "times": 1
+    }
+   ]
+  },
+  "101": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "template": "questCache",
+     "text": "As the mystical taint creeps through the forest, the need for self-protection is undeniable, $n.  The winds whisper to me and they speak of a great danger which waits patiently for you in the near future.$b$bIf you wish to protect yourself, noble $c, bring to me 10 ghoul fangs, 10 skeleton fingers and 5 vials of spider venom.  For you I shall enchant a Totem of Infliction which will harm those who attempt violent acts against you.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "template": "questCache",
+     "text": "Bring 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom to Madame Eva in Darkshire.",
      "times": 1
     }
    ]
@@ -1700,6 +2772,434 @@
       "npc:7724": 1
      },
      "text": "Well Junior Surveyor $N, has ol' Pestlezugg got that report ready yet?",
+     "times": 1
+    }
+   ]
+  },
+  "125": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:341": 1
+     },
+     "text": "Excellent recovery, $N!  I never thought I'd see these tools again.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:341": 1
+     },
+     "text": "Were you able to find my tools?",
+     "times": 1
+    }
+   ]
+  },
+  "126": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:415": 1
+     },
+     "text": "Again, thank you for your help.  The Stormwind army is so busy dealing with the orcs, they don't have the troops to protect Redridge from local threats like the gnolls.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:415": 1
+     },
+     "text": "Yowler is a dangerous creature, $N.  If you're not ready for him, I understand.",
+     "times": 1
+    }
+   ]
+  },
+  "128": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:903": 1
+     },
+     "text": "I see you have fought valiantly against the Blackrock Clan, $C.  Your service to our township is great indeed.",
+     "times": 1
+    }
+   ]
+  },
+  "148": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:289": 1
+     },
+     "template": "questCache",
+     "text": "Oh, what is a poor old man to do?  I need some supplies from Darkshire, but the village is so far away and I am so old and feeble...I would never make the trip.$B$BCan you go to Darkshire and bring me back some Ghost Hair Thread?  You can get it from Madame Eva at her home on the Darkshire square.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "text": "Ah, Ghost Hair Thread is what you need, is it?  I'm afraid I have none in stock, but I can make some for you...if you can supply the ghost hair.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:289": 1
+     },
+     "template": "questCache",
+     "text": "Speak with Madame Eva.",
+     "times": 1
+    }
+   ]
+  },
+  "149": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "template": "questCache",
+     "text": "There is a poor, sad spirit, Blind Mary, who haunts an old farm house in the hills south of Darkshire.$B$BHere, take this Spectral Comb and ask Blind Mary to comb her hair.  Then bring back the comb and I will glean from it the Ghost Hair I'll need for the thread.$B$BAnd take care, for dark things now lurk near that house...",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:302": 1
+     },
+     "text": "What is this?  A comb?  It's lovely!  And it glides through my hair as if it weren't the stiff, stringy horror that it is.\n\nOh, if only I had a mirror...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Spectral Comb to Blind Mary.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:302": 1
+     },
+     "text": "<Sob> Oh please, don't look at me!  I tore out these eyes with my own hands, but I can still feel your gaze!\n\nI'm hideous!  Hideous!  Please, look away!!",
+     "times": 1
+    }
+   ]
+  },
+  "154": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:302": 1
+     },
+     "template": "questCache",
+     "text": "NO!!!!!$B$BTake it, take this comb away from me!$B$BI'm a monster, and no one will ever think me lovely again!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "text": "I can make a spool of Ghost Hair Thread with this, and have a few strands to spare.  Here are some coins for those extra strands.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:302": 1
+     },
+     "template": "questCache",
+     "text": "Return the Ghost Hair Comb to Madame Eva in Darkshire.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "text": "I sense that you have seen Blind Mary.  You have my Comb...?",
+     "times": 1
+    }
+   ]
+  },
+  "157": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "template": "questCache",
+     "text": "Here is your thread, $n.  It has a thousand uses, from binding evil spirits to sewing life into inanimate objects.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:265": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Ghost Hair Thread to Abercrombie, in his shack north of the Raven Hill Cemetery.",
+     "times": 1
+    }
+   ]
+  },
+  "163": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:633": 1
+     },
+     "template": "questCache",
+     "text": "Something's amiss at Raven Hill, $n. Calor swears that someone--or something--is haunting the buildings there. Two nights running he's noticed the shadows moving, and the third before that he says he saw light in one of the windows.$b$bIf, as you say, you care about the safety of Duskwood, find out what monster haunts in Raven Hill.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:288": 1
+     },
+     "text": "No! Please don't kill me! It's just me... Jitters!! They're everywhere... I can't escape them! Monsters in Raven Hill? N-n-n-o... couldn't be. Only harmless Jitters.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:633": 1
+     },
+     "template": "questCache",
+     "text": "Find out what is haunting Raven Hill.",
+     "times": 1
+    }
+   ]
+  },
+  "164": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:633": 1
+     },
+     "template": "questCache",
+     "text": "Do you know Sven? Now, there is a man who does the work of the Light! He and his followers keep a camp at the northwestern edge of Duskwood.$b$bUnfortunately, because they are so few, they cannot even spare a man to fetch supplies from town. Will you deliver these supplies to him?",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:311": 1
+     },
+     "text": "These supplies will be most useful. The aid of the Carevin family is always appreciated. Here is a little something for your trouble.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:633": 1
+     },
+     "template": "questCache",
+     "text": "Deliver the supplies to Sven.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:311": 1
+     },
+     "text": "You look a sturdy type, $c. Have you come to join our fight?",
+     "times": 1
+    }
+   ]
+  },
+  "165": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:633": 1
+     },
+     "template": "questCache",
+     "text": "There was an old man who used to come into town to buy supplies rather frequently, but I haven't seen him for quite some time now. He lives out in a shack overlooking Raven Hill cemetery, if I remember correctly. Perhaps you should go see if something is amiss.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:289": 1
+     },
+     "text": "Elaine Carevin? Hehe, oh yes... of course, the Carevins.\n\nNo, nothing's wrong but it is hard for me to go into town now. The roads are dangerous and I'm not getting any younger. Maybe you can do an old man some favors?",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:633": 1
+     },
+     "template": "questCache",
+     "text": "Check on the old man in the shack near Raven Hill cemetery.",
+     "times": 1
+    }
+   ]
+  },
+  "173": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:663": 1
+     },
+     "template": "questCache",
+     "text": "Darkness seems drawn inexorably to Duskwood. Master Carevin's quest is the expulsion of evil and heresy. Through our efforts are the people of Darkshire kept safe.$b$bYou believe yourself worthy to join us?$b$bI once thought as you. Disillusioned by the complacency of the Watch, I joined Master Carevin. If you wish to prove yourself, it will not be through words.$b$bTest your skills against the Nightbane Shadow Weaver worgen in Brightwood Grove--bright, hah!--and the Rotting Orchard.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:663": 1
+     },
+     "template": "questCache",
+     "text": "Kill 6 Nightbane Shadow Weaver worgen for Calor in Darkshire.",
      "times": 1
     }
    ]
@@ -1803,6 +3303,388 @@
     }
    ]
   },
+  "219": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:349": 1
+     },
+     "template": "questCache",
+     "text": "At last, friends of the Alliance!$b$bHelp... please... $b$bThe last thing I remember these foul Orcs overpowered our regiment.  Most the men were killed. I took a strong blow to the head and everything went black. Now I am held captive in this cave.  Help me, I am hurt badly.$b$bI'll need help getting back to town... please... you're my last hope...",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:382": 1
+     },
+     "text": "You have served the Kingdom well, $C.  Thank you for assisting Corporal Keeshan with his escape from those dreaded Blackrock Orcs.  You shall be rewarded for your brave acts this day.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:349": 1
+     },
+     "template": "questCache",
+     "text": "Protect Corporal Keeshan on the journey back to Redridge.",
+     "times": 1
+    }
+   ]
+  },
+  "226": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:893": 1
+     },
+     "template": "questCache",
+     "text": "Sven and I have dangerous days ahead of us, what with the Necromancer to the east and all.  And out here alone as we are, we have to hunt for our own food.  It seems every time I'm heading back to camp with some meat on me, starving or rabid dire wolves come out of the forest wanting a bite.  It goes without saying, living out here is dangerous work!$B$BBut if you can rid us of some of those wolves, we'd have an easier time of it.  They mostly prowl north and east of here, near the river.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:893": 1
+     },
+     "template": "questCache",
+     "text": "Kill 12 Starving Dire Wolves and 8 Rabid Dire Wolves, then return to Lars at Sven's Camp on the western border of Duskwood.",
+     "times": 1
+    }
+   ]
+  },
+  "240": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "template": "questCache",
+     "text": "And here we are - \"Crab\" Cakes ala Grual!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:272": 1
+     },
+     "template": "questCache",
+     "text": "Return to Jitters with the Dusky Crab Cakes.",
+     "times": 1
+    }
+   ]
+  },
+  "276": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1244": 1
+     },
+     "text": "By reducing the gnolls' numbers, you have tended to the health of the Wetlands. Although my faith in your people has been taxed in the past, $r, it may yet be restored.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1244": 1
+     },
+     "text": "Your task is still at hand, young $c.",
+     "times": 1
+    }
+   ]
+  },
+  "277": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1244": 1
+     },
+     "template": "questCache",
+     "text": "The Mosshides are cutting the trees of the Wetlands, using the trees' flesh to warm themselves with fire. I will suffer this pain no longer!$B$BRid the Mosshides of their crude flints, the tools they use to make fire. The flints are borne by all Mosshides except the smaller Mosshide gnolls and Mosshide mongrels.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1244": 1
+     },
+     "template": "questCache",
+     "text": "Bring Rethiel the Greenwarden 9 Crude Flints.",
+     "times": 1
+    }
+   ]
+  },
+  "279": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1242": 1
+     },
+     "text": "Ah, well done $N.\n\nAccept this as payment for fulfillment of your contract with the Merchant Marines.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1242": 1
+     },
+     "text": "Our merchants will not be safe until we are rid of Gobbler and those Murlocs.",
+     "times": 1
+    }
+   ]
+  },
+  "281": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1242": 1
+     },
+     "template": "questCache",
+     "text": "Not long ago a merchant vessel, the Blind Princess, was raided by Murlocs.  Although the ship escaped intact, much of its cargo was dragged overboard by the creatures, including a very valuable statuette of Terenas Menethil.  We want that statuette recovered.$B$BSearch the coastal Murloc hovels for crates, barrels and other evidence of lost cargo.  Find the Menethil Statuette and return it to me.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1242": 1
+     },
+     "template": "questCache",
+     "text": "Search the crates and barrels at the coastal Murloc camps.",
+     "times": 1
+    }
+   ]
+  },
+  "294": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1078": 1
+     },
+     "template": "questCache",
+     "text": "The situation is severe, that much is for sure. When we uncovered these bones it attracted the Raptors. These filthy beasts killed my brethren and trapped me, Merrin and the poor Prospector up here.$b$bHelp clear the Wetlands of these Raptors, $n. Mottled Raptors and Mottled Screechers are just West of the bluff there. Kill 10 of each, if you can.$b$bThat will be a good start to the vengeance I have planned for them.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1078": 1
+     },
+     "template": "questCache",
+     "text": "Ormer Ironbraid at the Whelgar Excavation Site wants you to kill 10 Mottled Screechers and 10 Mottled Raptors.",
+     "times": 1
+    }
+   ]
+  },
+  "299": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1077": 1
+     },
+     "template": "questCache",
+     "text": "Just before the invasion I uncovered a large tablet called the Goaz Stone. The translated text breaks off in 4 places. The text speaks of a \"divine plan\" and a \"doomed prophecy.\"$b$bI fear we are running out of time. I am too old to go down and brave those beasts. But you are strong.$b$bScour the excavation site and uncover the 4 missing tablet fragments: Ados, Modr, Golm and Neru. Search for them in ancient artifacts or where the soil is loose. Bring them to me so I can begin unlocking the mystery!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1077": 1
+     },
+     "template": "questCache",
+     "text": "Prospector Whelgar wants you to scour the excavation site in search of the 4 missing tablet fragments: Ados, Modr, Golm and Neru.",
+     "times": 1
+    }
+   ]
+  },
+  "305": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2096": 2
+     },
+     "template": "questCache",
+     "text": "You cannot imagine how worried I have been.$b$bMy wife, Merrin, has been sending me letters each week for the past month. She is part of the Whelgar Excavation team. But it has been nearly two weeks since her last correspondence. Surely something is wrong!$b$bLongbraid said that he would send a scout to check up on things if we did not hear from the team soon. I assume that scout is you, $n. Find Merrin at the excavation site to the east!",
+     "times": 2
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1076": 1
+     },
+     "text": "Oh, thank the heavens you are here!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2096": 2
+     },
+     "template": "questCache",
+     "text": "Tarrel Rockweaver wants you to travel to the Excavation Site and contact Merrin Rockweaver.",
+     "times": 2
+    }
+   ]
+  },
+  "306": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1076": 1
+     },
+     "template": "questCache",
+     "text": "It was horrible! We were uncovering some rare artifacts and we began to discover these large bones.$b$bBefore we knew what was happening, these Mottled Raptors overwhelmed the dig site. Many lives were lost.$b$bOrmer here -- so brave -- saved the Prospector and me. He defended us as we ran for shelter. Now we are trapped. And our hard work lies in ruin.$b$bHere, take this note back to my sweet Tarrel. It will explain the situation to him.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1076": 1
+     },
+     "template": "questCache",
+     "text": "Return to Tarrel Rockweaver with Merrin's note.",
+     "times": 1
+    }
+   ]
+  },
+  "343": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1444": 1
+     },
+     "template": "questCache",
+     "text": "I'm giving a speech on the Fortitude of the Spirit, and I'd like to recite passages from a particular book on metallurgy - \"The Stresses of Iron.\"  A copy of this book should be in the Royal Library, within Stormwind Keep.  Can you retrieve it for me?  If so, then may the blessings of the Light be with you!$B$BThe Royal Library is very large, but the head librarian, Milton Sheaf, knows each shelf like it was his own son.  Speak to him, he'll retrieve the book for you.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1444": 1
+     },
+     "template": "questCache",
+     "text": "Go to the Royal Library in Stormwind Keep and speak with Milton Sheaf.  He can find for you the book on metallurgy that Brother Kristoff needs for his speech.",
+     "times": 1
+    }
+   ]
+  },
   "351": {
    "complete": [
     {
@@ -1827,6 +3709,369 @@
       "npc:7784": 1
      },
      "text": "You appear to have uncovered the wreckage of... a robotic chicken?  The voice from within the egg crackles to life again:\n\n\"Yes, excellent work!  This is indeed my homing robot, though my sensors indicate that it needs a jump start before it can fly back to Booty Bay for repairs.  Go ahead and place the beacon inside the rover.  The beacon will take care of the rest!\"",
+     "times": 1
+    }
+   ]
+  },
+  "377": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:270": 1
+     },
+     "template": "questCache",
+     "text": "As if the neglect for the residents of Duskwood was not bad enough, now the House of Nobles spits in the eye of the Darkshire Council with their decision to imprison Dextren Ward in Stormwind rather than behead the villain as per Lord Ebonlocke's sentence.$b$bWard was caught selling bodies from the cemetery to Morbent Fel, a crime punishable by death.  Yet Stormwind claims Ward as their prisoner.$b$bAssassinate Ward in The Stormwind Stockade - bring me his hand - and I shall reward you.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:270": 1
+     },
+     "template": "questCache",
+     "text": "Councilman Millstipe of Darkshire wants you to bring him the hand of Dextren Ward.",
+     "times": 1
+    }
+   ]
+  },
+  "386": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:859": 1
+     },
+     "template": "questCache",
+     "text": "Targorr the Dread served under Gath'Ilzogg as supreme Executioner.  His methods were ruthless, even by filthy orc standards.  Men who fought bravely to defend the Kingdom were tortured on his whim.  Now he is being held in the Stormwind Stockade, sentenced to die.  Yet something is amiss.  One of the bureaucratic nobles put a hold on his execution.  I am sure foul play is in the works.$b$bPut an end to Targorr the Dread, $n.  Travel to The Stockade and behead him before trickery is upon us.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:859": 1
+     },
+     "template": "questCache",
+     "text": "Bring the head of Targorr the Dread to Guard Berton in Lakeshire.",
+     "times": 1
+    }
+   ]
+  },
+  "391": {
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1719": 1
+     },
+     "text": "Either you bring me Thredd's head, or I'll take yours, understand, $N?",
+     "times": 1
+    }
+   ]
+  },
+  "423": {
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1938": 1
+     },
+     "text": "I hope I can acquire enough energy from such a limited sample.  Perhaps I should have had you get more shackles.\n\nNonetheless, you showed great skill in collecting these, $c.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1938": 1
+     },
+     "text": "I will need 6 Glutton Shackles and 3 Darksoul Shackles before I can assess the situation and devise a final solution for Arugal.  Now heed your bidding and slay Moonrage Gluttons and Moonrage Darksouls until you have what I need.",
+     "times": 1
+    }
+   ]
+  },
+  "424": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1938": 1
+     },
+     "template": "questCache",
+     "text": "It will indeed take me longer than I had thought to uncover the dark secrets behind the enchantments Arugal was using.$b$bBut in the meantime I need you to take care of a slight problem our Darkstalkers have discovered.  It seems that Arugal let his magic spread to the Deep Elem Mine in the hills to the southeast.$b$bThe mine would prove to be quite a resource for Varimathras's advance.$b$bI want you to behead the tainted foreman of the mine, Grimson the Pale.  With his death, the mine shall be ours.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1938": 1
+     },
+     "template": "questCache",
+     "text": "Kill Grimson the Pale and bring his head to Dalar Dawnweaver at the Sepulcher.",
+     "times": 1
+    }
+   ]
+  },
+  "447": {
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2055": 1
+     },
+     "text": "How good of Apothecary Renferrel to send you to me, $N.  These samples will indeed prove useful to the cause.  I will begin studying their toxic and contaminable properties at once.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2055": 1
+     },
+     "text": "Hail, $c.  What business do you have with the Royal Apothecary Society?",
+     "times": 1
+    }
+   ]
+  },
+  "450": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2055": 1
+     },
+     "template": "questCache",
+     "text": "You can be of further service to the Royal Apothecary Society, $n.$b$bWhen Arugal cast his wretched magic on the forest, he cursed one of our most promising members, Apothecary Berard.  Now a mindless servant of Arugal, Berard is useless to us.  But his findings might prove to be of worth.  He was studying an ancient plague that killed off all the aquatic life in Lake Lordamere ages ago.$b$bRetrieve Berard's Journal from his study in the Pyrewood Village Inn and take it to Apothecary Renferrel.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1937": 1
+     },
+     "text": "Apothecary Berard's journal!  Why you are quite brave, $N.  Now let's see what Berard was up to before he went mad. . .",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2055": 1
+     },
+     "template": "questCache",
+     "text": "Retrieve Apothecary Berard's journal from Pyrewood Village and take it to Apothecary Renferrel at the Sepulcher.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1937": 1
+     },
+     "text": "I see you are back, $N.",
+     "times": 1
+    }
+   ]
+  },
+  "451": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1937": 1
+     },
+     "template": "questCache",
+     "text": "According to Berard's Journal the moss from Lake Skulkers and Creepers might prove useful for our quest to brew a new plague.  Those beasts dwell on the islands in Lake Lordamere to the east.$b$bHe also mentions a very rare Hardened Tumor that he discovered on a Vile Fin murloc.  Apparently the tumor is so rare Berard was only able to obtain one.$b$bCollect samples of the moss as well as the rare hardened tumor and take them to Master Apothecary Faranell in the Undercity.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1937": 1
+     },
+     "template": "questCache",
+     "text": "Bring 6 samples of Lake Creeper Moss, 6 samples of Lake Skulker Moss and a Hardened Tumor to Master Apothecary Faranell in the Undercity.",
+     "times": 1
+    }
+   ]
+  },
+  "471": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2094": 1
+     },
+     "template": "questCache",
+     "text": "I sent my apprentice out into the marshes to skin some of our famous giant Wetlands crocolisks. When he didn't return, I went out to look for him... Let's just say it wasn't a pretty sight.$b$bMidwife says he might pull through, but in the meantime I still need my skins!$b$b...If you'd like to kill a few more of the brutes, I wouldn't be opposed, after what they did. You'll find the crocs north up the coast, beyond the murloc hovels.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2094": 1
+     },
+     "template": "questCache",
+     "text": "Collect 6 Giant Crocolisk Skins and bring them to James Halloran in Menethil Harbor.",
+     "times": 1
+    }
+   ]
+  },
+  "484": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2094": 1
+     },
+     "template": "questCache",
+     "text": "I'm James Halloran, the tanner. My cured crocolisk skins are sought after all over, shipments leaving by boat to ports around the world.$b$bMet Einar? He's one of the hunters that brings crocolisk skins in for me.$b$bI'm a bit short on the softer skins that come off crocolisk young.$b$bBeing that I'm running low, I'll pay you top coin for a stack of the skins. You can find the young crocs in the waters right outside of town.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2094": 1
+     },
+     "text": "Nice work you've done here, $N. The quality of these skins is superb. I'll have to get them into the curing process as soon as possible. Oh, but before I get to that, there's some other work I need done that I think you might be able to take care of.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2094": 1
+     },
+     "template": "questCache",
+     "text": "Obtain $1oa Young Crocolisk Skins for James Halloran in Menethil Harbor.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2094": 1
+     },
+     "text": "$N, right? Do you have my skins?",
+     "times": 1
+    }
+   ]
+  },
+  "516": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2121": 1
+     },
+     "template": "questCache",
+     "text": "I have received reports that a group of undead are holing up to prepare for an attack against us. Armed with this information, we can turn the tables and attack them first, nipping their little plan in the bud.$b$bUnfortunately, my information is spotty, at best. They are reported to be hiding in a location known as Beren's Peril. The exact location is unknown, but it appears to be a cave in the hills, near a pocket of Dalaran wizards.$b$bI trust your resourcefulness. Find them, and put them down.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2121": 1
+     },
+     "template": "questCache",
+     "text": "Locate Beren's Peril, then kill 6 Ravenclaw Drudgers and 6 Ravenclaw Guardians, then return to Shadow Priest Allister at the Sepulcher.",
      "times": 1
     }
    ]
@@ -2137,6 +4382,20 @@
    ]
   },
   "650": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:6987": 1
+     },
+     "template": "questCache",
+     "text": "The elf you will need to talk to is Gilveradin Sunchaser.  He can name any wine, vintage and all, just by smell alone!  He can package up the ripple we need, so you'll need to talk with him.  We need six bottles for packaging, two for dad, and how ever many he'll want... and believe me, he'll want some.  When you've packaged the ripple and got dad's two bottles, come back here!$B$BGilveradin's camp is near some high elf lodge in the Hinterlands, and those high elves are not good.  Trust me.",
+     "times": 1
+    }
+   ],
    "complete": [
     {
      "sexes": {
@@ -2147,6 +4406,63 @@
       "npc:7801": 1
      },
      "text": "Ah, so you know Malton?  He is an old drinking companion of mine.  You see, I have found something that transcends the boundaries of artificial treaties and alliances - alcohol.  Were we all to slake our thirsts on its blissful qualities, we all would be in a much better place spiritually.\n\nAlas, something tells me that your visit here is not to learn of alcohol's redeeming values, now is it.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:6987": 1
+     },
+     "template": "questCache",
+     "text": "Talk to Gilveradin Sunchaser; his camp is located in the Hinterlands.",
+     "times": 1
+    }
+   ]
+  },
+  "834": {
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:3293": 1
+     },
+     "text": "Hey, now isn't that just the thing! You've got our supplies back for us. That's great. I'll be able to get back to work just as soon as I can find someone to haul these sacks for me.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:3293": 1
+     },
+     "text": "I'm great at what I do, don't get me wrong, but this is ridiculous! What am I supposed to do, build sand castles?",
+     "times": 1
+    }
+   ]
+  },
+  "835": {
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:3293": 1
+     },
+     "text": "You wouldn't think it from a guy like my boss Gazlowe, but he always seemed to know the score. \"Don't be afraid to take that big step,\" he said.\n\nHarpies won't stop bothering us and the caravans won't stop being attacked unless we do something about it, eh?",
      "times": 1
     }
    ]
@@ -2218,6 +4534,124 @@
      },
      "template": "questCache",
      "text": "Speak to Witch Doctor Mau'ari again in a moment to receive the lucky charm.",
+     "times": 1
+    }
+   ]
+  },
+  "977": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10305": 1
+     },
+     "text": "I can't wait to show my friends! Now, just wait a moment while I attach these...\n\nPerfect!",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10305": 1
+     },
+     "text": "I've just about finished attaching the fur, $N. Please, hurry back with those horns!",
+     "times": 1
+    }
+   ]
+  },
+  "1013": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2934": 1
+     },
+     "template": "questCache",
+     "text": "$n, Shadowfang Keep holds a book, the Book of Ur, which would be much prized in my collection.  Ur was a great mage of Dalaran before the coming of the Scourge, his studies in other worlds are of much value to ... certain parties among the Forsaken.$B$BEnter Shadowfang Keep and find the book.  Bring it to me, and I will report your service to our Dark Lady...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2934": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Book of Ur to Keeper Bel'dugur at the Apothecarium in the Undercity.",
+     "times": 1
+    }
+   ]
+  },
+  "1018": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10880": 1
+     },
+     "template": "questCache",
+     "text": "Attention, heroes!$B$BThe Cenarion Circle seeks able bodied individuals to assist them in exploring the vast new frontiers of Kalimdor!  A forbidden wasteland of unimaginable dangers lies far to the west of Tanaris and Gadgetzan, and the Circle needs willing and honorable proxies to act in their stead.$B$BAll interested individuals should seek audience with the Cenarion Circle.  Speak with the Arch Druid Hamuul Runetotem on the Elder's Rise of Thunder Bluff for more information!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10880": 1
+     },
+     "template": "questCache",
+     "text": "Speak with Arch Druid Hamuul Runetotem on the Elder Rise of Thunder Bluff about the Cenarion Circle's call to explore the frontiers of Kalimdor.",
+     "times": 1
+    }
+   ]
+  },
+  "1078": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4078": 1
+     },
+     "template": "questCache",
+     "text": "Travelers keep asking me about the Stonetalon Mountains. It seems to be a popular place for adventure--it doesn't matter if you're seeking wyvern, elementals, or you have business with the Venture Co.$B$BWithin the Charred Vale, deep in Stonetalon, there used to be a species of basilisks whose scales, when ground to dust, made a wonderful reagent for some spells I've created.$B$BIf those basilisks still live, I would love to have a few of their scales.$B$BTake your time, it is no rush, but I can pay well.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4078": 1
+     },
+     "template": "questCache",
+     "text": "Bring 8 Crystalized Scales to Collin Mauren in Stormwind.",
      "times": 1
     }
    ]
@@ -2944,6 +5378,36 @@
     }
    ]
   },
+  "2923": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:7917": 1
+     },
+     "template": "questCache",
+     "text": "Tinkmaster Overspark is very upset with the fate of his mechanical creation, Techbot.  I remember Techbot as a kind and helpful tool for the gnomes, but Overspark tells me it's malfunctioned.$B$BVery sad.  But with luck perhaps he can be fixed!$B$BSpeak with Tinkmaster Overspark, in Tinker Town in Ironforge.  He would welcome your help.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:7917": 1
+     },
+     "template": "questCache",
+     "text": "Speak with Tinkmaster Overspark in Ironforge.",
+     "times": 1
+    }
+   ]
+  },
   "2932": {
    "accept": [
     {
@@ -3104,6 +5568,290 @@
      "template": "questCache",
      "text": "Find the Tablet of Beth'Amara, the Tablet of Jin'yael, the Tablet of Markri, and the Tablet of Sael'hai for Jediga in Valormok.",
      "times": 1
+    }
+   ]
+  },
+  "3909": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9298": 1
+     },
+     "text": "I'll need one vial to make sure that this is truly the elixir... Yes... This is the stuff. ",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9298": 1
+     },
+     "text": "Back already?",
+     "times": 1
+    }
+   ]
+  },
+  "3912": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9298": 1
+     },
+     "template": "questCache",
+     "text": "This elixir will allow you to speak with one that you would not normally even see...$B$BTake the Videre elixir, along with Linken's sword, to the graveyard just outside Gadgetzan in Tanaris. Once there, drink the potion. You may be quite surprised at the results, but do not be alarmed.$B$BIn your \"other\" form, head due north until you reach the mountains. You'll find the one you need to speak with in one of the rocky crevices. His name is Gaeriyan.$B$BRemember, he will only speak to you in that form...",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9299": 1
+     },
+     "text": "It has been long since any have come to talk with me...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9298": 1
+     },
+     "template": "questCache",
+     "text": "Go to the graveyard outside Gadgetzan, and use the Videre Elixir. Follow the rest of Donova's instructions to find Gaeriyan.",
+     "times": 1
+    }
+   ]
+  },
+  "3913": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9299": 1
+     },
+     "template": "questCache",
+     "text": "If you return to the graveyard, $n, you will find a gravestone there... Not just any gravestone; this one will stand out from the others. Secrets lie within it.$B$BPush on the stone, and you will learn of these secrets...",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:148504": 1
+     },
+     "text": "You push on the stone firmly, and it slides away, revealing a small depression underneath it.\n\nPlacing Linken's Sword into the depression, you realize that it fits perfectly...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9299": 1
+     },
+     "template": "questCache",
+     "text": "Resurrect, then look for the gravestone that Gaeriyan told you to find.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:148504": 1
+     },
+     "text": "This must be the gravestone that Gaeriyan mentioned...",
+     "times": 1
+    }
+   ]
+  },
+  "3914": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:148504": 1
+     },
+     "template": "questCache",
+     "text": "After a strong flash of light, you are able to pick up the sword again. It has been transformed!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:8737": 1
+     },
+     "text": "My sword... It's finished!\n\nNow, if only I could remember why I needed this...\n\nHere, let me at least pay you for your work.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:148504": 1
+     },
+     "template": "questCache",
+     "text": "Deliver Linken's Superior Sword to Linken in Un'Goro Crater.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:8737": 1
+     },
+     "text": "Oh! I remember you! You are... No, don't tell me!",
+     "times": 1
+    }
+   ]
+  },
+  "3941": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:8737": 1
+     },
+     "template": "questCache",
+     "text": "Thinking... Thinking... I know I came here for something important...$B$BI have an idea, $n. In the cave over there is a gnome named J.D. that was very kind to me when I first arrived here. Perhaps in my disoriented state, I might have mentioned something to her.$B$BWhy don't you go ask her if she knows anything? Oh, but be careful -- she's always messing with those crazy glowing crystals I've seen in the crater. I'm not quite sure what she's up to in there!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9117": 1
+     },
+     "text": "Stay where you are for just a moment... I am testing out a new combination of crystals...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:8737": 1
+     },
+     "template": "questCache",
+     "text": "Find J.D. Collie in the cave at Marshal's Refuge.",
+     "times": 1
+    }
+   ]
+  },
+  "3942": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9117": 1
+     },
+     "template": "questCache",
+     "text": "Oh... Linken? Yeah, he's a funny one. When he first got here, he was mumbling about all kinds of strange things. Probably got bumped on the head pretty hard, I imagine.$B$BSomething he said kinda stuck with me though -- that he was making some sort of totem; said he had to talk to someone named Eridan Bluewind... in a place called Felwood, I think?$B$BI doubt he could tell you much now, though. If you want to know more, maybe you should look for Eridan yourself?",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9117": 1
+     },
+     "template": "questCache",
+     "text": "Find Eridan Bluewind in southern Felwood.",
+     "times": 1
+    }
+   ]
+  },
+  "4041": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:7775": 1
+     },
+     "text": "So, you pulled a fast one on ol' Miblon, eh?",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:7775": 2
+     },
+     "text": "Bring me an Evoroot, and sure, I can make ya that Videre Elixir.\n\nI know all kinds of things about herbs and alchemy... Why, let me tell you the story about the time I transmuted gold from the cheese I was going to eat for lunch... hey... Where are you going?",
+     "times": 2
     }
    ]
   },
@@ -3277,6 +6025,109 @@
     }
    ]
   },
+  "4721": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10306": 1
+     },
+     "template": "questCache",
+     "text": "Runners have returned from Winterspring with reports that there is a series of small caves in the southern area of Winterspring. It seems that there are wildkin situated in the area around these caves. If there is something valuable that they are guarding, I believe that this is the place we will find it.$B$BYou will find these to be more of a challenge than the previous types, $n. The creatures seem to have gone mad from exposure to the very thing that they strive to protect. ",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10306": 1
+     },
+     "template": "questCache",
+     "text": "Trull Failbane in Felwood wants you to hunt 10 Berserk Owlbeasts in Winterspring.",
+     "times": 1
+    }
+   ]
+  },
+  "4734": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10267": 1
+     },
+     "text": "It worked?  Splendid!  I knew it would!\n\nWhile you were gone I was working on a new version of the eggscilloscope.  This one has a much longer range.\n\nHere, you can have one in case you go back to Blackrock Spire.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10267": 1
+     },
+     "text": "$N, did you test the eggscilloscope?",
+     "times": 1
+    }
+   ]
+  },
+  "4735": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10267": 1
+     },
+     "template": "questCache",
+     "text": "$n, I'm finally ready for real samples of dragon eggs!  Here, take this collectronic module. It's designed to extract a dragon egg and prepare it for transport. Go back to the Rookery and use the module to collect eggs.$B$BAnd don't forget to freeze them first, or they might hatch before you can collect them!$B$BWhen you have enough eggs, bring them to me!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10267": 1
+     },
+     "template": "questCache",
+     "text": "Bring 8 Collected Dragon Eggs and the Collectronic Module to Tinkee Steamboil at Flame Crest in the Burning Steppes.",
+     "times": 1
+    }
+   ]
+  },
+  "4741": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10306": 1
+     },
+     "text": "I sense that you are enjoying your work. And I believe that we are onto something here.",
+     "times": 1
+    }
+   ]
+  },
   "4768": {
    "complete": [
     {
@@ -3366,14 +6217,14 @@
    "complete": [
     {
      "sexes": {
-      "male": 1
+      "male": 2
      },
-     "sources": 1,
+     "sources": 2,
      "speakers": {
-      "npc:4949": 1
+      "npc:4949": 2
      },
      "text": "You have dealt a crippling blow to the forces of Blackrock, $N. With their Warchief slain, the Blackrock legion is once again thrown into the maw of chaos.\n\nIn honor of your heroics, the people of Kalimdor shall be rewarded!",
-     "times": 1
+     "times": 2
     }
    ],
    "objectives": [
@@ -3393,13 +6244,159 @@
    "progress": [
     {
      "sexes": {
+      "male": 2
+     },
+     "sources": 2,
+     "speakers": {
+      "npc:4949": 2
+     },
+     "text": "<Thrall grunts.>",
+     "times": 2
+    }
+   ]
+  },
+  "5085": {
+   "complete": [
+    {
+     "sexes": {
       "male": 1
      },
      "sources": 1,
      "speakers": {
-      "npc:4949": 1
+      "npc:9298": 1
      },
-     "text": "<Thrall grunts.>",
+     "text": "You are very resourceful, $N. Do you think that the Winterfall furbolgs have been to the Deadwood camp?",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9298": 1
+     },
+     "text": "I hope you found something, $N. The Winterfall are becoming increasingly aggressive!",
+     "times": 1
+    }
+   ]
+  },
+  "5086": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9298": 1
+     },
+     "template": "questCache",
+     "text": "I've studied the sample you returned with, and while I can't say for sure, I believe it contains traces of toxic elements. However, the only way to know for sure is to gather some as a comparison.$B$BI believe that the Deadwood furbolg may be gathering these elements from other corrupted creatures in Felwood; in particular, the elementals living in the Irontree Woods, called toxic horrors.$B$BCollect a few samples for me to compare, but be careful -- it's very dangerous there!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:9298": 1
+     },
+     "template": "questCache",
+     "text": "Collect 3 Toxic Horror Droplets for Donova Snowden in Winterspring.",
+     "times": 1
+    }
+   ]
+  },
+  "5163": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10305": 1
+     },
+     "template": "questCache",
+     "text": "It's all ready, $n!$B$BNow, I sent some mail to my friends already, telling them that I have a surprise for them. This is where you come in!$B$BI'm going to give you my mechanical yeti, and you need to surprise them by paying each of my friends a visit, turning the yeti on and sending it towards them.$B$B Once you have shown Legacki in Everlook, Sprinkle in Gadgetzan, and Quixxil in Marshal's Refuge, come back and tell me what happened!$B$BPlease bring my yeti back to me then, too.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10305": 1
+     },
+     "template": "questCache",
+     "text": "Take Umi's Mechanical Yeti and scare her friends with it:$B$BLegacki in Everlook (Winterspring)$BSprinkle in Gadgetzan (Tanaris)$BQuixxil in Marshal's Refuge (Un'Goro Crater)$B$BWhen you are done, bring the Mechanical Yeti back to Umi.",
+     "times": 1
+    }
+   ]
+  },
+  "5526": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11801": 1
+     },
+     "template": "questCache",
+     "text": "Your knowledge of Eldre'Thalas - Dire Maul - in Feralas will now come into play, $n.  In the eastern part of the ruined city is where Alzzin the Wildshaper has exerted his corrupt dominion.  Go there with all due haste and brave whatever challenges await you.$B$BThe Fruit of Fertility, now corrupted as the Felvine, should be close to Alzzin.  When he falls, capture whatever essence of the Felvine you can.  Seal it in the Reliquary, and bring it to me.$B$BGood luck, and Cenarion's speed.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11801": 1
+     },
+     "template": "questCache",
+     "text": "Find the Felvine in Dire Maul and acquire a shard from it.  Chances are you'll only be able to procure one with the demise of Alzzin the Wildshaper.  Use the Reliquary of Purity to securely seal the shard inside, and return it to Rabine Saturna in Nighthaven, Moonglade.",
+     "times": 1
+    }
+   ]
+  },
+  "5527": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11801": 1
+     },
+     "text": "Indeed, you are as resourceful as many claim.  The Cenarion Circle is blessed to have you working in our stead.\n\nWith the Reliquary once more in our hands, my mind is at ease.  I feel more comfortable asking you to not only face down a malfeasant demon, but also to bring back a dangerous item in the process...",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11801": 1
+     },
+     "text": "A Reliquary of Purity is an artifact unto itself.  Few were ever made, and almost all of them were thought to have been lost over time.\n\nI admit I have known about the one in Southwind for a little while now.  Honestly, with the rising turmoil in Silithus, I thought to keep our secrets just that - a secret.  To poke and prod would only cause suspicions of our enemies to rise.\n\nAlas, the time for complacency is at an end, especially with the situation in Eldre'Thalas. ",
      "times": 1
     }
    ]
@@ -4000,6 +6997,19 @@
      "times": 1
     }
    ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:6389": 1
+     },
+     "text": "Good work, $N.  These weapons will ensure our Deathguards don't get caught unprepared.\n\nYou have done a valuable service for our Dark Lady.",
+     "times": 1
+    }
+   ],
    "objectives": [
     {
      "sexes": {
@@ -4013,21 +7023,77 @@
      "text": "Buy a bat ride to the Sepulcher from the bat master Michael Garrett, then bring Gordon's Crate to Deathguard Podrig in the Sepulcher.",
      "times": 1
     }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:6389": 1
+     },
+     "text": "$N, you return.  Do you have our supplies from the Undercity?",
+     "times": 1
+    }
    ]
   },
   "6566": {
    "accept": [
     {
      "sexes": {
-      "male": 1
+      "male": 2
      },
-     "sources": 1,
+     "sources": 2,
      "speakers": {
-      "npc:4949": 1
+      "npc:4949": 2
      },
      "template": "questCache",
      "text": "It is good to see you again, $n. The wind carries with it news from the Eastern Kingdom.$B$BSit, listen. \r\n",
-     "times": 1
+     "times": 2
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 2,
+     "speakers": {
+      "npc:4949": 2
+     },
+     "text": "Are you prepared to take on this task?\r\n",
+     "times": 2
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 2,
+     "speakers": {
+      "npc:4949": 2
+     },
+     "template": "questCache",
+     "text": "Listen to Thrall.",
+     "times": 2
+    }
+   ]
+  },
+  "6567": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 2,
+     "speakers": {
+      "npc:4949": 2
+     },
+     "template": "questCache",
+     "text": "I have received word from one of my champions that a way into the lair of the dragon may exist. You are to seek him out.$B$BRexxar wanders the desert wasteland of Desolace, traveling between Stonetalon and Feralas. He awaits your arrival.",
+     "times": 2
     }
    ],
    "complete": [
@@ -4037,28 +7103,28 @@
      },
      "sources": 1,
      "speakers": {
-      "npc:4949": 1
+      "npc:10182": 1
      },
-     "text": "Are you prepared to take on this task?\r\n",
+     "text": "There is but one way into the dragon's lair, skyborne.\n\nYou see, only the strongest of the Black Dragonflight are allowed entry into the lair of the brood mother. Many trials must be passed and the key to enter ceremoniously enchanted by General Drakkisath himself!\n\nSince you are not of black dragonkin, you may have some difficulty in obtaining passage.\n\n<Rexxar grins.>",
      "times": 1
     }
    ],
    "objectives": [
     {
      "sexes": {
-      "male": 1
+      "male": 2
      },
-     "sources": 1,
+     "sources": 2,
      "speakers": {
-      "npc:4949": 1
+      "npc:4949": 2
      },
      "template": "questCache",
-     "text": "Listen to Thrall.",
-     "times": 1
+     "text": "Seek out Rexxar. The Warchief has instructed you as to his whereabouts. Search the paths of Desolace, between the Stonetalon Mountains and Feralas.\r\n",
+     "times": 2
     }
    ]
   },
-  "6567": {
+  "6568": {
    "accept": [
     {
      "sexes": {
@@ -4066,10 +7132,10 @@
      },
      "sources": 1,
      "speakers": {
-      "npc:4949": 1
+      "npc:10182": 1
      },
      "template": "questCache",
-     "text": "I have received word from one of my champions that a way into the lair of the dragon may exist. You are to seek him out.$B$BRexxar wanders the desert wasteland of Desolace, traveling between Stonetalon and Feralas. He awaits your arrival.",
+     "text": "What do you know of illusions, $n? For you see, it is an illusion that you must create in order to circumvent the Black Flight's defenses.$B$BI know of one that may be willing to assist you in your quest of deception. She has assisted our kind in the past when she has deemed the cause worthy.$B$BIn the Western Plaguelands you will find Myranda the Hag, master illusionist - an exile of the Lordaeron alliance. Travel there and take with you this message.",
      "times": 1
     }
    ],
@@ -4080,10 +7146,10 @@
      },
      "sources": 1,
      "speakers": {
-      "npc:4949": 1
+      "npc:10182": 1
      },
      "template": "questCache",
-     "text": "Seek out Rexxar. The Warchief has instructed you as to his whereabouts. Search the paths of Desolace, between the Stonetalon Mountains and Feralas.\r\n",
+     "text": "Deliver Rexxar's Testament to Myranda the Hag in the Western Plaguelands.",
      "times": 1
     }
    ]
@@ -4384,6 +7450,152 @@
     }
    ]
   },
+  "8365": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:15165": 1
+     },
+     "template": "questCache",
+     "text": "You're the help the Cartel sent? I suppose you'll do. Listen carefully $c. As you know, I am a procurer of fashionable apparel for the elite of Azerothian society.  Kings and Queens, Warchiefs and, well whatever the Horde calls their queens, all wear what I choose is in style.  And they pay through the nose for it, which is the best part.$B$BSo here's what's going to happen. You head down to Lost Rigger Cove and acquire a lot of pirate hats by whatever means. Do you think you can handle that?",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:15165": 1
+     },
+     "template": "questCache",
+     "text": "Haughty Modiste wants you to collect 20 Southsea Pirate Hats and return them to her at Steamwheedle Port in Tanaris.",
+     "times": 1
+    }
+   ]
+  },
+  "8367": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:15350": 1
+     },
+     "template": "questCache",
+     "text": "Serving the Horde in one of the great battles against the Alliance is a source of great honor!  The few however, that have served the Horde in ALL of our active battlefronts are our truly great fighters.  We shall vanquish our opponents, not by fighting isolated skirmishes, but by waging a well-coordinated war.$B$BGo forth and crush the Alliance in Arathi Basin, Alterac Valley and Warsong Gulch!  For Honor!  For the Horde!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:15350": 1
+     },
+     "template": "questCache",
+     "text": "Bring 3 Alterac Valley Marks of Honor, 3 Arathi Basin Marks of Honor, 3 Warsong Gulch Marks of Honor, and 3 Darkspear Islands Marks of Honor to a Horde Warbringer outside the battlegrounds.",
+     "times": 1
+    }
+   ]
+  },
+  "8369": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:15350": 1
+     },
+     "template": "questCache",
+     "text": "Listen up, $n.  No matter what you might have heard about the battle raging in Alterac Valley, one thing remains true: the Stormpike Expedition invaded Frostwolf Territory.  The day we allow the Alliance to invade Horde lands without a forceful response is the day I hang up my axe and live the rest of my life in shame.  Go forth and expel the invaders!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:15350": 1
+     },
+     "text": "You've shown great bravery in protecting our lands in Alterac Valley!  I will tell my superiors of your deeds.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:15350": 1
+     },
+     "template": "questCache",
+     "text": "Bring 3 Alterac Valley Marks of Honor to a Horde Warbringer outside the battlegrounds.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:15350": 1
+     },
+     "text": "What news do you bring from the lands of the Frostwolves?  How does the battle for Alterac Valley fare?",
+     "times": 1
+    }
+   ]
+  },
+  "8464": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11556": 1
+     },
+     "text": "Thank you for what you have done, as saddening as it is.  Accept this as a token of thanks.\n\nI would ask of you to please continue helping us, $N.  We have very few allies on which to call upon, and without your aid, the threats against my tribe would surely be too much for us to handle alone.",
+     "times": 1
+    }
+   ]
+  },
+  "8469": {
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11556": 1
+     },
+     "text": "You've certainly earned my trust, $N, but you may need to continue to earn the trust of my untrusting tribe.  There is something you can do to earn that trust.\n\nThe Winterfall are known to carry spirit beads to ward against foul spirits.  These beads have clearly failed in their purpose, as the Winterfall themselves are the agents of corruption.  Bring to me these spirit beads from fallen Winterfall furbolgs; for every set of five you bring me, you will earn recognition amongst the Timbermaw.",
+     "times": 1
+    }
+   ]
+  },
   "8921": {
    "accept": [
     {
@@ -4567,6 +7779,19 @@
      "times": 1
     }
    ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16014": 1
+     },
+     "text": "You've done it!  This will certainly provide enough energy to power up the extra-dimensional ghost revealer!",
+     "times": 1
+    }
+   ],
    "objectives": [
     {
      "sexes": {
@@ -4578,6 +7803,105 @@
      },
      "template": "questCache",
      "text": "Find Magma Lord Bokk in the Burning Steppes, obtain his Magma Core and bring it to Mux Manascrambler in Gadgetzan.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16014": 1
+     },
+     "text": "Have you found the Magma Lord, $N?",
+     "times": 1
+    }
+   ]
+  },
+  "8928": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16014": 1
+     },
+     "template": "questCache",
+     "text": "The core will provide us with enough juice to power our device; now we just have to build a rod that can channel that energy without melting.$B$BI met an imp in Winterspring that sold all manner of exotic goods.  He had an elemental rod that would do perfectly.  I'm kicking myself in the head right now for not having bought it.$B$BHe lives inside a cave in the entrance to Darkwhisper Gorge.  Sneak in there and try to find him.$B$BMake sure he only charges you forty gold; that's the price he quoted me!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16014": 1
+     },
+     "text": "You did it!   This rod will do perfectly.  Now to put it all together...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16014": 1
+     },
+     "template": "questCache",
+     "text": "Search for an imp inside a cave at the entrance of Darkwhisper Gorge in southern Winterspring, purchase a Fel Elemental Rod and return to Mux Manascrambler in Gadgetzan.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16014": 1
+     },
+     "text": "Have you had any luck finding the imp in Darkwhisper Gorge?",
+     "times": 1
+    }
+   ]
+  },
+  "8978": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16014": 1
+     },
+     "template": "questCache",
+     "text": "It's been great working with you, $n.  Here is the finished product.$B$BI hope it helps you in your current endeavors.  And hey, if you don't mind, help spread the word.  I wouldn't mind having more customers!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16014": 1
+     },
+     "template": "questCache",
+     "text": "Return to Mokvar in Orgrimmar with the Extra-Dimensional Ghost Revealer.",
      "times": 1
     }
    ]
@@ -4812,6 +8136,66 @@
     }
    ]
   },
+  "92069": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Two behemoths patrol the place the Blackmaw once called home: Bonesnout, the Unbroken and Withermaw, the great bear. Generations of hunters have tried to fell them, and all have failed.\r\n\r\nI take no joy in asking you to slay these magnificent beasts, but my people need to be able to return home. The least I can do is ensure their deaths are not in vain. If you bring me their remains, I will fashion a weapon in memory of their strength.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Claws of the Great Bear and the Tusks of the Unbroken to Ogtinc, in Azshara.",
+     "times": 1
+    }
+   ]
+  },
+  "92401": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:250686": 1
+     },
+     "template": "questCache",
+     "text": "It's my husband Edward...\r\n\r\nHe has not returned from his weekly journey to the graveyard in the Lordaeron ruins. Our son was lost when Arthas razed the city, and my dear Edward is still filled with guilt and sorrow that we never found his body. I've tried to warn him against searching those overrun ruins, but he refuses to give up. I try not to worry, but it's been days.\r\n\r\nThere are things there I cannot contend with but if you are willing, I need to know the fate of my husband.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:250686": 1
+     },
+     "template": "questCache",
+     "text": "Investigate the disappearance of Edward Heartweaver in the Ruins of Lordaeron.",
+     "times": 1
+    }
+   ]
+  },
   "92421": {
    "accept": [
     {
@@ -4960,6 +8344,36 @@
     }
    ]
   },
+  "95772": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:956": 1
+     },
+     "template": "questCache",
+     "text": "Me brother tried draggin' me off tae the Wetlands with some diggin' crew out o' Loch Modan. Said they were headin' into hills no dwarf's ever set boot in for some sort o' excavation.\r\n\r\nAye, I'd 'ave gone, if I wasn't already behind on this pile o' girdles I've got to refit.\r\n\r\nDaewyn normally writes after he sends off, though. Haven't heard a thing, gives me a strange feelin' this time.\r\n\r\nIf yer marchin' that way, mind checking in on me brother?",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:956": 1
+     },
+     "template": "questCache",
+     "text": "Look for Dorin Songblade's brother, Daewyn, in Whelgar's Excavation Site.",
+     "times": 1
+    }
+   ]
+  },
   "95775": {
    "progress": [
     {
@@ -4979,14 +8393,46 @@
    "accept": [
     {
      "sexes": {
-      "male": 1
+      "male": 2
      },
-     "sources": 1,
+     "sources": 2,
      "speakers": {
+      "none": 1,
       "npc:227853": 1
      },
      "template": "questCache",
      "text": "Some researchers from Dalaran are looking for relics from the Titans and their followers, as well as their enemies in the Burning Legion. The relics are located in some tricky spots I can't reach. Recover them for me and I'll reward you generously.\r\n\r\nRetrieve Ysera's Tear from the Shade of Eranikus in the Temple of Atal'Hakkar, a Mark of Xavius from Varrox Bleakhoof in Blackmaw Hold, and Freya's Sigil from Nanaya in the Shaper's Terrace.",
+     "times": 2
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 2,
+     "speakers": {
+      "none": 1,
+      "npc:227853": 1
+     },
+     "template": "questCache",
+     "text": "Acquire Ysera's Tear from the Shade of Eranikus in the Sunken Temple, a Mark of Xavius from Varrox Bleakhoof in Blackmaw Hold, and Freya's Sigil from Nanaya in the Shaper's Terrace, and bring them to Pix Xizzix in Booty Bay.",
+     "times": 2
+    }
+   ]
+  },
+  "96139": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:268": 1
+     },
+     "template": "questCache",
+     "text": "In dark times like these, it's important we remember our heroes as much as our foes. Darkshire would not still be standing if it weren't for the bravery of folk like the good Lady Althea or those who lost their lives at Raven Hill.\r\n\r\nHave you read much on Raven Hill? No, of course not. Its history was wiped out along with its people. My library, impressive as it is, has little on the subject.\r\n\r\nIf you happen to find anything, I'd appreciate it if you brought it here. Those folk deserve to be remembered.",
      "times": 1
     }
    ],
@@ -4997,10 +8443,10 @@
      },
      "sources": 1,
      "speakers": {
-      "npc:227853": 1
+      "npc:268": 1
      },
      "template": "questCache",
-     "text": "Acquire Ysera's Tear from the Shade of Eranikus in the Sunken Temple, a Mark of Xavius from Varrox Bleakhoof in Blackmaw Hold, and Freya's Sigil from Nanaya in the Shaper's Terrace, and bring them to Pix Xizzix in Booty Bay.",
+     "text": "Search Raven Hill for anything of interest and return to Sirra Von'Indi in Darkshire.",
      "times": 1
     }
    ]
@@ -5076,6 +8522,19 @@
      "times": 2
     }
    ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:267525": 1
+     },
+     "text": "That'll do, for now. Get some rest and get ready for the next challenge.",
+     "times": 1
+    }
+   ],
    "objectives": [
     {
      "sexes": {
@@ -5088,6 +8547,36 @@
      "template": "questCache",
      "text": "Complete 3 Warsong Gulch battles.",
      "times": 2
+    }
+   ]
+  },
+  "96914": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:267525": 1
+     },
+     "template": "questCache",
+     "text": "I'm seein' some potential here. This next challenge will require you to really get your hands dirty. Hope you're up for it!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:267525": 1
+     },
+     "template": "questCache",
+     "text": "Kill 25 players of the enemy faction in Warsong Gulch.",
+     "times": 1
     }
    ]
   },
@@ -5201,6 +8690,118 @@
       "npc:5819": 1
      },
      "text": "Ah, you have returned. Were you successful in recovering my family's tome? What state is Sunnyglade in?\r\n\r\nThe last time I laid eyes on my old town, it was being burnt to ash.\r\n\r\nI joined the Stormwind army and traveled all the way up here to Lordaeron and died in the second war, so I never had a chance to return. I heard of efforts to rebuild Sunnyglade but I am not sure they ever were able to.",
+     "times": 1
+    }
+   ]
+  },
+  "97891": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:7683": 1
+     },
+     "template": "questCache",
+     "text": "You! Quickly, I need you to bring this potion across the slime canal to Doctor Martin Felben in the Apothecarium!\r\n\r\nIt has a very limited shelf life, and no I can't go myself, my knees rattle and pop out if I attempt to run.\r\n\r\nJust another lovely side effect of undeath, apparently.\r\n\r\nBut we're wasting time! Here, take this and go!\r\n\r\n<Alessandro makes a shooing motion.>",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11044": 1
+     },
+     "text": "Ah, marvelous! I had been waiting for Alessandro's potion to arrive. The last six he sent destabilized along the way, but you've made it just in time!\r\n\r\nHere, take this for your effort. That is all for now, unless you have other business with me?\r\n\r\nIf not, remove yourself so I may continue my experiments unhindered.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:7683": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Unstable Potion to Doctor Martin Felben in the Apothecarium within the time limit.",
+     "times": 1
+    }
+   ]
+  },
+  "98197": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2086": 1
+     },
+     "text": "Ah! A bit damp, but nothing a few days in the sun won't fix.\r\n\r\nThank you, $c. It's nice to not solely rely on shipments from Theramore or Auberdine for once!",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2086": 1
+     },
+     "text": "Keep your wits about you beneath the waves. There's plenty of nasties down there!",
+     "times": 1
+    }
+   ]
+  },
+  "98386": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:341": 1
+     },
+     "text": "Orcs, gnolls, murlocs. Everything seems to be out to stop me from getting this bridge done on time. Now we have word there's an infestation of tarantulas at our lumber mill!\r\n\r\nIf you're up to earn a bit more coin, would you head over to Alther's Mill to the east and clear out their spider problem? Place is as good as useless to me if I can't safely send workers to collect shipments.\r\n\r\nOh, and if you see ol' Alther, tell him he owes me for cleaning up his mess.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:341": 1
+     },
+     "text": "The mill is that bad? That's worse than I thought.\r\n\r\nI'm not particularly squeamish, but work's bad enough without spiders snatching up my workers. Thanks for the help, $N!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:341": 1
+     },
+     "text": "Slay 12 Greater Tarantulas and destroy 6 Tarantula Eggs in Alther's Mill for Foreman Oslow in Redridge.",
      "times": 1
     }
    ]
