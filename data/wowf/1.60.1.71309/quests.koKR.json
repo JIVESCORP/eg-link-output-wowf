@@ -1,12 +1,12 @@
 {
  "meta": {
   "attribution": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
-  "cacheFiles": 13,
+  "cacheFiles": 15,
   "cachesLeftOut": 0,
   "clientBuild": "1.60.1.71309",
   "collectedOn": {
    "first": "2026-12-05",
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "dataset": "quests",
   "license": "CC BY 4.0",
@@ -12315,6 +12315,39 @@
    "sources": 1,
    "title": "순진한 핑계"
   },
+  "2239": {
+   "categoryId": 162,
+   "description": "채석장? 맞아, 그 괴물 같은 증기 전차가 이곳을 거의 매일 지나가지.$B$B동쪽에 있는 내 연락책이 말하길 그 증기 전차는 아이언포지에서 출발해 골볼라 채석장에서 물건을 싣고, 카라노스에 잠깐 들러 연료를 채운 다음 무슨 이유 때문인지 멀리 돌아서 놈리건을 지나 아이언포지에 도착해 물건을 내려놓는다더군.$B$B모두 이 보고서에 기록되어 있으니 훌프단께 가져가면 그분이 다음 조치를 취할 거요.",
+   "flags": 0,
+   "level": 10,
+   "minLevel": 10,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 381928,
+     "objectId": 7715,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "아이언포지에 있는 훌프단에게 오닌의 보고서를 가져가야 합니다.",
+   "questType": 2,
+   "raceMask": "55155555b1354c4d",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 7298
+     }
+    ],
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 7715,
+   "title": "오닌의 보고서"
+  },
   "2280": {
    "description": "노르간논의 원반을 만지자 다시 손이 따끔거립니다. 하지만 이번에는 원반 내부에서 이상한 마찰음이 들립니다.$B$B가방이 갑자기 무거워져서 안을 보니 소형 원반이 들어있습니다!$B$B분명히 아제로스의 고대 역사에 관심 있는 자들에게 아주 값진 물건이 될 것입니다. 호드에 널리 알려져 있는 썬더 블러프의 현자들이 그러한 역사가들입니다. 그들이라면 원반을 유용하게 사용할 수 있을 것입니다.",
    "flags": 0,
@@ -13969,6 +14002,28 @@
    "sources": 1,
    "title": "대배반",
    "zoneAreaId": 133
+  },
+  "2939": {
+   "description": "엘룬께 영광을. 페랄라스의 폐허는 매우 위험할 수 있지만 이곳에서 일어났던 일들에 대해 많은 것을 알아낼 수 있소...$B$B며칠 전 남쪽에 있는 부스러기 더미를 뒤지다 평범해 보이는 지팡이 하나를 발견했는데 단순히 평범한 지팡이가 아닐지도 모른다는 생각을 떨칠 수가 없소이다. 안젤라스와 내가 여기 있는 책이란 책들은 다 뒤져 봤지만 아무것도 알아낼 수가 없었소.$B$B다르나서스에 있는 내 동료라면 이게 무엇인지 얘기해 줄 수 있을 것이오. 그녀가 우리를 도울 수 있는지 가서 그녀를 만나서 얘기해 보는 게 어떻겠소?",
+   "flags": 8,
+   "level": 47,
+   "minLevel": 42,
+   "objectivesText": "루테란 마을에 있는 다린 라이트윈드와 대화해야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "reputation": [
+     {
+      "factionId": 69,
+      "tier": 2
+     }
+    ],
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "지식을 찾아서",
+   "zoneAreaId": 357
   },
   "2941": {
    "description": "나는 그동안 많은 것들을 연구했답니다. 최근에는 동부 내륙지의 해변을 점령하고 있는 무쇠턱거북에 푹 빠져 있지요. 특히 감메리타라는 거대한 무쇠턱거북을 직접 가서 보고 싶은데 연구해야 할 게 있어 이곳을 떠날 수가 없군요. 그 거북의 사진을 보는게 제일 좋을 것 같은데 말이죠.$B$B이 쪽지를 타나리스에 있는 커글 크랭크홉에게 가져가도록 하세요. 그녀가 날 위해 단숨에 사진을 찍을 수 있는 발명품을 만들었답니다. \"즉석사진기\"라고 불렀던 것 같은데...",
@@ -16124,6 +16179,85 @@
    "sources": 1,
    "title": "존스피레의 요청",
    "zoneAreaId": 1519
+  },
+  "3791": {
+   "description": "그렇다면 얘기를 해드리겠소. 솔직히 나는 다르나서스의 대드루이드들이 최근 보이는 움직임에 관심이... 아니 염려하고 있소. 그들은 세나리온 의회의 자원은 물론, 의회의 이름으로 어마어마한 양의 여명초를 확보하려고 하고 있소. 그 이유가 도대체 뭔지... 나도 연구를 하는 사람으로서... 그 중에서도 저주가 내 특기지. 여명초는 특정한 조건에서 원시적인 저주에 사용되는 약초 같은 성질을 띠는 것으로 알고 있소.$B$B이에 대해 더 연구하고 싶소. 그러자면 당신의 도움이 필요하오. 여명초 10개를 내게 가져오면 반드시 대가를 치르겠소.",
+   "flags": 0,
+   "level": 50,
+   "minLevel": 47,
+   "objectives": [
+    {
+     "amount": 10,
+     "id": 380243,
+     "objectId": 11040,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "페더문 요새에 있는 쿠인티스 존스피레에게 여명초 10개를 가져가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 11888
+     },
+     {
+      "count": 1,
+      "itemId": 11889
+     }
+    ],
+    "reputation": [
+     {
+      "factionId": 69,
+      "tier": 5
+     }
+    ],
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 11020,
+   "title": "여명초의 비밀",
+   "zoneAreaId": 1116
+  },
+  "3792": {
+   "flags": 264,
+   "level": 55,
+   "minLevel": 47,
+   "objectives": [
+    {
+     "amount": 5,
+     "id": 380242,
+     "objectId": 11040,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "questType": 0,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 10,
+      "itemId": 11022
+     }
+    ],
+    "reputation": [
+     {
+      "factionId": 69,
+      "tier": 2
+     }
+    ],
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "페더문 요새로 여명초 가져가기",
+   "zoneAreaId": 1116
   },
   "3802": {
    "description": "장인의 전당의 법의 심판장 너머로 가면 파이너스 다크바이어를 찾을 수 있을 거요. 그 저주 받을 놈을 처치하고 무쇠지옥을 회수해 오시오.$B$B무쇠지옥을 타우릿산의 제단으로 가져가서 마땅히 있어야 할 자리에 두시오. 나를 기리는 뜻에서 세워진 석상의 손 안에 말이오.$B$B이 일을 마치면 내가 열쇠를 넣어 둔 부분이 열릴 거요. 이 일에서 더 중요한 건, 무쇠지옥이 내 손 안에 영원히 남아 있게 된다는 것이지. 녀석들이 그 망치를 빼내려고 하면 석상과 망치가 모두 산산조각나 영원히 되찾을 수 없게 될 것이오. 그럼 행운을 빌겠소.",
@@ -20386,6 +20520,49 @@
    "title": "서리바람 키메라의 뿔",
    "zoneAreaId": 618
   },
+  "4810": {
+   "description": "좋아, 모든 것이 준비됐고 이제 배달하기만 하면 되는군! 당신의 여행에 행운이 있기를 빌어 주지. 팅키가 내게 신세졌다는 걸 꼭 말해주라고!",
+   "flags": 0,
+   "level": 54,
+   "minLevel": 50,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 383680,
+     "objectId": 12445,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "불타는 평원의 팅키 스팀보일에게 펠노크의 소포를 가져가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 15862
+     },
+     {
+      "count": 1,
+      "itemId": 15863
+     }
+    ],
+    "reputation": [
+     {
+      "factionId": 169,
+      "tier": 3
+     }
+    ],
+    "xpDifficulty": 3,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 12445,
+   "title": "팅키에게 돌아가는 길",
+   "zoneAreaId": 618
+  },
   "4841": {
    "description": "이 켄타우로스들을 처치하는 일을 부디 맡아주게. 분노한 우리가 복수를 맛볼 수 있게 해주게나. 높새바람 봉우리 북쪽에 있는 켄타우로스 야영지를 공격하게! 분노의 힘이 영웅의 손을 이끌어 줄 걸세!",
    "flags": 8,
@@ -20524,6 +20701,64 @@
    "sources": 1,
    "title": "더러운 거미알",
    "zoneAreaId": 1583
+  },
+  "4863": {
+   "description": "주위를 둘러보니 야론이 원할 만한 물건은 별로 없지만, 방금 찾은 부서진 상자는 열려 있어 마치 올빼미야수들이 유독 이 상자만을 노린 것 같습니다...$B$B동쪽으로 조금 떨어진 곳에 버려진 듯한 마차가 아련히 보입니다. 그곳에서 야론의 물건을 찾을 수 있을지도 모르니 한번 조사해보는 것이 좋겠습니다.",
+   "flags": 8,
+   "level": 59,
+   "minLevel": 53,
+   "nextQuestId": 4864,
+   "objectivesText": "야론 스톤셰이퍼의 부서진 마차를 찾아야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 3,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "성난 올빼미야수",
+   "zoneAreaId": 618
+  },
+  "4864": {
+   "description": "당신은 조심스레 상자의 내용물을 조사합니다. 안에 든 도구들과 다른 물건들을 야론에게 가져가는 게 좋겠습니다. 하지만, 아무리 찾아도 아뮬렛은 없습니다.$B$B이곳의 북쪽과 동쪽에는 올빼미야수들이 서식하는 것 같습니다. 그들과 싸우다 보면 아뮬렛을 되찾을 수 있을지도 모릅니다.",
+   "flags": 8,
+   "level": 59,
+   "minLevel": 53,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 382892,
+     "objectId": 12525,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 1,
+     "id": 382893,
+     "objectId": 12524,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "눈 속에서 야론의 보급품을 회수한 다음, 야론이 찾는 아뮬렛을 훔친 올빼미야수들을 찾아야 합니다.$B$B여명의 설원, 별똥별 마을에 있는 야론 스톤셰이퍼에게 야론의 보급품과 푸른 깃털달린 아뮬렛을 갖다주어야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 22713,
+    "reputation": [
+     {
+      "factionId": 47,
+      "tier": 5
+     }
+    ],
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "성난 올빼미야수",
+   "zoneAreaId": 618
   },
   "4866": {
    "areaDescription": "독 추출",
@@ -22003,6 +22238,62 @@
    "title": "영혼의 도움을 찾아서",
    "zoneAreaId": 361
   },
+  "5165": {
+   "description": "이제 자에데나르로 다시 가야 해요. 아마 어둠의 요새 전체를 방어막이 감싸고 있을 거예요. 화로를 파괴해 불을 끄면 어둠의 의회가 만든 방어막이 잠깐 동안이라도 사라질 거예요. 저는 그때까지 기다리겠어요. 방어막이 없어지면 요새 내부를 둘러보고 그 괴물들의 수괴가 누구인지 밝혀 내도록 하죠. 그렇게 한 후에야 그들을 칠 수 있을 테니까.",
+   "flags": 0,
+   "level": 55,
+   "minLevel": 48,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 383128,
+     "objectId": 176158,
+     "storageIndex": 0,
+     "text": "고통의 화로 파괴",
+     "type": "gameObject",
+     "typeId": 2
+    },
+    {
+     "amount": 1,
+     "id": 383129,
+     "objectId": 176159,
+     "storageIndex": 1,
+     "text": "원한의 화로 파괴",
+     "type": "gameObject",
+     "typeId": 2
+    },
+    {
+     "amount": 1,
+     "id": 383130,
+     "objectId": 176160,
+     "storageIndex": 2,
+     "text": "고난의 화로 파괴",
+     "type": "gameObject",
+     "typeId": 2
+    },
+    {
+     "amount": 1,
+     "id": 383131,
+     "objectId": 176161,
+     "storageIndex": 3,
+     "text": "증오의 화로 파괴",
+     "type": "gameObject",
+     "typeId": 2
+    }
+   ],
+   "objectivesText": "정화된 달샘 물을 써서 악령의 숲에 있는 어둠의 요새를 감싸고 있는 화로 4개를 파괴한 후 에메랄드 성소에 있는 그레타 모스후프에게 돌아가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 13419,
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 12906,
+   "title": "방어막 파괴",
+   "zoneAreaId": 361
+  },
   "5166": {
    "description": "오색용군단의 무자비한 공격을 막아낼 흉갑은 아이러니하게 만들어졌다.$B$B우리가 상대하는 바로 그 야수들의 비늘을 나이 든 오색비룡이나 오색용의 껍질에 꿰매야 하는데, 이 나이 든 용들은 이제 이 세상에 존재하지 않는 것으로 알려져 있고 앞으로도 존재해서는 안 된다.$B$B마지막으로 필요한 재료는 영웅의 피로 아마도 가장 구하기 어려운 것일 것이다.$B$B흉갑은 조각사가 만들어야 한다.",
    "flags": 8,
@@ -22433,6 +22724,62 @@
    "startItemId": 13187,
    "title": "목표: 달슨의 눈물",
    "zoneAreaId": 28
+  },
+  "5242": {
+   "description": "안타깝게도, 악령의 숲에 대한 위협을 저지하는 유일한 길은 전면 공격뿐인 듯하군요. 제가 어둠의 요새 안으로 순간이동을 시켜 드릴 수도 없고... 밑으로 뻗어내린 길이 유일한 통로랍니다. 당신이 누구를 찾아야 하는지 알고 있습니다. 펠단... 어둠의 군주라고 하는 작자가 모든 권력을 쥐고 있는 녀석입니다. 독사들의 우두머리죠. 펠단과 서큐버스 부하 둘을 해치우고 돌아오세요. 불타는 군단과 조약을 맺고 있는 펠단을 반드시 막아야 합니다.",
+   "flags": 8,
+   "level": 58,
+   "minLevel": 48,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 383207,
+     "objectId": 9861,
+     "storageIndex": 0,
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 383208,
+     "objectId": 9860,
+     "storageIndex": 1,
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 383209,
+     "objectId": 13207,
+     "storageIndex": 2,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "무라와 살리라, 그리고 어둠의 군주 펠단을 처치하십시오. 그리고 그 증거로 펠단의 머리카락을 악령의 숲에 있는 그레타 모스후프에게 가져가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 15707
+     },
+     {
+      "count": 1,
+      "itemId": 15708
+     },
+     {
+      "count": 1,
+      "itemId": 15709
+     }
+    ],
+    "xpDifficulty": 7,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "마지막 일격",
+   "zoneAreaId": 361
   },
   "5243": {
    "description": "난 내가 언데드로 살아난 걸 단지 질병으로 생각한다네. 치료하면 낫는 질병같은 것으로 생각하지만 이것은 은빛 여명회에 있어서도 커다란 축복이라고 할 수 있네. 스컬지의 이방인들을 처단할 수 있는 더 나은 수단이 있을 거라 생각하나?$B$B동지들은 내 희생을 보고 나를 경외하고 있지만, 내게 영예 따윈 아무 의미가 없네.$B$B은빛 여명회를 돕고 싶다면 내 일거리를 주도록 하지. 스트라솔름으로 가서 보급품 상자를 찾아 남은 성수를 가져다 주게나.",
@@ -29488,6 +29835,41 @@
    "title": "브란 브론즈비어드의 잃어버린 편지",
    "zoneAreaId": 1377
   },
+  "8315": {
+   "description": "이 상형 문자는 거대한 용의 뼈에서 세 마리의 실리시드와 만나기로 했다는 퀴라지의 밀사를 보여주고 있군요. 이것은 일종의 암호라고 추측되는군요. 이 암호는 밀사를 소환하는 열쇠일 겁니다.$B$B상형 문자 암호의 사본을 만들어 줄 테니 사막에 있는 그락카론드의 무덤에서 사용하세요. 내 추측이 맞다면 대군주는 새로운 정보를 보낼 준비가 되었다고 생각하게 될 겁니다. 대군주를 해치우고 밀사와 만나세요. 수정의 비밀을 풀려면 그가 필요해요...",
+   "flags": 64,
+   "level": 60,
+   "minLevel": 58,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 383959,
+     "objectId": 20465,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "실리더스의 세나리온 요새에 있는 지질학자 락스베인이 퀴라지 밀사에게서 수정 해독 장치를 되찾아 달라고 부탁했습니다.$B$B세나리온 요새 남쪽에 있는 그락카론드의 무덤에 부름의 상형 문자를 가지고 간 후 사막에서 대군주를 소환해야 합니다. 퀴라지 밀사가 나타나면 밀사를 해치우고 수정 해독 장치를 회수한 후 지질학자 락스베인에게 돌아가야 합니다.$B$B이 일을 완료하려면 군대를 소집해야 합니다!",
+   "questInfoId": 62,
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 29850,
+    "reputation": [
+     {
+      "factionId": 609,
+      "tier": 7
+     }
+    ],
+    "xpDifficulty": 7,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 20464,
+   "title": "소환",
+   "zoneAreaId": 1377
+  },
   "8365": {
    "description": "무역회사에서 보내서 오셨나요? 당신이라면 절 도와 줄 수 있을 것 같군요. 잘 들으세요. 저는 아제로스 상류층 사교계에 최신 유행 의류를 공급하고 있답니다. 국왕과 왕비, 대족장과... 호드가 왕비를 뭐라고 하는지는 잘 모르지만, 아무튼 대족장 부인까지 모두 제 까다로운 안목으로 고른 옷을 입죠. 그리고 제일 마음에 드는 점은 그들 모두 터무니없이 높은 가격에 옷을 사간다는 거예요.$B$B그러니까... 당신이 도와 줄 일은 해적단 소굴로 가서 어떤 수를 써서든지 해적 모자를 많이 가지고 오는 거예요. 할 수 있겠어요?",
    "flags": 8,
@@ -30392,6 +30774,58 @@
    "sources": 1,
    "title": "눈사태일족의 동태",
    "zoneAreaId": 1769
+  },
+  "8465": {
+   "description": "타락의 위협은 남쪽의 마른가지일족 펄볼그뿐만 아니라 동쪽의 여명의 설원에 있는 눈사태일족 펄볼그로부터도 다가오고 있소. 우리를 계속 도와줄 마음이 있다면 요새의 반대편에 있는 여명의 설원 입구에 있는 살파와 얘기해 보시오. 길을 따라 왼쪽으로 곧장 가면 될 거요.$B$B그곳에 있는 우리 일족이 당신에게 적대감을 느끼고 공격할 수도 있으니 주의하시오. 충돌을 피하면서 가능한 한 빨리 이동하시오. 아무리 정당방위라고 해도 나무구렁일족을 살해한다면 우리 관계는 멀어질 수밖에 없소.",
+   "flags": 8,
+   "level": 55,
+   "minLevel": 45,
+   "objectivesText": "나무구렁 요새를 통과하여 여명의 설원으로 가서 나무구렁 요새 입구를 지키고 서 있는 살파와 대화하십시오.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "reputation": [
+     {
+      "factionId": 576,
+      "tier": 2
+     }
+    ],
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "살파와 대화하기",
+   "zoneAreaId": 361
+  },
+  "8469": {
+   "flags": 256,
+   "level": 56,
+   "minLevel": 50,
+   "objectives": [
+    {
+     "amount": 5,
+     "id": 384250,
+     "objectId": 21383,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "questType": 0,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "reputation": [
+     {
+      "factionId": 576,
+      "tier": 3
+     }
+    ],
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "살파에게 정기의 구슬 가져다주기",
+   "zoneAreaId": 361
   },
   "8470": {
    "description": "당신이 발견한 것은 마른가지일족 펄볼그들이 사용하는 의식의 토템 중 하나입니다. 겉으론 특별할 것이 없어 보이지만 내부에서 뿜어져 나오는 절망감을 생생하게 느낄 수 있습니다. 마른가지일족 펄볼그가 겪고 있는 타락을 가장 잘 설명해 줄 수 있는 것이 있다면 틀림없이 바로 이 물건일 것입니다.$B$B나무구렁 요새 안에 있는 펄볼그 중 하나가 이 토템의 용도에 대해 알아낼 수 있을 것 같기는 한데... 그들이 당신과의 대화에 응할지는 그들의 신뢰를 얼마나 얻어내는가에 달렸습니다.",
@@ -31875,6 +32309,44 @@
    "title": "예언 속의 알카즈 섬",
    "zoneAreaId": 2079
   },
+  "8985": {
+   "description": "$C님, 잘 들으세요. 우리가 마지막 아뮬렛 조각의 위치를 알고 있기는 하지만 화로를 채울 다른 것, 즉 죽은 내 동료의 영혼을 유인할 수 있을 만큼 강력한 어떤 것이 필요하답니다.$B$B우리 여사제였던 이살리엔은 여명의 설원에 있는 별바람 마을에서 어린 시절을 보냈답니다. 여명의 설원 남부 지역에 있는 서리속삭임 골짜기의 서리망치거인에게서 별바람 마을 유물을 구해오세요. 그들은 골짜기 북쪽 지역을 종종 습격하는 것으로 알려져 있답니다.",
+   "flags": 8,
+   "level": 60,
+   "minLevel": 58,
+   "nextQuestId": 8990,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 384594,
+     "objectId": 22227,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "별바람 마을 유물을 구한 후 검은바위 산에 있는 보들리에게 가져가야 합니다.",
+   "questInfoId": 1,
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 3,
+      "itemId": 22192
+     },
+     {
+      "count": 3,
+      "itemId": 22193
+     }
+    ],
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "또 다른 중요한 요소",
+   "zoneAreaId": 25
+  },
   "8992": {
    "description": "이제 필요한 것을 갖추었으니 당신이 소환할 인물에 대해 알아볼 시간이 되었군요.$B$B코르모크는 강령술사가 되기 전까지만 해도 아주 괜찮은 오우거였어요. 하지만 그가 강령술사가 된 이후 용병단원 모두가 꺼림칙하게 생각하는 것은 어쩔 수가 없었죠. 그런 상황에서 그가 아뮬렛 조각을 가지고 그의 새로운 고향 스칼로맨스로 간 것은 전혀 놀랄 일이 아니었습니다.$B$B하지만 그는 그곳에서조차, 아니면 그곳이기 때문인지도 모르지만 어쨌든 그는 암살자 영혼들로부터 안전하지 못했답니다. 그는 암살자 영혼들에 의해 그의 주인 라스 프로스트위스퍼의 바로 눈앞에서 살해됐답니다. 다시 한번 그의 영혼을 달래 주시겠어요?",
    "flags": 0,
@@ -32599,6 +33071,25 @@
     "xpMultiplier": 1.0
    },
    "sources": 1
+  },
+  "60860": {
+   "flags": 0,
+   "level": 60,
+   "minLevel": 1,
+   "questType": 0,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 180089
+     }
+    ],
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "누군가의 선물"
   },
   "60870": {
    "flags": 0,
@@ -35882,6 +36373,22 @@
    "title": "겨울 변경의 어장",
    "zoneAreaId": 16
   },
+  "90487": {
+   "description": "$n 님, 제가 더 도와드릴 수 있는 일은 많지 않습니다. 산 위로 먼 길을 오르실 생각이라면 하이잘 산을 오랫동안 지켜 온 고대정령들과 먼저 이야기해 보십시오.\r\n\r\n서쪽 길을 따라가다가 북쪽 산기슭을 살피십시오. 그럼 한때 이 산을 누비던 수호자들이 남아 있는 전초기지를 찾게 될 겁니다. 그곳에 프락시누스라는 고대정령이 있습니다. 프락시누스와 동료들이 도움을 줄 수 있을 겁니다.",
+   "flags": 36700168,
+   "level": 56,
+   "minLevel": 54,
+   "objectivesText": "은둔자의 동굴에서 서쪽으로 이동한 후, 하이잘 산 하부에서 고대정령과 드리아드가 모인 전초기지를 찾아야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "고대정령과의 동맹",
+   "zoneAreaId": 616
+  },
   "90702": {
    "description": "<누군가 혹은 무언가가 흙을 마구 파헤쳐 뼛조각이 여기저기 흩어져 있습니다. 기묘하게 움푹 팬 자국은 차갑고 축축한 깊은 땅속으로 이어집니다.\r\n\r\n근처에 이 일을 벌인 장본인이 남아 있을지도 모릅니다.>",
    "flags": 36700160,
@@ -36455,6 +36962,46 @@
    "title": "치료의 잎",
    "zoneAreaId": 616
   },
+  "91770": {
+   "description": "가져오신 재료로 간단한 약을 만들 수 있어요. 이 찜질약이 프락시누스에게 도움이 될 거예요. 프락시누스는 나이가 많고 전쟁 때 심하게 불에 탔거든요. 껍질도 아프고 가지도 쑤신대요. 제 가장 친한 친구라서 그저 조금이라도 나아졌으면 좋겠어요!\r\n\r\n이 찜질약을 가져가서 껍질이 갈라져 수액이 흐르는 부분에 넉넉히 발라 주세요.",
+   "flags": 36700160,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 247963
+    }
+   ],
+   "level": 56,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 463415,
+     "objectId": 248366,
+     "storageIndex": 0,
+     "text": "프락시누스 달래기",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "프락시누스에게 찜질약을 발라야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 5,
+      "itemId": 14530
+     }
+    ],
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 247963,
+   "title": "껍질을 파고드는 고통",
+   "zoneAreaId": 616
+  },
   "91775": {
    "description": "개미굴 광산을 조사하는 동안 팩스턴 수사가 잃어버린 책을 찾아 돌려주십시오. 특히 \"정령과 놀기\"라는 책 때문에 걱정이 이만저만이 아니더군요. 코볼트조차 그 책을 보면 정령 하수인을 소환할 수 있다고 합니다. 광산 깊은 곳은 상당히 위험하니 조심하십시오. 동료와 함께 가는 편이 좋겠습니다.\r\n\r\n책을 찾으면 상하지 않도록 이 책가방에 넣으십시오!",
    "flags": 33554432,
@@ -36619,6 +37166,47 @@
    },
    "sources": 1,
    "title": "하늘군주의 창끝",
+   "zoneAreaId": 616
+  },
+  "91923": {
+   "description": "오래전에 지옥 마력이 쏟아지면서 들끓는 야생의 초목이 산을 뒤덮었습니다. 지금 잡초와 식물들은 분노에 차올랐고, 오염된 데다 독에 물들었죠.\r\n\r\n동쪽 산등성이에 셀라스트루스라는 거대한 가시덤불이 숨어 있습니다. 동물을 해치고 다른 식물을 공격하며, 시체를 먹고 자랍니다. 반드시 없애야 한다는 얘기죠!\r\n\r\n잡초를 치워야 산이 다시 자랄 수 있습니다.",
+   "flags": 36700168,
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 463696,
+     "objectId": 282028,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "씁쓸한 셀라스트루스를 찾아 처치한 후, 부서진 잎사귀를 갖고 사일렌에게 가야 합니다.",
+   "questInfoId": 1,
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 274265
+     },
+     {
+      "count": 1,
+      "itemId": 274270
+     },
+     {
+      "count": 1,
+      "itemId": 274271
+     }
+    ],
+    "xpDifficulty": 6,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "씁쓸한 셀라스트루스",
    "zoneAreaId": 616
   },
   "91952": {
@@ -36838,6 +37426,35 @@
    "title": "홀라니에의 커다란 도마뱀 도감",
    "zoneAreaId": 490
   },
+  "92064": {
+   "description": "다른 방법을 써 봅시다. 저 위에 저 가지 보이시죠? 네! 바로 그거요. 그걸 부러뜨려 주셔야 해요. 다른 쪽에 엉킨 밧줄이 많으니 대참사가 날 일은 없을 겁니다... 아마도요.\r\n\r\n안전하게 한 걸음 물러서서 가지를 몇 번 쳐 주시겠어요?\r\n\r\n<머리 위의 무언가를 가리키는 펜윅>\r\n\r\n제발 조심해 주세요!",
+   "flags": 1048584,
+   "level": 56,
+   "minLevel": 54,
+   "nextQuestId": 96559,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 464114,
+     "objectId": 254501,
+     "storageIndex": 1,
+     "text": "나뭇가지 파괴",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "나뭇가지를 부숴 펜윅 토글스프링을 풀어줘야 합니다.",
+   "questType": 2,
+   "raceMask": "55155555b1354c4d",
+   "rewards": {
+    "spellId": 1253369,
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "나무에서 벗어나기",
+   "zoneAreaId": 616
+  },
   "92065": {
    "description": "검은아귀의 마지막 싸움에 힘을 보태서 우리를 구해 줄 거지, $r 친구?\r\n\r\n바록스 블릭후프는 검은아귀의 원수야. 아무리 파괴를 자행해도 성에 차지 않는 악마지. 놈의 타락은 닿는 모든 걸 집어삼켜. 지금도 부하들을 이끌고 우리 굴을 짓밟고 있다.\r\n\r\n레가쉬와 맞서 여기까지 왔지만, 검은아귀에게 미래가 있으려면 바록스를 해치워야 해.\r\n\r\n검은아귀 요새로 가서 놈을 처단해라. 그래야 검은아귀가 비로소 평화를 되찾을 수 있어.",
    "flags": 36700424,
@@ -37049,6 +37666,23 @@
    },
    "sources": 1,
    "title": "로켓 노움",
+   "zoneAreaId": 616
+  },
+  "92100": {
+   "description": "<온몸으로 하품을 하다 정신을 차린 영혼이 눈앞에 모습을 드러냅니다.>\r\n\r\n계급장이 없군... 병사 복장도 아니고. 그렇다면 우리가 아키몬드를 물리친 건가?\r\n\r\n너무 오랜 세월이 흘렀소. 내가 원래 뭐였는지도 거의 잊고 있었는데... 지난 몇 년 동안 이 분화구를 걸어 들어온 첫 번째 사람이겠군.\r\n\r\n<주변을 둘러보는 역전용사>\r\n\r\n여기서 서쪽으로 가면 내가 또렷이 기억하는 풍경을 볼 수 있는 전망대가 있소. 그곳에서 이야기를 계속합시다. 오래전에 칼집을 두고 왔거든.",
+   "flags": 34603008,
+   "level": 58,
+   "minLevel": 54,
+   "objectivesText": "세월숲 근처에서 3차 대전쟁의 역전용사의 칼집을 찾아야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 12788,
+    "xpDifficulty": 4,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "여기만 아니면 어디든",
    "zoneAreaId": 616
   },
   "92102": {
@@ -37324,6 +37958,85 @@
    },
    "sources": 1,
    "title": "다시 갈고닦을 시간",
+   "zoneAreaId": 616
+  },
+  "92328": {
+   "description": "추가 보급품 덕분에 야일리의 수리검 투척기 원본 설계를 마무리할 재료가 충분히 생겼어요. 이걸 고친 지가 얼마나 됐더라... 글쎄, 평생을 바친 것 같은 기분이긴 하네요!\r\n\r\n옆에서 손을 하나 더 보태 주시면 작업 전체가 훨씬 빨라질 겁니다. 제가 설명해 드릴게요. 어려운 부분은 대부분 끝났을 거예요...\r\n\r\n<손가락을 교차하는 케이레나>\r\n\r\n구동 장치와 동력을 공급할 마력 전지는 거의 다 설치됐어요.",
+   "flags": 2097408,
+   "level": 56,
+   "minLevel": 54,
+   "nextQuestId": 92329,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 464410,
+     "objectId": 251340,
+     "storageIndex": 1,
+     "text": "전지 전선 연결",
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 475063,
+     "objectId": 267917,
+     "storageIndex": 0,
+     "text": "왼쪽 및 오른쪽 톱니바퀴 조정",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "2개의 톱니바퀴를 돌리고 케이레나의 수리검 투척기 양쪽에 있는 전지 단자를 연결해야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 2,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "공성의 기술",
+   "zoneAreaId": 616
+  },
+  "92329": {
+   "description": "언덕에서 야수와 여행자를 공포에 몰아넣는 지옥 키메라가 있습니다. 세나리온 의회에는 간수로크라는 이름으로 알려진 놈이죠. 수리검 투척기 조준과 발사는 제가 맡겠습니다. 절벽 근처의 북으로 가 주세요. 이 재앙을 산에서 완전히 몰아내야 합니다.\r\n\r\n간수로크의 주의를 끌어야 저한테 격추할 기회가 생깁니다. 야수를 능선까지 유인한 뒤에는 곧장 숨을 곳을 찾으세요!\r\n\r\n네, 단풍 씨앗은 가방 가득 있답니다.",
+   "flags": 8,
+   "level": 60,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 464808,
+     "objectId": 251488,
+     "storageIndex": 0,
+     "text": "간수로크를 수리검 투척기 방향으로 유인",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "케이레나의 작업장 남쪽의 능선으로 이동해야 합니다. 그런 다음 시끄러운 소리를 내 키메라 간수로크를 공격할 수 있는 사정거리 안으로 유인해야 합니다.",
+   "questInfoId": 1,
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 275701
+     },
+     {
+      "count": 1,
+      "itemId": 275700
+     },
+     {
+      "count": 1,
+      "itemId": 275698
+     }
+    ],
+    "xpDifficulty": 6,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "소란스러운 북소리",
    "zoneAreaId": 616
   },
   "92335": {
@@ -37972,6 +38685,45 @@
    "title": "곳간 채우기",
    "zoneAreaId": 16593
   },
+  "92591": {
+   "description": "사실 우린 산을 벗어나려 했지만, 시도할 때마다 스컬지에게 가로막혔습니다. 강력한 리치가 우리가 쓰러뜨린 자들의 유해를 되살려 다시 보내고 있으니까요. 리치가 존재하는 한 우린 절대 안전할 수 없습니다.\r\n\r\n리치는 해골을 재구성하는 데 쓰는 해골 더미를 갖고 있습니다. 이 횃불을 들고 폐허로 가 해골 더미에 불을 지르세요. 그러면 리치가 틀림없이 반응할 겁니다.\r\n\r\n리치의 아뮬렛을 가져오세요. 그걸 파괴해 리치를 완전히 없애버릴 겁니다.",
+   "flags": 36700160,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 274411
+    }
+   ],
+   "level": 59,
+   "minLevel": 57,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 465179,
+     "objectId": 268573,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "생존자의 횃불을 뼈 무더기에 사용한 후, 되살리는 자의 아뮬렛을 획득해야 합니다.",
+   "questType": 2,
+   "raceMask": "55155555b1354c4d",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 275347
+     }
+    ],
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 274411,
+   "title": "최후의 죽음",
+   "zoneAreaId": 616
+  },
   "92593": {
    "description": "좋습니다. 귀찮은 잡무를 처리할 능력은 충분히 보여 주셨습니다. 이제 더 큰 위협을 맡길 수 있을 만큼 믿을 만한지 확인해 볼 차례입니다.\r\n\r\n이곳에 첩보 거점을 세우는 건 첫 단계에 불과합니다. 앞으로의 일을 위한 기반을 마련해야 하니, 호드 기지 데이건의 잔해에 조심스럽게 진입해 보십시오.\r\n\r\n망을 보기에 적당한 고지대를 찾아보십시오. 일대의 세부 사항을 보고해 주시면 제대로 된 작전 설명을 해 드리겠습니다.",
    "flags": 264,
@@ -38065,6 +38817,34 @@
    "sources": 1,
    "title": "바람구체자",
    "zoneAreaId": 16593
+  },
+  "92612": {
+   "description": "<케타라스가 가지를 받아 들고 살펴봅니다. 그가 속삭이듯 드루이드 주문을 외우자, 가지는 더 밝게 빛나기 시작합니다. 역겨운 녹색 수정도 반응하며, 주위의 빛을 끌어들이는 듯합니다.>\r\n\r\n안타깝지만 이 가지에 담긴 마법은 제가 이해할 수 있는 범위를 벗어나 있습니다. 하지만... 무언가 느껴지긴 하는군요.\r\n\r\n이 가지를 갖고 달의 숲에 있는 나이트헤이븐으로 가세요. 덴드리트 스타블레이즈에게 도와달라고 해야겠어요.",
+   "flags": 36700160,
+   "level": 58,
+   "minLevel": 54,
+   "nextQuestId": 96209,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 480571,
+     "objectId": 272925,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "달의 숲 나이트헤이븐으로 이동한 뒤 케타라스를 대신해 덴드리트 스타블레이즈에게 지원을 요청해야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 272925,
+   "title": "달의 숲에서 도움 받기",
+   "zoneAreaId": 493
   },
   "92702": {
    "description": "<앞뒤로 몸을 흔들어 반동을 얻으려 애쓰는 펜윅>\r\n\r\n이봐요! 저기요! 막대기 하나 집어서 닿는지 봐 주시겠어요? 여기 너무 오래 매달려 있어서 멜빵이 쓸린다니까요! 좋은 물건, 아니 끝내주는 물건을 나눠 드릴게요! 펜윅 토글스프링은 절대 빈말을 하지 않아요!\r\n\r\n애초에 로켓 발사 계산식을 몇 군데나 틀린 건 발사대에 있는 제 녹슨 형제 녀석이라고요! 헛소리는 그 녀석이나 해요!\r\n\r\n<손이 닿지 않는 물건을 잡으려다 실패하는 펜윅>",
@@ -38605,6 +39385,47 @@
    "title": "이상한 수정탑",
    "zoneAreaId": 16651
   },
+  "92959": {
+   "description": "이 부패가... 내 팔다리와 뿌리까지 스며들고 있다. 나만 그런 게 아니다. 다른 고대정령들도... 이 부패를 느꼈지.\r\n\r\n내 가장 오랜 벗 중 하나인... 분열껍질도... 부패에 굴복해 분노와 고통만 남은 존재가 됐도다. 이제는... 구하기에 너무 늦었지.\r\n\r\n동쪽의 타락한 웅덩이로 가서... 타락한 나무를 공격해라. 그러면 분열껍질이 나타날 거다.\r\n\r\n이 씨앗을 가져가... 모든 일이 끝나면 잔재에 심거라. 정성껏 보살피면... 이 슬픔 속에서도 좋은 것이 자라날 수 있다.",
+   "flags": 36700160,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 248975
+    }
+   ],
+   "level": 56,
+   "minLevel": 55,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 475157,
+     "objectId": 268220,
+     "storageIndex": 0,
+     "text": "분열껍질의 유해에 씨앗 심기",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "타락한 고대정령 분열껍질을 추적해 처치한 뒤, 분열껍질의 잔재에 씨앗을 심어야 합니다.",
+   "questInfoId": 1,
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 276754
+     }
+    ],
+    "xpDifficulty": 6,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 248975,
+   "title": "죽어 가는 고대정령들",
+   "zoneAreaId": 616
+  },
   "92960": {
    "description": "동쪽에는 아직 악마가 남아 있다. 그중에는 우리 동족을 유린하고, 힘을 흡수해 우리 동맹을 공격하는 데 쓴 지옥의 야수들도 있지.\r\n\r\n놈들의 야영지로 침투해 그 야수들을 찾아 처치하게. 남은 표본이 있다면 회수하도록.\r\n\r\n흔적에서 배울 게 있을지도 모르니 말이야.",
    "flags": 36700168,
@@ -38887,6 +39708,48 @@
    "sources": 1,
    "title": "내 모란에 무슨 짓을",
    "zoneAreaId": 16651
+  },
+  "93383": {
+   "areaDescription": "보안 초읽기가 경과해야 합니다.",
+   "description": "생존 장비와 무선 수신기로 가득 찬 튼튼한 배낭이 까칠까칠한 덤불 사이에 놓여 있습니다. 무전기 하나는 표시등이 깜빡거립니다.\r\n\r\n가방에 손을 뻗자 배낭에 묶인 무전기가 윙윙거리며 켜집니다.\r\n\r\n\"조종사 확인! 노움 위치 확인 시스템 연결 중!\r\n\r\n지급 내용 확인: 비행사 생존 도구, 3일분, 공용 크기, 수량 하나.\r\n\r\n개봉 전 보안 장치가 안전하게 방전될 때까지 잠시 기다려 주십시오.\"",
+   "flags": 8,
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 466461,
+     "objectId": 254777,
+     "storageIndex": 0,
+     "text": "개인용 생존 꾸러미를 안전하게 방출",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "개인용 생존 꾸러미를 안전하게 열 수 있을 때까지 기다려야 합니다.",
+   "questType": 2,
+   "raceMask": "55155555b1354c4d",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 275715
+     },
+     {
+      "count": 1,
+      "itemId": 275721
+     },
+     {
+      "count": 1,
+      "itemId": 275729
+     }
+    ],
+    "xpDifficulty": 2,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "내용물 주의",
+   "zoneAreaId": 616
   },
   "93404": {
    "description": "나는 고대정령이다. 우뚝 솟은 자요, 수많은 빗물을 받아내고도 계속 타오르는 자이니라. 죽어서도 불길이 느껴진다. 마지막 실수의 무게를 영원히 짊어지고 있지.\r\n\r\n왜 이곳을 떠도는 저주를 받았는지 모르겠구나. 어째서 죽음으로도 끝나지 않았는지도.\r\n\r\n제발 불을 꺼다오. 신성한 골짜기에서 티 없이 맑은 물을 구해 와라. 마샨쉬 너머에 그런 곳이 있다. 바람이 그곳에 관해 속삭여 주었거든.\r\n\r\n마라우돈 말이다.",
@@ -39458,6 +40321,98 @@
    "title": "굼이샤의 지시",
    "zoneAreaId": 4
   },
+  "93747": {
+   "description": "전쟁으로 생겨난 오래된 잔해가 썩어 녹슬고 있지만 우리가 회복 과정을 앞당길 수 있습니다.\r\n\r\n전에 모았던 씨앗이 든 이 주머니를 받으세요. 성장을 촉진하는 간단한 마법을 주입해 두었습니다. 낡은 전쟁 기계 근처에 심어 자라게 하고 그것들을 뒤덮게 하세요. 전쟁의 기억은 과거로 희미해지고 자연은 제 자리를 되찾을 겁니다.",
+   "flags": 842006528,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 269944
+    }
+   ],
+   "level": 56,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 474450,
+     "objectId": 262036,
+     "storageIndex": 1,
+     "text": "망가진 쇠뇌 회수",
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 474452,
+     "objectId": 266887,
+     "storageIndex": 4,
+     "text": "망가진 투석기 회수",
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 474451,
+     "objectId": 266886,
+     "storageIndex": 3,
+     "text": "망가진 비행기 회수",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "망가진 쇠뇌와 망가진 투석기, 망가진 비행기 주변에 마력 깃든 씨앗을 심어야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 2,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 269944,
+   "title": "폭력에서 녹음으로",
+   "zoneAreaId": 616
+  },
+  "93759": {
+   "description": "정말 저와 이 산에 큰 도움을 주셨습니다.\r\n\r\n마침 스튜를 준비하고 있는데 재료를 조금 모으는 일을 도와주신다면 기꺼이 나누고 싶습니다.\r\n\r\n야생동물을 해치는 일은 내키지 않지만 생명의 순환에는 양식이 필요합니다. 균형 잡힌 재료가 좋겠지요. 하이잘 수사슴에게서 얻은 하이잘 사슴고기 조각 몇 점에, 근처 푸른 땅에서 자라는 붉은 독침 덩이줄기의 전분 많은 뿌리를 곁들이면 잘 어울릴 겁니다.",
+   "flags": 36700168,
+   "level": 56,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 2,
+     "id": 467337,
+     "objectId": 251641,
+     "storageIndex": 2,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 6,
+     "id": 467338,
+     "objectId": 267289,
+     "storageIndex": 3,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "은둔자의 스튜에 넣을 오염되지 않은 하이잘 수사슴에게서 하이잘 사슴고기 조각 $1oa개를, 붉은 독침 덩이줄기 $2oa개를 채집해야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 5,
+      "itemId": 262433
+     }
+    ],
+    "xpDifficulty": 4,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "자연이 내린 풍요",
+   "zoneAreaId": 616
+  },
   "93773": {
    "description": "베한은 야생 신의 힘을 일부라도 훔치는 데 성공한 것 같아요. 정말 믿기 힘든 일이지만, 어쨌든 이렇게 됐네요.\r\n\r\n베한이 말하는 \"서약\"이라는 게 무엇일까요? $n 님, 케타라스에게 돌아가 주세요. 그리고 지금까지 알아낸 걸 전해주세요.\r\n\r\n유감이지만 베한과 같은 적을 쓰러뜨리는 건 당신조차도 감당하기 힘들 수 있어요. 네, 오직 야생 신의 힘이 있어야만 이 마법에 대응할 수 있을 거예요.",
    "flags": 36700160,
@@ -39502,6 +40457,40 @@
    "title": "피로 쓴 전언",
    "zoneAreaId": 16591
   },
+  "93828": {
+   "description": "이곳 샘 근처는 눅눅한 산의 숨결이 깃드는 터라, 약초가 좀처럼 마르지 않아. 그래서 우리 종족은 야생에서 돌아올 때 굴 곳곳의 뿌리 사이, 바람이 잘 드는 곳에 꾸러미를 걸어 둔다.\r\n\r\n어서 가봐라. 우리 집 주변에 걸어 말린 약초 다발을 찾아 가져와라. 그것으로 영혼을 굳건히 지킬 붕대와 수호물을 엮겠다.",
+   "flags": 4194568,
+   "flagsEx": 8192,
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 10,
+     "id": 467540,
+     "objectId": 617129,
+     "storageIndex": 2,
+     "type": "gameObject",
+     "typeId": 2
+    }
+   ],
+   "objectivesText": "나무껍질 땅굴에서 늘어뜨린 말린 약초 $1oa개를 모아 펜나르 모스메인에게 반납해야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "reputation": [
+     {
+      "factionId": 2747,
+      "override": 32500,
+      "tier": 5
+     }
+    ],
+    "xpDifficulty": 3,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "공동에서 자라는 약초",
+   "zoneAreaId": 616
+  },
   "93830": {
    "description": "마른가지일족은 하이잘 산의 눈 녹은 물이 모인 연못 근처에 산다. 그 물에는 순수한 산의 숨결이 짙게 깃들어 있지. 우린 이걸로 탕약을 만들거나 죽어 가는 뿌리를 살린다.\r\n\r\n이곳은 샘물이 시원하게 흐르지 않아. 아껴 쓰고 조심히 다뤄야 해. 반면 마른가지일족의 연못에는 생명이 흐른다. 우리 굴을 두 번은 채우고도 남을 정도지. 그 물을 가득 채운 부대를 가져와라, 친구여. 영혼들이 네 발걸음을 축복하고, 우리 굴은 산이 내린 선물을 마실 것이야.",
    "flags": 256,
@@ -39535,6 +40524,113 @@
    "sources": 1,
    "startItemId": 263029,
    "title": "하이잘의 물",
+   "zoneAreaId": 616
+  },
+  "93832": {
+   "description": "높은 비탈에는 바위 날개들이 있네. 바위로 된 야수들이지. 반은 살아 있고 반은 죽은 것들. 부정한 손으로 조각한 존재들이라네. 가만히 있다고 생각하면 안 돼. 놈들은 단 한 번의 실수를 기다리고 있거든.\r\n\r\n어린 것들은 얼마나 위험한지 몰라. 한 발짝만 가까이 가도 놈들의 발톱과 송곳니가 깨어나지.\r\n\r\n가서 저주받은 석상들을 부수게. 날개를 꺾고 파편을 으깨 산이 자유롭게 숨 쉬게 해주게나.",
+   "flags": 264,
+   "level": 58,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 6,
+     "id": 467554,
+     "objectId": 249237,
+     "storageIndex": 0,
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "하이잘 상부의 파괴된 얼라이언스 기지에서 영원의 보초병 가고일 $1oa개를 파괴하고 장로 미스트포에게 가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 12788,
+    "reputation": [
+     {
+      "factionId": 2747,
+      "override": 32500,
+      "tier": 5
+     }
+    ],
+    "xpDifficulty": 4,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "돌 감시자를 부숴라",
+   "zoneAreaId": 616
+  },
+  "93833": {
+   "description": "하이잘의 올빼미는 깃털과 날갯짓만으로 설명할 수 있는 존재가 아니라네. 발톱과 깃털, 심지어 뼈에도 야생의 속삭임이 깃들어 있지. 우리는 올빼미의 선물로 영혼을 묶고 동족을 지키는 부적과 호부를 만든다네.\r\n\r\n다만 올빼미들은 거저 내주지 않네. 산이 내주는 것을 가져와야 하지. 올빼미 $1oa마리를 처치하고 사체를 가져오게.\r\n\r\n그래, 사체를 통째로 가져오라는 말일세. 고결한 생명체가 내주는 것을 조금도 낭비해선 안 되니 말이야.",
+   "flags": 8,
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 5,
+     "id": 467556,
+     "objectId": 262816,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "올빼미 사체 $1oa개를 하이잘의 나무껍질 땅굴에 있는 장로 파인스피커에게 가져가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 11813,
+    "reputation": [
+     {
+      "factionId": 2747,
+      "override": 32500,
+      "tier": 5
+     }
+    ],
+    "xpDifficulty": 4,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "사악한 지혜",
+   "zoneAreaId": 616
+  },
+  "93834": {
+   "description": "땅굴 딱정벌레! 진짜 성가신 녀석이야... 이젠 자기 굴보다 우리 굴을 더 파고든다니까. 눈에 띌 때마다 쫓아내고 몽둥이도 휘두르지만, 워낙 빠르기도 하고 어둠 속에 숨어 몸을 지켜.\r\n\r\n우리 굴을 오르다 발견하면 밟아버려! 으깨진 껍질은 식사로 만들 테니 마냥 나쁜 일도 아니야.",
+   "flags": 8,
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 10,
+     "id": 467559,
+     "objectId": 262803,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "달라 페어모에게 줄 땅굴 딱정벌레 조각 $1oa개를 모아야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 2,
+      "itemId": 18253
+     }
+    ],
+    "reputation": [
+     {
+      "factionId": 2747,
+      "override": 32500,
+      "tier": 5
+     }
+    ],
+    "xpDifficulty": 3,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "땅굴 딱정벌레",
    "zoneAreaId": 616
   },
   "93835": {
@@ -42000,6 +43096,113 @@
    "title": "프래즐스파크의 상자",
    "zoneAreaId": 16591
   },
+  "95107": {
+   "description": "마른가지일족의 족장 중 하나인 깊은포효가 소굴 깊은 곳에서 울어대고 있네. 원래는 어느 땅굴에도 속하지 않았으나, 피비린내 나는 밤을 지나 놈들의 주문에 휘둘리게 되었지.\r\n\r\n지금은 시큼한 수액을 먹고 저주받은 포효를 두 배로 키웠네.\r\n\r\n가게. 놈의 더러운 행태를 끝내게. 지팡이를 빼앗아 이곳으로 가져오게나.",
+   "flags": 264,
+   "level": 58,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 470104,
+     "objectId": 259875,
+     "storageIndex": 1,
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 469830,
+     "objectId": 268507,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "족장 깊은포효를 처치하고 족장의 지팡이를 나무껍질 땅굴의 장로 파인스피커에게 가져가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 275291
+     },
+     {
+      "count": 1,
+      "itemId": 275293
+     },
+     {
+      "count": 1,
+      "itemId": 275296
+     }
+    ],
+    "reputation": [
+     {
+      "factionId": 2747,
+      "override": 32500,
+      "tier": 5
+     }
+    ],
+    "xpDifficulty": 4,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "깊은포효 격퇴",
+   "zoneAreaId": 616
+  },
+  "95108": {
+   "description": "천리안으로 놈들의 소굴을 보았네. 마른가지일족은 솥에서 어둠의 의식을 빚어내고 있어. 더러운 혼합물을 어린 것들에게 먹여, 안 좋은 뿌리를 내리게 만들고 불결한 방식으로 싸우게 만들지.\r\n\r\n가서 확산을 막게. 어둠에 물든 것들을 처치하고 스튜를 박살 내게.",
+   "flags": 8,
+   "level": 58,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 2,
+     "id": 469831,
+     "objectId": 259876,
+     "storageIndex": 1,
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 470230,
+     "objectId": 260373,
+     "storageIndex": 2,
+     "text": "첫 번째 가마솥 파괴",
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 470229,
+     "objectId": 260374,
+     "storageIndex": 0,
+     "text": "두 번째 가마솥 파괴",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "마른가지일족 소굴에서 마른가지일족 죽음비술사 2명을 처치하고 마른가지 가마솥 2개를 파괴해야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 12788,
+    "reputation": [
+     {
+      "factionId": 2747,
+      "override": 32500,
+      "tier": 5
+     }
+    ],
+    "xpDifficulty": 4,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "신비의 혼합물",
+   "zoneAreaId": 616
+  },
   "95122": {
    "description": "자네가 해치운 동쪽바다 해적들은 위험하긴 해도 송사리에 지나지 않아. 북쪽에 더 크고 더 지독한 형제들이 있지. 놈들은 바람터를 약탈했어. 챙길 수 있는 건 모조리 빼앗고 결국 잿더미로 만들었지.\r\n\r\n놈들이 더 내륙으로 진출하기 전에 막아야 해. 그런 일이 벌어지지 않도록 놈들의 수를 줄여줘.",
    "flags": 36700168,
@@ -42697,6 +43900,77 @@
    "title": "강물터 보고서",
    "zoneAreaId": 45
   },
+  "95316": {
+   "description": "좋아, 흙방랑자. 눈치챘겠지만 솔방울과 지옥 마력이 깃든 점액의 조합은 내가 봐도 꽤 역겹다. 그래도 아주 위험하기도 하지. 바로 우리에게 필요한 점이야!\r\n\r\n이 솔방울들을 들고 조심히, 다시 말하지만 조심히, 근처 흑마법사 야영지로 가라. 그곳에 도착하면 이 물건들을 사용해 저들의 소중한 작업대를 엉망으로 만들어라.\r\n\r\n직접 구경하면 꽤 재밌는 결과가 나올 거다! 분명 놈들의 움직임을 늦출 수 있을 테지.",
+   "flags": 36700160,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 273323
+    }
+   ],
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 472684,
+     "objectId": 263806,
+     "storageIndex": 1,
+     "text": "그릇 작업대 방해",
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 472685,
+     "objectId": 263808,
+     "storageIndex": 2,
+     "text": "질병 작업대 방해",
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 472686,
+     "objectId": 263807,
+     "storageIndex": 3,
+     "text": "연금술 작업대 방해",
+     "type": "monster",
+     "typeId": 0
+    },
+    {
+     "amount": 1,
+     "id": 472687,
+     "objectId": 264352,
+     "storageIndex": 4,
+     "text": "수액괴물 작업대 방해",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "솔방울을 사용해 잿빛 통치의 교단 작업대를 파괴해야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 275832
+     },
+     {
+      "count": 1,
+      "itemId": 275833
+     }
+    ],
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 273323,
+   "title": "실험의 정석",
+   "zoneAreaId": 616
+  },
   "95317": {
    "conditionalDescriptions": [
     {
@@ -42728,6 +44002,74 @@
    },
    "sources": 1,
    "title": "기록 또 기록 또 기록",
+   "zoneAreaId": 616
+  },
+  "95318": {
+   "description": "이곳의 일을 확실하게 방해하고, 동시에 나를 이 우리에서 꺼내려면 강력한 필멸자 넷을 해치워야 한다. 이 우리에는 악마 수호물이 걸려 있어 그 네 명이 모두 죽기 전까지는 해제되지 않고, 열쇠도 수호물이 사라져야 쓸 수 있다.\r\n\r\n대충 너도 자기 한 몸쯤은 지킬 줄 아는 $r 같다만, 저 멍청한 흑마법사들을 실제로 상대할 수 있다는 확신이 필요하다. 그래야 쓸 만한 정보를 주지 않겠나.\r\n\r\n우선 흑마법사들을 잔뜩 처치하는 일부터 시작하자. 쉽지 않나?",
+   "flags": 36700168,
+   "level": 57,
+   "minLevel": 54,
+   "nextQuestId": 95319,
+   "objectives": [
+    {
+     "amount": 12,
+     "id": 470268,
+     "objectId": 260422,
+     "storageIndex": 0,
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "잿빛 수행사제 $1oa명을 처치해야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 275836
+     }
+    ],
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "재의 맛",
+   "zoneAreaId": 616
+  },
+  "95319": {
+   "description": "잘 들어라. 내 뒤에 있는 지옥 피 웅덩이에서 나는 냄새를 너도 맡았을 거다. 그리고 그곳에서 자라나는 수정들도 봤을 테지. 이 수정들은 이쪽에 쏟아지는 아키몬드의 재 때문에 특별한 성질을 지니게 되었다.\r\n\r\n형성 방식 때문인지 지옥 마력을 흡수하는 데 특히 뛰어나지. 나 같은 존재에게는 큰 문제지만 그래도 쓸모는 있다.\r\n\r\n그것들을 좀 모아 와라. 몇 가지 종류를 구해 보도록. 딱 보면 뭐가 필요한지 알 수 있을 거다.",
+   "flags": 36700168,
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 8,
+     "id": 472384,
+     "objectId": 274412,
+     "storageIndex": 3,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 1,
+     "id": 473186,
+     "objectId": 268990,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "지옥수액 결정 $1oa개와 온전한 지옥수액 결정 $2oa개를 모아야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 15750,
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "수정 수집",
    "zoneAreaId": 616
   },
   "95320": {
@@ -42777,6 +44119,124 @@
    "sources": 1,
    "title": "큰 거 한 방",
    "zoneAreaId": 16591
+  },
+  "95378": {
+   "description": "이제 히드라의 머리들을 쳐낼 때다. 무슨 뜻인지 알겠지.\r\n\r\n이곳의 계획을 늦추려면 세 명의 우두머리를 잡아야 한다. 편리하게도 우두머리들을 처치하면 내 우리에 걸린 수호물도 사라진다.\r\n\r\n티에하는 섬뜩한 나무 옆 질병 연구소에서 찾을 수 있다. 다즈카는 온갖 물약이 있는 연금술사 구역에 있고, 멍청한 프레즐리는 의심할 것도 없이 야영지 북쪽 능선을 따라가면 나오는 점액 구덩이 옆에 있을 것이다.\r\n\r\n가서 놈들을 처치하고 뼈를 가져와라!",
+   "flags": 3145736,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 273290
+    },
+    {
+     "count": 1,
+     "itemId": 273292
+    },
+    {
+     "count": 1,
+     "itemId": 273291
+    }
+   ],
+   "level": 58,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 470465,
+     "objectId": 273291,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 1,
+     "id": 472569,
+     "objectId": 273292,
+     "storageIndex": 2,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 1,
+     "id": 472570,
+     "objectId": 273290,
+     "storageIndex": 3,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "프레즐리 팝위즈와 티에하 다크오스, 다즈카 섀도슬립의 유골을 회수해야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 19113,
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "히드라의 머리",
+   "zoneAreaId": 616
+  },
+  "95379": {
+   "description": "브라샨 그림다크. 그릇의 대가.\r\n\r\n<으르렁대듯 입가를 일그러뜨리는 펠플릭>\r\n\r\n정상에서 날 속박한 자가 바로 그놈이다. 애초에 내가 여기 있는 이유도 그놈 때문이지.\r\n\r\n그놈이 이... 지옥 재 수정으로 하는 작업이 놈들 계획의 핵심이다. 브라샨은 수정에 영혼을 고정하는 일에 집착해 왔고, 그 연구가 소름 끼치는 검은가시 놈들의 눈에 든 거다.\r\n\r\n이 온전한 수정으로 놈의 힘을 흡수한 뒤, 끝장을 내버리고 영혼석을 가져와라.",
+   "flags": 3145728,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 274414
+    }
+   ],
+   "level": 58,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 470467,
+     "objectId": 260440,
+     "storageIndex": 0,
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "브라샨 그림다크를 처치하고 시체에서 영혼석을 찾아야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 19113,
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 274414,
+   "title": "너무나 달콤한 복수",
+   "zoneAreaId": 616
+  },
+  "95380": {
+   "description": "잘 들어라, $c. 꽤 곤란한 상황에 놓인 것 같군. 망할 악마술사들이 못된 짓을 꾸미고 있다는 건 알고 있었지만 이건 내가 예상했던 것보다 훨씬 심각하다.\r\n\r\n다행히 내게 좋은 생각이 있다!\r\n\r\n이 계획을 실행하려면 내 뒤쪽 지옥 피 웅덩이에서 찾을 수 있는 주변 점액 생명체들의 지옥수액이 필요하다. 뼈나 조각이 아니라 수액만! 만진 뒤에는 손을 꼭 닦아라. 부식성이 있어 보이니까.\r\n\r\n걱정하지 마라. 너라면 어떻게든 가져올 방법을 찾을 수 있을 테니.",
+   "flags": 36700168,
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 8,
+     "id": 470469,
+     "objectId": 273008,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "지옥수액 진액 $1oa개를 모아야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 15750,
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "풍부한 원천",
+   "zoneAreaId": 616
   },
   "95420": {
    "description": "제멋대로 떨어져 나온 이 오우거들이 황혼의 망치단의 아군이 아니라는 건 분명하네. 우리 오크는 오우거와 함께 싸워 온 명예로운 역사가 있지. 이제 그 오랜 동맹을 다시 부를 때일지도 모르네. 그리고 이 머리카락이 열쇠가 될 수도 있어.\r\n\r\n먼 북쪽 언덕에서 오우거 활동이 보고되었네. 몽둥이발의 말이 맞다면 거기가 그 부족의 근거지라는 뜻이겠지. 저들의 요새로 가서 이 전리품을 우정의 징표로 건네게. 운이 좋다면 자네를 밟아 뭉개기 전에 제안을 들어 줄지도 모르네.",
@@ -43028,6 +44488,46 @@
    "title": "자손에게 희망을",
    "zoneAreaId": 616
   },
+  "95611": {
+   "description": "무언가를 취했다면 그에 상응하는 것을 내놓아야 하는 법이죠. 이것이 생명의 순환이에요.\r\n\r\n잘해 주셨어요, $n 님. 덕분에 이 산의 야생 생물들이 계속 번성할 수 있게 됐네요.\r\n\r\n이제 쓰고 남은 잔재를 다시 땅에 바쳐 존중을 보여 줄 차례예요.\r\n\r\n이 꾸러미를 들고 서쪽의 사당을 찾아가세요. 우뚝 선 돌 두 개를 찾으시면 된답니다. 의식을 마치고 돌아오세요.",
+   "flags": 36700160,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 269998
+    }
+   ],
+   "level": 56,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 471046,
+     "objectId": 262049,
+     "storageIndex": 0,
+     "text": "유해 묻기",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "유해를 케타라스의 사당에 묻어야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 274035
+     }
+    ],
+    "xpDifficulty": 2,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 269998,
+   "title": "경의의 의식",
+   "zoneAreaId": 616
+  },
   "95646": {
    "description": "이 염수 습지에는 남쪽에서 흘러든 담수가 모이는 커다란 수원이 있다. 가슴 아프게도 저 산골짜기에서 부패가 스며드는 게 내 뿌리를 통해 느껴진다.\r\n\r\n우리 저지대의 생물들처럼 저곳의 생물들도 오염에 더 심하게 반응하지. 생명이 태동할 때부터 바닷소금에 단련된 적이 없어 그런 악에 맞설 힘이 부족할 터.\r\n\r\n고지대로 가서 고원 공포의 뿌리 핵을 가져오너라.",
    "flags": 8,
@@ -43175,6 +44675,22 @@
    "sources": 1,
    "title": "달라지는 입맛",
    "zoneAreaId": 16732
+  },
+  "95766": {
+   "description": "마침내 재생의 순환이 시작되었다. 고대정령들은... 다시 일어설 것이며 자연 세계의 힘은 제 길을 따라... 피어날 것이다.\r\n\r\n네가 베푼 도움은... 자연 쪽으로 저울을 기울였다. 더 절박한 곳에서도 그 힘을 보탤 수 있겠지...\r\n\r\n서쪽으로 가라... 땅 자체가 잿빛으로 변한 곳으로... 그곳에서 도움을 줄 수 있는 존재를 찾을 수 있을 거다. 겉보기에는 작은 새일 뿐이지만 가진 힘은 크지.",
+   "flags": 36700168,
+   "level": 56,
+   "minLevel": 54,
+   "objectivesText": "남서쪽 산비탈의 오염된 땅에서 특이한 새를 찾아야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "깃털 달린 친구",
+   "zoneAreaId": 616
   },
   "95787": {
    "description": "<정찰 보고서와 트롤 전설을 읽으며 손을 떠는 현자 딥스>\r\n\r\n설마... 정말 이럴 수가! 이 기록이 사실이라면, 잃어버린 트롤 도시 이랄라이가 가시덤불 골짜기 바로 앞바다에 다시 솟아올랐다는 얘기예요! 당장 조사해 봐야 합니다. 제 연구가 맞는다면 이건 금세기 최고의 고고학적 발견이 될지도 모른다고요!\r\n\r\n가시덤불 골짜기까지 다시 가는 길이 멀다는 건 알지만, 혹시 가라앉은 도시에 들어가게 되면 전설을 발견하는 대로 모조리 모아 가져다주세요.",
@@ -44686,6 +46202,30 @@
    "title": "오우거의 포로",
    "zoneAreaId": 16591
   },
+  "96131": {
+   "description": "여기서 남쪽에 있는 동굴에 사는 늙은 고집불통을 만나봤겠지?\r\n\r\n이 지팡이를 내 깃털과 함께 그에게 가져가야 한다. 그가 이걸 보면 무슨 뜻인지 알 거야. 뭐, 모를 수도 있겠지! 어느 쪽이든 관심은 보일 거다.\r\n\r\n늙은이긴 해도 믿음직한 친구다. 이렇게 중대한 일을 믿고 맡길 만한 몇 안 되는 필말져 중 하나야.\r\n\r\n어서 가라, 흙방랑자! 우리 눈에 보이지 않는 그림자가 하이잘에 드리울까 두렵다.",
+   "flags": 3145728,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 273845
+    }
+   ],
+   "level": 58,
+   "minLevel": 54,
+   "nextQuestId": 92612,
+   "objectivesText": "희미하게 빛나는 가지를 케타라스에게 가져가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 273845,
+   "title": "늙었지만 오래된 친구",
+   "zoneAreaId": 616
+  },
   "96135": {
    "categoryId": 82,
    "description": "으윽, 이 빌어먹을 토템 곁에만 있어도 소름이 쫙 돋는구먼. 그래도 잘된 일이네. 이만큼 뒤틀린 타락이면 가시멧돼지 놈들의 정령을 불러내는 데 딱 알맞겠군.\r\n\r\n버섯구름 봉우리로 가서 방어선을 펼칠 곳을 찾게. 증기 웅덩이가 좋겠어. 그곳에는 불과 대지, 물과 바람의 기운이 모두 풍부하거든. 토템을 놓고 싸울 준비를 하게. 서슬갈기일족이 방해를 받고도 가만있지는 않을 테니 조심하고.",
@@ -44931,6 +46471,33 @@
    "sources": 1,
    "title": "무리어미",
    "zoneAreaId": 215
+  },
+  "96262": {
+   "description": "나는 어릴 때부터 이 구릉지에서 살았다. 한 가지 확실히 아는 게 있다면 솔방울이 많은 문제를 해결해 준다는 거지.\r\n\r\n뭐, 네가 예상한 답이 아니었나?\r\n\r\n<공모하듯 윙크를 보내는 까마귀>\r\n\r\n가서 솔방울을 몇 개 가져와라. 이 몸이 꾸미는 소소한 계략에 꼭 필요하거든. 헛수고는 아닐 거라고 약속하지.\r\n\r\n근처의 건강하거나 살아 있는 나무 아래에서 찾을 수 있다. 그래도 타락한 나무는 피해야 한다. 그런 솔방울은 쓸모가 없어!",
+   "flags": 34603016,
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 10,
+     "id": 472654,
+     "objectId": 273304,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "건강한 나무 아래에 떨어진 까칠까칠한 솔방울 $1oa개를 모아야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "money": 11813,
+    "xpDifficulty": 4,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "까칠까칠한 솔방울",
+   "zoneAreaId": 616
   },
   "96296": {
    "description": "<맥동하는 혹에 가까이 다가서는 순간 혹이 나무에서 떨어지더니, 초록색 진액이 눈물처럼 흘러내립니다. 나무껍질 안쪽 깊은 곳까지 타락이 퍼졌지만 아직 나무는 죽지 않았습니다.\r\n\r\n주변을 둘러보니 타락이 근처 나무 일부에도 번졌습니다. 다만 모두가 같은 정도로 고통받고 있지는 않습니다.\r\n\r\n어쩌면 근처의 감염된 나무들은 구할 수 있을지도 모릅니다.\r\n\r\n타락한 옹이를 최대한 찾아 제거하면 높은깃털들이 분명 고마워할 것입니다.>",
@@ -45509,6 +47076,41 @@
    "title": "던 모로의 방문객",
    "zoneAreaId": 1
   },
+  "96435": {
+   "description": "<잿빛 통치의 교단 수뇌부의 피 묻은 뼈를 바라보며 기쁘게 키득거리는 펠플릭>\r\n\r\n아, 정말 완벽해!\r\n\r\n<펠플릭이 우리 안에서 앞뒤로 뛰어다니며 계속 킥킥거립니다.>\r\n\r\n이제 저 흑마법사들에게 어울리는 최후를 선사할 차례다. 길을 따라 서쪽으로 가면 거대한 뼈 더미가 있다. 믿어라. 그냥 지나칠 수가 없으니까. 놈들의 '실패한' 실험체는 전부 그곳으로 가지.\r\n\r\n바로 거기에 이 머저리들의 유골을 쏟아붓고 싶다. 온 세상에 알리는 거야. 여기 실패작이 있다고 말이지!",
+   "flags": 34603008,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 273296
+    }
+   ],
+   "level": 58,
+   "minLevel": 54,
+   "nextQuestId": 96255,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 474262,
+     "objectId": 266513,
+     "storageIndex": 0,
+     "text": "흑마법사 뼈를 점액 제단에 던지기",
+     "type": "monster",
+     "typeId": 0
+    }
+   ],
+   "objectivesText": "흑마법사 유골을 점액 웅덩이 근처 뼈 무더기에 던져야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 273296,
+   "title": "마땅한 최후",
+   "zoneAreaId": 616
+  },
   "96494": {
    "description": "당신은 경계를 정찰하며 우리 쪽에 들여도 될 만큼 쓸모 있고 믿을 만하다는 걸 증명했습니다.\r\n\r\n전 얼라이언스에 중요한 핵심 정보를 수집하는 SI:7의 대리인으로 이곳에 있습니다. 아무한테나 밝힐 신분은 아니니 신중함을 잊지 마십시오.\r\n\r\n검은가시 서약단이라는 드루이드 이교도 집단이 근처에 뿌리를 내렸습니다. 야생왕이라는 존재를 섬기며 움직이고 있더군요.\r\n\r\n이 \"야생왕\"이라는 자의 영역을 찾아서 표시해 주십시오. 그러면 우리가 확실한 정보를 스톰윈드에 보고할 수 있겠지요.",
    "flags": 8,
@@ -45853,6 +47455,37 @@
    "sources": 1,
    "title": "캠핑 입문: 요리"
   },
+  "96666": {
+   "description": "나무껍질이 자네를 좋게 말하더군. 친구. 다만 자네가 할 일이 더 있네.\r\n\r\n우리 적과 맞서게. 우리 방식을 존중하게나.\r\n\r\n가까이에서 지켜보겠네. 더 많은 대화를 나눌 수 있을지도 모르지.",
+   "flags": 8,
+   "level": 57,
+   "minLevel": 54,
+   "objectives": [
+    {
+     "amount": 3000,
+     "id": 473851,
+     "objectId": 2747,
+     "storageIndex": -1,
+     "typeId": 6
+    }
+   ],
+   "objectivesText": "나무껍질 땅굴에 대한 평판을 약간 우호적까지 올려야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "reputation": [
+     {
+      "factionId": 2747,
+      "tier": 7
+     }
+    ],
+    "xpDifficulty": 3,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "땅굴에서 맺은 유대",
+   "zoneAreaId": 616
+  },
   "96674": {
    "description": "<당신의 인기척에 눈이 커지는 미르트>\r\n\r\n우와, 누구세요? 엄마가 새로 손님이 왔다고 하시긴 했죠. 스컬지를 많이 해치웠고 엄청 강하다고 했어요! 곰이랑 싸워 본 적 있어요? *헉* 용이랑도!? 저는...\r\n\r\n<뒤를 돌아본 뒤 수줍은 표정을 짓는 미르트>\r\n\r\n혹시... 저 좀 도와주실 수 있어요? 양을 보기로 했는데, 진흙 용을 만들다가 양들이 슬쩍 빠져나갔어요. 저쪽에 있어요. 저는 저기로 가면 안 돼요. 엄마가 다칠 수도 있다고 했거든요. 양들을 찾아 주시면 안 될까요?",
    "flags": 36700168,
@@ -46072,6 +47705,34 @@
    },
    "sources": 1,
    "title": "비밀결사대 방해 공작"
+  },
+  "96796": {
+   "description": "이건 구릉지의 땜장이 케이레나가 요긴하게 쓸 법합니다. 스승 야일리를 잃은 뒤로 케이레나는 발걸음을 거의 끊다시피 했죠.\r\n\r\n북쪽 언덕에서 작업장을 찾아보세요. 대전투에서 아키몬드가 쓰러진 뒤, 두 사람은 쉽게 챙길 수 있는 재료들을 모았고 이 산기슭의 기계들 대부분을 갈무리했습니다.\r\n\r\n이 잔해가 여기서 녹슬게 두는 것보다 새로운 용도로 쓰이게 하는 편이 낫습니다. 말하자면 금속에 짓눌렸던 곳에서 새로운 생명이 싹트게 돕는 셈이죠.",
+   "flags": 0,
+   "level": 56,
+   "minLevel": 54,
+   "nextQuestId": 92008,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 474246,
+     "objectId": 272977,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "예비 부품을 하이잘 하부에 있다는 땜장이 케이레나에게 가져가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 272977,
+   "title": "숲속의 작업장",
+   "zoneAreaId": 616
   },
   "96797": {
    "description": "저희가 맡아 돌보는 아이들의 생존 가족을 자주 찾아보는데 가끔은 희망적인 소식이 들려오기도 해요. 여기 랜달에게 살아 있는 가족이 있을지도 모른다는 연락을 받았어요. 이름은 단네스이고 네더가드 요새에 주둔한 군인이에요. 네더가드 요새로 가서 단네스를 찾아줄 사람이 필요해요.\r\n\r\n가능하다면 단네스가 조카를 데리러 오도록 설득해 주세요. 둘은 한 번도 만난 적 없는 것 같지만 그래도 가족이고, 랜달은 단네스 곁에 있는 게 맞아요.",
@@ -48803,6 +50464,46 @@
    "startItemId": 281030,
    "title": "이해의 조약",
    "zoneAreaId": 1
+  },
+  "98462": {
+   "description": "또 필요해서 왔군요? 방법은 알죠! 서리바람 키메라 털가죽과 여명의 설원 올빼미 깃털을 가져오세요. 이 근처 생물들의 시선을 피할 수 있도록 재료를 섞어 은신 물약을 만들어 드릴게요.",
+   "flags": 0,
+   "level": 60,
+   "minLevel": 55,
+   "objectives": [
+    {
+     "amount": 5,
+     "id": 477799,
+     "objectId": 281241,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 5,
+     "id": 477800,
+     "objectId": 281242,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "서리바람 키메라 털가죽 $1oa개와 여명의 설원 올빼미 깃털 $2oa개를 에비 휠브루에게 가져가야 합니다.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 281234
+     }
+    ],
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "겨울 야생의 장막",
+   "zoneAreaId": 618
   },
   "98517": {
    "categoryId": 82,
