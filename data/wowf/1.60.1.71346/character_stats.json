@@ -4,21 +4,216 @@
   "clientBuild": "1.60.1.71346",
   "collectedOn": {
    "first": "2026-12-09",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "dataset": "character_stats",
   "license": "CC BY 4.0",
   "product": "wowf",
   "schemaVersion": 1,
-  "sources": 2
+  "sources": 6
  },
  "stats": {
-  "Scourge|PALADIN|13": {
+  "Human|HUNTER|10": {
    "forms": {
     "0": {
      "facts": {
       "agility": {
+       "34": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "0": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "1": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "109": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "3.6": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.1471": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.2941": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1724": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
        "25": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "2": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.056": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "26": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "29": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "24": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 2,
+     "sources": 1,
+     "withAuras": 1,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Human|MAGE|10": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "22": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
@@ -32,7 +227,7 @@
        }
       },
       "attackPowerBase": {
-       "19": {
+       "-10": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
@@ -46,42 +241,56 @@
        }
       },
       "attackPowerPerStrength": {
-       "2": {
+       "1": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
        }
       },
       "baseDodge": {
-       "0.7": {
+       "3.2": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
        }
       },
       "baseHealth": {
-       "424": {
+       "437": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
        }
       },
-      "baseParry": {
-       "5": {
+      "baseMeleeCrit": {
+       "3.2": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "baseRangedCrit": {
+       "3.2": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "baseSpellCrit": {
+       "0.2": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
        }
       },
       "critPerAgility": {
-       "0.1536": {
+       "0.0818": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
        }
       },
       "dodgePerAgility": {
-       "0.1536": {
+       "0.0818": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
@@ -95,7 +304,7 @@
        }
       },
       "healthRegenPerSpirit": {
-       "0.1851": {
+       "0.102": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
@@ -109,7 +318,7 @@
        }
       },
       "intellect": {
-       "25": {
+       "34": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
@@ -123,7 +332,7 @@
        }
       },
       "manaRegenPerSpirit": {
-       "0.2452": {
+       "0.25": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
@@ -151,28 +360,28 @@
        }
       },
       "spellCritPerIntellect": {
-       "0.0536": {
+       "0.1333": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
        }
       },
       "spirit": {
-       "34": {
+       "33": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
        }
       },
       "stamina": {
-       "34": {
+       "23": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
        }
       },
       "strength": {
-       "33": {
+       "21": {
         "count": 1,
         "withAuras": 1,
         "withTalents": 1
@@ -190,6 +399,2398 @@
      "sources": 1,
      "withAuras": 1,
      "withTalents": 1
+    }
+   },
+   "sources": 1
+  },
+  "Human|PRIEST|29": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "28": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "attackPowerBase": {
+       "-10": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "baseDodge": {
+       "3": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "baseHealth": {
+       "678": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "baseMeleeCrit": {
+       "13": {
+        "count": 18,
+        "withAuras": 18,
+        "withTalents": 18
+       },
+       "13.2408": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       },
+       "3": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       },
+       "3.098": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "3.2408": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseRangedCrit": {
+       "3": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 13
+       },
+       "13": {
+        "count": 23,
+        "withAuras": 23,
+        "withTalents": 23
+       }
+      },
+      "baseSpellCrit": {
+       "0.8": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 13
+       },
+       "10.8": {
+        "count": 23,
+        "withAuras": 23,
+        "withTalents": 23
+       }
+      },
+      "critPerAgility": {
+       "0.0714": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "dodgePerAgility": {
+       "0.0714": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "formAttackPowerPerAgility": {
+       "0": {
+        "count": 441,
+        "withAuras": 441,
+        "withTalents": 441
+       }
+      },
+      "healthRegenBase": {
+       "-11.8774": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "-12.4399": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "-12.6899": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "-7.9711": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "-8.0961": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0": {
+        "count": 25,
+        "withAuras": 25,
+        "withTalents": 25
+       },
+       "2.5633": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "31.3633": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0592": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.0597": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       },
+       "0.0609": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.0614": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.0767": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.0777": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.0787": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       },
+       "0.0805": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.0814": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "0.0844": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "intellect": {
+       "59": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "manaRegenBase": {
+       "3.001": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1469": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.1475": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       },
+       "0.149": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.1497": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.1687": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.17": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.1713": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       },
+       "0.1734": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.1746": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "0.1784": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0389": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "spirit": {
+       "62": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "stamina": {
+       "31": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "strength": {
+       "26": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 36,
+        "withAuras": 36,
+        "withTalents": 36
+       }
+      }
+     },
+     "readings": 36,
+     "sources": 1,
+     "withAuras": 36,
+     "withTalents": 36
+    }
+   },
+   "sources": 1
+  },
+  "Human|PRIEST|30": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "28": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "attackPowerBase": {
+       "-10": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "baseDodge": {
+       "3": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "baseHealth": {
+       "392": {
+        "count": 21,
+        "withAuras": 20,
+        "withTalents": 21
+       },
+       "692": {
+        "count": 42,
+        "withAuras": 42,
+        "withTalents": 42
+       }
+      },
+      "baseMana": {
+       "627": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "baseMeleeCrit": {
+       "13": {
+        "count": 19,
+        "withAuras": 19,
+        "withTalents": 19
+       },
+       "13.298": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "13.4408": {
+        "count": 22,
+        "withAuras": 22,
+        "withTalents": 22
+       },
+       "3.4408": {
+        "count": 19,
+        "withAuras": 18,
+        "withTalents": 19
+       }
+      },
+      "baseRangedCrit": {
+       "12.96": {
+        "count": 18,
+        "withAuras": 18,
+        "withTalents": 18
+       },
+       "13": {
+        "count": 26,
+        "withAuras": 26,
+        "withTalents": 26
+       },
+       "3": {
+        "count": 19,
+        "withAuras": 18,
+        "withTalents": 19
+       }
+      },
+      "baseSpellCrit": {
+       "0.8": {
+        "count": 19,
+        "withAuras": 18,
+        "withTalents": 19
+       },
+       "10.8": {
+        "count": 44,
+        "withAuras": 44,
+        "withTalents": 44
+       }
+      },
+      "critPerAgility": {
+       "0.0714": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "dodgePerAgility": {
+       "0.0714": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "formAttackPowerPerAgility": {
+       "0": {
+        "count": 299,
+        "withAuras": 299,
+        "withTalents": 299
+       }
+      },
+      "healthPerStamina": {
+       "15": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "healthRegenBase": {
+       "-12.4509": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "-12.6384": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "-12.7009": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "-12.8884": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "-7.5134": {
+        "count": 1,
+        "withAuras": 0,
+        "withTalents": 1
+       },
+       "-7.6384": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "-8.1072": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "-8.3259": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0": {
+        "count": 33,
+        "withAuras": 33,
+        "withTalents": 33
+       },
+       "2.5045": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "2.7024": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "31.3045": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "31.5024": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0591": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "0.0594": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.0595": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       },
+       "0.0599": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.075": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.0766": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.0775": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "0.0783": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 13
+       },
+       "0.0828": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.0842": {
+        "count": 21,
+        "withAuras": 20,
+        "withTalents": 21
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "intellect": {
+       "61": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "manaPerIntellect": {
+       "15": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       }
+      },
+      "manaRegenBase": {
+       "1.001": {
+        "count": 20,
+        "withAuras": 19,
+        "withTalents": 20
+       },
+       "3.001": {
+        "count": 42,
+        "withAuras": 42,
+        "withTalents": 42
+       },
+       "63.201": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1465": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "0.1469": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.1471": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       },
+       "0.1476": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.1661": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.1681": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.1693": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "0.1703": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 13
+       },
+       "0.1758": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.1775": {
+        "count": 21,
+        "withAuras": 20,
+        "withTalents": 21
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0372": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "spirit": {
+       "64": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "stamina": {
+       "32": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "strength": {
+       "26": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 63,
+        "withAuras": 62,
+        "withTalents": 63
+       }
+      }
+     },
+     "readings": 63,
+     "sources": 1,
+     "withAuras": 62,
+     "withTalents": 63
+    }
+   },
+   "sources": 1
+  },
+  "NightElf|HUNTER|45": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "94": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerBase": {
+       "70": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerPerAgility": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseDodge": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseHealth": {
+       "1142": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseMeleeCrit": {
+       "0": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "10": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       }
+      },
+      "baseParry": {
+       "5": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseRangedCrit": {
+       "0": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "10": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       }
+      },
+      "baseSpellCrit": {
+       "13.6": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       },
+       "3.6": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "critPerAgility": {
+       "0.0265": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "dodgePerAgility": {
+       "0.0529": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1664": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "intellect": {
+       "48": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "manaRegenBase": {
+       "2.401": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1977": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "rangedAttackPowerBase": {
+       "70": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "2": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "runSpeed": {
+       "11.2": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "7.14": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "9.24": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0219": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "spirit": {
+       "54": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "stamina": {
+       "68": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "strength": {
+       "40": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      }
+     },
+     "readings": 6,
+     "sources": 1,
+     "withAuras": 6,
+     "withTalents": 6
+    }
+   },
+   "sources": 1
+  },
+  "Orc|WARRIOR|10": {
+   "forms": {
+    "17": {
+     "facts": {
+      "agility": {
+       "23": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "attackPowerBase": {
+       "10": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseDodge": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseHealth": {
+       "428": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseParry": {
+       "5": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseSpellCrit": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "critPerAgility": {
+       "0.1923": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "dodgePerAgility": {
+       "0.1923": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "2.1467": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.3303": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "intellect": {
+       "18": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "rangedAttackPowerBase": {
+       "-10": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "2": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "spellCritPerIntellect": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "spirit": {
+       "26": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "stamina": {
+       "33": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "strength": {
+       "36": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      }
+     },
+     "readings": 2,
+     "sources": 1,
+     "withAuras": 2,
+     "withTalents": 2
+    }
+   },
+   "sources": 1
+  },
+  "Scourge|MAGE|33": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "25": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "attackPowerBase": {
+       "-10": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "baseDodge": {
+       "3.2": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "baseHealth": {
+       "757": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "baseMana": {
+       "691": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "baseMeleeCrit": {
+       "14.3725": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "baseRangedCrit": {
+       "13.2": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       },
+       "3.2": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "baseRegen": {
+       "8.651": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "baseSpellCrit": {
+       "0.2": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "10.2": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "critPerAgility": {
+       "0.0667": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "dodgePerAgility": {
+       "0.0667": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "healthPerStamina": {
+       "15": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "1.6": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0674": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       },
+       "0.0692": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "intellect": {
+       "67": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "manaPerIntellect": {
+       "15": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "manaRegenBase": {
+       "2.401": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1771": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       },
+       "0.1808": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "regenPerSpirit": {
+       "0.125": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0336": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "spirit": {
+       "71": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "stamina": {
+       "32": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "strength": {
+       "23": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       }
+      }
+     },
+     "readings": 7,
+     "sources": 1,
+     "withAuras": 7,
+     "withTalents": 7
+    }
+   },
+   "sources": 1
+  },
+  "Scourge|PALADIN|13": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "25": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerBase": {
+       "19": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseDodge": {
+       "0.7": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseHealth": {
+       "424": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseParry": {
+       "5": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "blockValuePerStrength": {
+       "0": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       }
+      },
+      "critPerAgility": {
+       "0.1536": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "dodgePerAgility": {
+       "0.1536": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "formAttackPowerPerAgility": {
+       "0": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "2.25": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1851": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.1875": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "intellect": {
+       "25": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "manaRegenBase": {
+       "2.001": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.2452": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.25": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0536": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "spirit": {
+       "34": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "stamina": {
+       "34": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "strength": {
+       "33": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      }
+     },
+     "readings": 6,
+     "sources": 1,
+     "withAuras": 6,
+     "withTalents": 6
+    }
+   },
+   "sources": 1
+  },
+  "Scourge|PRIEST|16": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "22": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "attackPowerBase": {
+       "-10": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "baseDodge": {
+       "3": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "baseHealth": {
+       "197": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "baseMeleeCrit": {
+       "3": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "baseRangedCrit": {
+       "3": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "baseSpellCrit": {
+       "0.8": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "critPerAgility": {
+       "0.0833": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "dodgePerAgility": {
+       "0.0833": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "healthRegenBase": {
+       "-6.4967": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 11
+       },
+       "0": {
+        "count": 10,
+        "withAuras": 10,
+        "withTalents": 10
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0866": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 11
+       },
+       "0.1316": {
+        "count": 10,
+        "withAuras": 10,
+        "withTalents": 10
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "intellect": {
+       "38": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1875": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 11
+       },
+       "0.25": {
+        "count": 10,
+        "withAuras": 10,
+        "withTalents": 10
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0764": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "spirit": {
+       "47": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "stamina": {
+       "27": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "strength": {
+       "22": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 21,
+        "withAuras": 21,
+        "withTalents": 21
+       }
+      }
+     },
+     "readings": 21,
+     "sources": 1,
+     "withAuras": 21,
+     "withTalents": 21
+    }
+   },
+   "sources": 1
+  },
+  "Scourge|PRIEST|22": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "23": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerBase": {
+       "-10": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseDodge": {
+       "3": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseHealth": {
+       "568": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseMeleeCrit": {
+       "3": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseRangedCrit": {
+       "3": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseSpellCrit": {
+       "0.8": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "critPerAgility": {
+       "0.08": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "dodgePerAgility": {
+       "0.08": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "healthRegenBase": {
+       "-8.2688": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0716": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.1015": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "intellect": {
+       "47": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "manaRegenBase": {
+       "2.001": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1656": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.2062": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0525": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "spirit": {
+       "56": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "stamina": {
+       "29": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "strength": {
+       "23": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      }
+     },
+     "readings": 6,
+     "sources": 1,
+     "withAuras": 6,
+     "withTalents": 6
+    }
+   },
+   "sources": 1
+  },
+  "Scourge|PRIEST|23": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "24": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "attackPowerBase": {
+       "-10": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "baseDodge": {
+       "3": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "baseHealth": {
+       "275": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       },
+       "575": {
+        "count": 48,
+        "withAuras": 48,
+        "withTalents": 48
+       }
+      },
+      "baseMeleeCrit": {
+       "3": {
+        "count": 51,
+        "withAuras": 51,
+        "withTalents": 51
+       },
+       "13": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseRangedCrit": {
+       "13": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "2.88": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "2.96": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       },
+       "3": {
+        "count": 41,
+        "withAuras": 41,
+        "withTalents": 41
+       }
+      },
+      "baseRegen": {
+       "6.251": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       },
+       "8.251": {
+        "count": 48,
+        "withAuras": 48,
+        "withTalents": 48
+       }
+      },
+      "baseSpellCrit": {
+       "0.8": {
+        "count": 51,
+        "withAuras": 51,
+        "withTalents": 51
+       },
+       "10.8": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "critPerAgility": {
+       "0.0769": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "dodgePerAgility": {
+       "0.0769": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "formAttackPowerPerAgility": {
+       "0": {
+        "count": 525,
+        "withAuras": 525,
+        "withTalents": 525
+       }
+      },
+      "healthRegenBase": {
+       "-5.9361": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       },
+       "-8.3736": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       },
+       "0": {
+        "count": 39,
+        "withAuras": 39,
+        "withTalents": 39
+       },
+       "1.9787": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0705": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.0716": {
+        "count": 12,
+        "withAuras": 12,
+        "withTalents": 12
+       },
+       "0.0724": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.0993": {
+        "count": 14,
+        "withAuras": 14,
+        "withTalents": 14
+       },
+       "0.1015": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       },
+       "0.103": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "intellect": {
+       "48": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       },
+       "2.001": {
+        "count": 48,
+        "withAuras": 48,
+        "withTalents": 48
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1636": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.1651": {
+        "count": 12,
+        "withAuras": 12,
+        "withTalents": 12
+       },
+       "0.1661": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.2022": {
+        "count": 14,
+        "withAuras": 14,
+        "withTalents": 14
+       },
+       "0.2051": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       },
+       "0.2072": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "regenPerSpirit": {
+       "0.125": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 42,
+        "withAuras": 42,
+        "withTalents": 42
+       },
+       "9.1": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 11
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0506": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "spirit": {
+       "57": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "stamina": {
+       "30": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "strength": {
+       "23": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 53,
+        "withAuras": 53,
+        "withTalents": 53
+       }
+      }
+     },
+     "readings": 53,
+     "sources": 1,
+     "withAuras": 53,
+     "withTalents": 53
     }
    },
    "sources": 1
@@ -1801,6 +4402,2991 @@
    },
    "sources": 1
   },
+  "Skyborne|DRUID|1": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "23": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "34": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.205": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.205": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.082": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "21": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.1455": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "25": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "20": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "17": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 2,
+        "withAuras": 0,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 2,
+     "sources": 1,
+     "withAuras": 0,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|DRUID|2": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "23": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "41": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.205": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.205": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0875": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "22": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.1391": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "26": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "21": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "18": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 5,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 5,
+     "sources": 1,
+     "withAuras": 3,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|DRUID|3": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "24": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "58": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.1952": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.1952": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "-1.8831": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       },
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.093": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "23": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       },
+       "9.1": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.1333": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "27": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "21": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "18": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 7,
+     "sources": 1,
+     "withAuras": 7,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|DRUID|4": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "24": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "65": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.1952": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.1952": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "-2.0686": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       },
+       "0": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0985": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "24": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 0
+       },
+       "9.1": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.128": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "28": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "22": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "19": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 6,
+     "sources": 1,
+     "withAuras": 6,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|DRUID|5": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "25": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "82": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.1864": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.1864": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.104": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "25": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 0
+       },
+       "9.1": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.1231": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "29": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "22": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "19": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 8,
+     "sources": 1,
+     "withAuras": 8,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|DRUID|6": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "25": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "89": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.1864": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.1864": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1095": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "26": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerPerAgility": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "3.5": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       },
+       "7": {
+        "count": 10,
+        "withAuras": 10,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.1185": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "30": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "23": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "20": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "2.3611": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       },
+       "4.7222": {
+        "count": 10,
+        "withAuras": 10,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 11,
+     "sources": 1,
+     "withAuras": 11,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|DRUID|60": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "63": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 64,
+        "withAuras": 64,
+        "withTalents": 64
+       },
+       "5.9": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "7.8031": {
+        "count": 26,
+        "withAuras": 26,
+        "withTalents": 26
+       }
+      },
+      "baseHealth": {
+       "1783": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "baseMana": {
+       "1244": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 23,
+        "withAuras": 23,
+        "withTalents": 23
+       },
+       "1.9": {
+        "count": 67,
+        "withAuras": 67,
+        "withTalents": 67
+       },
+       "2.4": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "2.9": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseRangedCrit": {
+       "2.35": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       },
+       "3.15": {
+        "count": 16,
+        "withAuras": 16,
+        "withTalents": 16
+       },
+       "4.15": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "4.35": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "4.85": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "4.95": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "7.25": {
+        "count": 57,
+        "withAuras": 57,
+        "withTalents": 57
+       },
+       "7.65": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "8.45": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseRegen": {
+       "17.4712": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "18.4616": {
+        "count": 19,
+        "withAuras": 19,
+        "withTalents": 19
+       },
+       "18.4618": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "19.6808": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       },
+       "213.7968": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 11
+       },
+       "217.683": {
+        "count": 8,
+        "withAuras": 8,
+        "withTalents": 8
+       },
+       "35.2916": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "36.6632": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "38.7968": {
+        "count": 14,
+        "withAuras": 14,
+        "withTalents": 14
+       },
+       "42.683": {
+        "count": 24,
+        "withAuras": 24,
+        "withTalents": 24
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 26,
+        "withAuras": 26,
+        "withTalents": 26
+       },
+       "2.3": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "2.8": {
+        "count": 67,
+        "withAuras": 67,
+        "withTalents": 67
+       }
+      },
+      "critPerAgility": {
+       "0.05": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "dodgePerAgility": {
+       "0.05": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "formAttackPowerPerAgility": {
+       "0": {
+        "count": 467,
+        "withAuras": 467,
+        "withTalents": 467
+       }
+      },
+      "healthPerStamina": {
+       "15": {
+        "count": 9,
+        "withAuras": 9,
+        "withTalents": 9
+       }
+      },
+      "healthRegenBase": {
+       "-13.8365": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "-15.149": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "-17.5396": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       },
+       "0": {
+        "count": 26,
+        "withAuras": 26,
+        "withTalents": 26
+       },
+       "2.2": {
+        "count": 23,
+        "withAuras": 23,
+        "withTalents": 23
+       },
+       "2.7205": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "7.983": {
+        "count": 16,
+        "withAuras": 16,
+        "withTalents": 16
+       },
+       "8.7799": {
+        "count": 15,
+        "withAuras": 15,
+        "withTalents": 15
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0731": {
+        "count": 32,
+        "withAuras": 32,
+        "withTalents": 32
+       },
+       "0.0749": {
+        "count": 25,
+        "withAuras": 25,
+        "withTalents": 25
+       },
+       "0.0761": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "0.077": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.091": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.0921": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       },
+       "0.0941": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.0963": {
+        "count": 19,
+        "withAuras": 19,
+        "withTalents": 19
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "intellect": {
+       "99": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "manaPerIntellect": {
+       "15": {
+        "count": 9,
+        "withAuras": 9,
+        "withTalents": 9
+       }
+      },
+      "manaRegenBase": {
+       "184.001": {
+        "count": 19,
+        "withAuras": 19,
+        "withTalents": 19
+       },
+       "2.001": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "3.601": {
+        "count": 26,
+        "withAuras": 26,
+        "withTalents": 26
+       },
+       "9.001": {
+        "count": 45,
+        "withAuras": 45,
+        "withTalents": 45
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1424": {
+        "count": 32,
+        "withAuras": 32,
+        "withTalents": 32
+       },
+       "0.1452": {
+        "count": 25,
+        "withAuras": 25,
+        "withTalents": 25
+       },
+       "0.1472": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "0.1488": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.1716": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "0.1734": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 7
+       },
+       "0.1767": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "0.1803": {
+        "count": 19,
+        "withAuras": 19,
+        "withTalents": 19
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "rangedAttackPowerPerAgility": {
+       "0": {
+        "count": 9,
+        "withAuras": 9,
+        "withTalents": 9
+       }
+      },
+      "regenPerSpirit": {
+       "-0.075": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "0.0488": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       },
+       "0.125": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 79,
+        "withAuras": 79,
+        "withTalents": 79
+       },
+       "14": {
+        "count": 15,
+        "withAuras": 15,
+        "withTalents": 15
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0167": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "spirit": {
+       "113": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "stamina": {
+       "70": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "strength": {
+       "61": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 94,
+        "withAuras": 94,
+        "withTalents": 94
+       }
+      }
+     },
+     "readings": 94,
+     "sources": 1,
+     "withAuras": 94,
+     "withTalents": 94
+    },
+    "3": {
+     "facts": {
+      "agility": {
+       "63": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseDodge": {
+       "7.8031": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseHealth": {
+       "1783": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseMana": {
+       "1244": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseRegen": {
+       "18.4616": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "critPerAgility": {
+       "0.05": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "dodgePerAgility": {
+       "0.05": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "2.7205": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0963": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "intellect": {
+       "99": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "manaRegenBase": {
+       "3.601": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1803": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "runSpeed": {
+       "9.8": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0167": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "spirit": {
+       "113": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "stamina": {
+       "70": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "strength": {
+       "61": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      }
+     },
+     "readings": 2,
+     "sources": 1,
+     "withAuras": 2,
+     "withTalents": 2
+    },
+    "8": {
+     "facts": {
+      "agility": {
+       "63": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "attackPowerBase": {
+       "160": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseHealth": {
+       "3023": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseMana": {
+       "1244": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseMeleeCrit": {
+       "1.9": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseRangedCrit": {
+       "1.9": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseRegen": {
+       "36.6632": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseSpellCrit": {
+       "2.8": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "critPerAgility": {
+       "0.05": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "dodgePerAgility": {
+       "0.05": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "healthRegenBase": {
+       "2.2": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0761": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "intellect": {
+       "99": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "manaRegenBase": {
+       "9.001": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1472": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0167": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "spirit": {
+       "113": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "stamina": {
+       "70": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "strength": {
+       "61": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      }
+     },
+     "readings": 3,
+     "sources": 1,
+     "withAuras": 3,
+     "withTalents": 3
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|DRUID|7": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "26": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "96": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.1783": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.1783": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "-2.6747": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       },
+       "0": {
+        "count": 9,
+        "withAuras": 9,
+        "withTalents": 0
+       },
+       "0.8916": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       },
+       "5.0916": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.115": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "27": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.1143": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "31": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "24": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "20": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 13,
+        "withAuras": 13,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 13,
+     "sources": 1,
+     "withAuras": 13,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|DRUID|8": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "26": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "113": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.1783": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.1783": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "healthPerStamina": {
+       "15": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "-2.8933": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 0
+       },
+       "0": {
+        "count": 29,
+        "withAuras": 29,
+        "withTalents": 0
+       },
+       "0.9644": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       },
+       "5.1644": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1206": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "27": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerPerAgility": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 32,
+        "withAuras": 32,
+        "withTalents": 0
+       },
+       "9.1": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.1143": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "32": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "24": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "21": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 37,
+     "sources": 1,
+     "withAuras": 37,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|DRUID|9": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "27": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "-20": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "0.9": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "120": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0.9": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0.9": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "1.8": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.1708": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.1708": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 0
+       },
+       "1.04": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 0
+       },
+       "5.24": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1261": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "28": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 9,
+        "withAuras": 9,
+        "withTalents": 0
+       },
+       "10.601": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 10,
+        "withAuras": 10,
+        "withTalents": 0
+       },
+       "9.1": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.1103": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "33": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "25": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "21": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 11,
+     "sources": 1,
+     "withAuras": 11,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Skyborne|HUNTER|9": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "35": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerBase": {
+       "-2": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerPerAgility": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseDodge": {
+       "8": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseHealth": {
+       "92": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseMeleeCrit": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseParry": {
+       "5": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseRangedCrit": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "baseSpellCrit": {
+       "3.6": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "critPerAgility": {
+       "0.1515": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "dodgePerAgility": {
+       "0.303": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1632": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "intellect": {
+       "23": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "rangedAttackPowerBase": {
+       "-2": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "2": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "9.1": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0583": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "spirit": {
+       "29": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "stamina": {
+       "28": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "strength": {
+       "19": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       }
+      }
+     },
+     "readings": 6,
+     "sources": 1,
+     "withAuras": 6,
+     "withTalents": 6
+    }
+   },
+   "sources": 1
+  },
   "Skyborne|WARRIOR|60": {
    "forms": {
     "17": {
@@ -2320,6 +7906,1586 @@
      "sources": 1,
      "withAuras": 57,
      "withTalents": 57
+    }
+   },
+   "sources": 1
+  },
+  "Tauren|HUNTER|10": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "29": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "attackPowerBase": {
+       "0": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerAgility": {
+       "1": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "baseDodge": {
+       "8": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "baseHealth": {
+       "439": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "baseMeleeCrit": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 0
+       },
+       "10": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 0
+       }
+      },
+      "baseParry": {
+       "5": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "baseRangedCrit": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 0
+       },
+       "10": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 0
+       }
+      },
+      "baseSpellCrit": {
+       "13.6": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 0
+       },
+       "3.6": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "critPerAgility": {
+       "0.1471": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "dodgePerAgility": {
+       "0.2941": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 0
+       },
+       "1.25": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1724": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "intellect": {
+       "20": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "manaRegenBase": {
+       "2.001": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "2": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 0
+       },
+       "7.14": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 0
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.056": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "spirit": {
+       "28": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "stamina": {
+       "31": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "strength": {
+       "29": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 7,
+        "withAuras": 7,
+        "withTalents": 0
+       }
+      }
+     },
+     "readings": 7,
+     "sources": 1,
+     "withAuras": 7,
+     "withTalents": 0
+    }
+   },
+   "sources": 1
+  },
+  "Tauren|SHAMAN|13": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "20": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "attackPowerBase": {
+       "6": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "attackPowerPerStrength": {
+       "2": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseDodge": {
+       "1.7": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseHealth": {
+       "456": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseMeleeCrit": {
+       "1.7": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseRangedCrit": {
+       "1.7": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "baseSpellCrit": {
+       "2.3": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "critPerAgility": {
+       "0.132": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "dodgePerAgility": {
+       "0.132": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "healthRegenBase": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1389": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "intellect": {
+       "26": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "manaRegenBase": {
+       "2.001": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0771": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "spirit": {
+       "35": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "stamina": {
+       "34": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "strength": {
+       "36": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      }
+     },
+     "readings": 2,
+     "sources": 1,
+     "withAuras": 2,
+     "withTalents": 2
+    }
+   },
+   "sources": 1
+  },
+  "Troll|HUNTER|22": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "52": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "attackPowerBase": {
+       "49": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "attackPowerPerAgility": {
+       "1": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "baseDodge": {
+       "0": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "baseHealth": {
+       "538": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "baseMeleeCrit": {
+       "0": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "10": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseParry": {
+       "5": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "baseRangedCrit": {
+       "0": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "10": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseSpellCrit": {
+       "13.6": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "3.6": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "critPerAgility": {
+       "0.0595": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "dodgePerAgility": {
+       "0.119": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "healthRegenBase": {
+       "1.1333": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.1799": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "intellect": {
+       "27": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "manaRegenBase": {
+       "2.001": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "rangedAttackPowerBase": {
+       "49": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "2": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "9.1": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0389": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "spirit": {
+       "35": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "stamina": {
+       "41": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "strength": {
+       "31": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       }
+      }
+     },
+     "readings": 4,
+     "sources": 1,
+     "withAuras": 4,
+     "withTalents": 4
+    }
+   },
+   "sources": 1
+  },
+  "Troll|MAGE|12": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "24": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "attackPowerBase": {
+       "-10": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "baseDodge": {
+       "3.2": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "baseHealth": {
+       "467": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "baseMeleeCrit": {
+       "3.2": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "baseRangedCrit": {
+       "3.2": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "baseSpellCrit": {
+       "0.2": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "critPerAgility": {
+       "0.0818": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "dodgePerAgility": {
+       "0.0818": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "healthRegenBase": {
+       "0.6276": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.102": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "intellect": {
+       "33": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "manaRegenBase": {
+       "2.001": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.25": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.1091": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "spirit": {
+       "36": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "stamina": {
+       "24": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "strength": {
+       "22": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       }
+      }
+     },
+     "readings": 1,
+     "sources": 1,
+     "withAuras": 1,
+     "withTalents": 1
+    }
+   },
+   "sources": 1
+  },
+  "Troll|ROGUE|11": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "38": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "attackPowerBase": {
+       "2": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "attackPowerPerAgility": {
+       "1": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseDodge": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseHealth": {
+       "425": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseMeleeCrit": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseRangedCrit": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "baseSpellCrit": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "critPerAgility": {
+       "0.2564": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "dodgePerAgility": {
+       "0.5128": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "healthRegenBase": {
+       "1.0677": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.2847": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "intellect": {
+       "18": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "rangedAttackPowerBase": {
+       "-9": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "2": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "spellCritPerIntellect": {
+       "0": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "spirit": {
+       "25": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "stamina": {
+       "29": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "strength": {
+       "29": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      }
+     },
+     "readings": 3,
+     "sources": 1,
+     "withAuras": 3,
+     "withTalents": 3
+    }
+   },
+   "sources": 1
+  },
+  "Troll|WARLOCK|33": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "35": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "attackPowerBase": {
+       "-10": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "baseDodge": {
+       "2": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "baseHealth": {
+       "439": {
+        "count": 34,
+        "withAuras": 31,
+        "withTalents": 34
+       },
+       "739": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 37
+       }
+      },
+      "baseMana": {
+       "731": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "baseMeleeCrit": {
+       "2": {
+        "count": 52,
+        "withAuras": 49,
+        "withTalents": 52
+       },
+       "4": {
+        "count": 19,
+        "withAuras": 19,
+        "withTalents": 19
+       }
+      },
+      "baseRangedCrit": {
+       "1.96": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "2": {
+        "count": 49,
+        "withAuras": 46,
+        "withTalents": 49
+       },
+       "4": {
+        "count": 19,
+        "withAuras": 19,
+        "withTalents": 19
+       }
+      },
+      "baseRegen": {
+       "6.251": {
+        "count": 34,
+        "withAuras": 31,
+        "withTalents": 34
+       },
+       "8.251": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 37
+       }
+      },
+      "baseSpellCrit": {
+       "1.7": {
+        "count": 6,
+        "withAuras": 6,
+        "withTalents": 6
+       },
+       "2.7": {
+        "count": 46,
+        "withAuras": 43,
+        "withTalents": 46
+       },
+       "3.7": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "4.7": {
+        "count": 16,
+        "withAuras": 16,
+        "withTalents": 16
+       }
+      },
+      "critPerAgility": {
+       "0.0811": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "dodgePerAgility": {
+       "0.0811": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "healthPerStamina": {
+       "15": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "healthRegenBase": {
+       "-3.1285": {
+        "count": 11,
+        "withAuras": 11,
+        "withTalents": 11
+       },
+       "-4.5285": {
+        "count": 2,
+        "withAuras": 1,
+        "withTalents": 2
+       },
+       "1.1372": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "1.1917": {
+        "count": 10,
+        "withAuras": 9,
+        "withTalents": 10
+       },
+       "1.2054": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "2.5917": {
+        "count": 31,
+        "withAuras": 31,
+        "withTalents": 31
+       },
+       "2.6054": {
+        "count": 4,
+        "withAuras": 4,
+        "withTalents": 4
+       },
+       "3.5752": {
+        "count": 1,
+        "withAuras": 0,
+        "withTalents": 1
+       },
+       "3.6161": {
+        "count": 1,
+        "withAuras": 1,
+        "withTalents": 1
+       },
+       "4.9752": {
+        "count": 5,
+        "withAuras": 5,
+        "withTalents": 5
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.0804": {
+        "count": 9,
+        "withAuras": 9,
+        "withTalents": 9
+       },
+       "0.0811": {
+        "count": 60,
+        "withAuras": 57,
+        "withTalents": 60
+       },
+       "0.0842": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "intellect": {
+       "57": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "manaPerIntellect": {
+       "15": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 34,
+        "withAuras": 31,
+        "withTalents": 34
+       },
+       "2.001": {
+        "count": 37,
+        "withAuras": 37,
+        "withTalents": 37
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1875": {
+        "count": 9,
+        "withAuras": 9,
+        "withTalents": 9
+       },
+       "0.1888": {
+        "count": 60,
+        "withAuras": 57,
+        "withTalents": 60
+       },
+       "0.1944": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "regenPerSpirit": {
+       "0.125": {
+        "count": 10,
+        "withAuras": 10,
+        "withTalents": 10
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0324": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "spirit": {
+       "65": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "stamina": {
+       "42": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "strength": {
+       "32": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 71,
+        "withAuras": 68,
+        "withTalents": 71
+       }
+      }
+     },
+     "readings": 71,
+     "sources": 1,
+     "withAuras": 68,
+     "withTalents": 71
+    }
+   },
+   "sources": 1
+  },
+  "Troll|WARLOCK|34": {
+   "forms": {
+    "0": {
+     "facts": {
+      "agility": {
+       "36": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "armorEffectivenessFits": {
+       "1": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "attackPowerBase": {
+       "-10": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "attackPowerPerAgility": {
+       "0": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "attackPowerPerStrength": {
+       "1": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "baseDodge": {
+       "2": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "baseHealth": {
+       "471": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "baseMeleeCrit": {
+       "2": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "baseRangedCrit": {
+       "1.92": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "1.96": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "2": {
+        "count": 12,
+        "withAuras": 12,
+        "withTalents": 12
+       }
+      },
+      "baseSpellCrit": {
+       "2.7": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "critPerAgility": {
+       "0.0789": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "dodgePerAgility": {
+       "0.0789": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "healthRegenBase": {
+       "-2.7699": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       },
+       "-3.1699": {
+        "count": 2,
+        "withAuras": 2,
+        "withTalents": 2
+       },
+       "2.6026": {
+        "count": 9,
+        "withAuras": 9,
+        "withTalents": 9
+       },
+       "3.0026": {
+        "count": 3,
+        "withAuras": 3,
+        "withTalents": 3
+       }
+      },
+      "healthRegenPerSpirit": {
+       "0.081": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "hpPerStamina": {
+       "15": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "intellect": {
+       "59": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "manaRegenBase": {
+       "0.001": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "manaRegenPerSpirit": {
+       "0.1881": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "rangedAttackPowerBase": {
+       "0": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "rangedAttackPowerFromAgility": {
+       "0": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "runSpeed": {
+       "7": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "spellCritPerIntellect": {
+       "0.0311": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "spirit": {
+       "66": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "stamina": {
+       "42": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "strength": {
+       "33": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      },
+      "swimSpeed": {
+       "4.7222": {
+        "count": 17,
+        "withAuras": 17,
+        "withTalents": 17
+       }
+      }
+     },
+     "readings": 17,
+     "sources": 1,
+     "withAuras": 17,
+     "withTalents": 17
     }
    },
    "sources": 1

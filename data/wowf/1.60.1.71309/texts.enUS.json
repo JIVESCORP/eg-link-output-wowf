@@ -810,11 +810,15 @@
   ],
   "npc:11939": [
    {
+    "broadcastTextIds": [
+     8694
+    ],
     "sexes": {
      "male": 1
     },
     "sources": 1,
-    "text": "If you're looking for information that the Cenarion Circle might have archived somewhere, then I'm the one to talk to.  Then again, you need to know what information you're looking for first before I can really help you.\n\nSee how that works?  Brilliant!",
+    "template": "broadcastText",
+    "text": "If you're looking for information that the Cenarion Circle might have archived somewhere, then I'm the one to talk to.  Then again, you need to know what information you're looking for first before I can really help you.$B$BSee how that works?  Brilliant!",
     "times": 1
    }
   ],
@@ -996,10 +1000,14 @@
   ],
   "npc:14624": [
    {
+    "broadcastTextIds": [
+     9819
+    ],
     "sexes": {
      "male": 2
     },
     "sources": 1,
+    "template": "broadcastText",
     "text": "Burninate's the name, smithin's my game.",
     "times": 2
    }
@@ -1599,10 +1607,14 @@
   ],
   "npc:259118": [
    {
+    "broadcastTextIds": [
+     326949
+    ],
     "sexes": {
      "male": 1
     },
     "sources": 1,
+    "template": "broadcastText",
     "text": "I am Muln Earthfury of the Earthen Ring. What brings you before me today?",
     "times": 1
    }
@@ -2277,10 +2289,14 @@
   ],
   "npc:3387": [
    {
+    "broadcastTextIds": [
+     4350
+    ],
     "sexes": {
      "female": 4
     },
     "sources": 1,
+    "template": "broadcastText",
     "text": "Although we call this land the Barrens, to one who knows where to look this place teems with life.",
     "times": 4
    }
@@ -2720,18 +2736,26 @@
   ],
   "npc:5624": [
    {
+    "broadcastTextIds": [
+     7257
+    ],
     "sexes": {
      "male": 1
     },
     "sources": 1,
+    "template": "broadcastText",
     "text": "Archibald who you look for.  He outside weapon merchant shop on inner ring of War Quarter.",
     "times": 1
    },
    {
+    "broadcastTextIds": [
+     5907
+    ],
     "sexes": {
      "male": 1
     },
     "sources": 1,
+    "template": "broadcastText",
     "text": "What are you looking for?",
     "times": 1
    }
@@ -3187,11 +3211,15 @@
   ],
   "npc:8399": [
    {
+    "broadcastTextIds": [
+     4469
+    ],
     "sexes": {
      "male": 1
     },
     "sources": 1,
-    "text": "Greetings, sir. I am Master Xylem's apprentice Nyrill. If you have any concerns, please feel free to bring them up with the master.\n\nI will be here to serve you when you're ready to return down to the base of the mountain.",
+    "template": "broadcastText",
+    "text": "Greetings, $Gsir:miss;. I am Master Xylem's apprentice Nyrill. If you have any concerns, please feel free to bring them up with the master.$B$BI will be here to serve you when you're ready to return down to the base of the mountain.",
     "times": 1
    }
   ],
@@ -3727,7 +3755,7 @@
   "clientBuild": "1.60.1.71309",
   "collectedOn": {
    "first": "2026-12-07",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "dataset": "texts",
   "license": "CC BY 4.0",
