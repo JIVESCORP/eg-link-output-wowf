@@ -4,7 +4,7 @@
   "clientBuild": "1.60.1.71346",
   "collectedOn": {
    "first": "2026-12-09",
-   "last": "2026-12-11"
+   "last": "2026-12-12"
   },
   "dataset": "item_uses",
   "license": "CC BY 4.0",
@@ -73,6 +73,54 @@
     "sources": 1,
     "spellId": 4978,
     "uses": 1
+   }
+  },
+  "5441": {
+   "16114": {
+    "objectives": {
+     "1": 5
+    },
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4235,
+      "mapY": 0.7319,
+      "uiMap": 1411,
+      "worldX": -771.5,
+      "worldY": -4202
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4463,
+      "mapY": 0.7289,
+      "uiMap": 1411,
+      "worldX": -760.9,
+      "worldY": -4322.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4129,
+      "mapY": 0.7271,
+      "uiMap": 1411,
+      "worldX": -754.5,
+      "worldY": -4145.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4496,
+      "mapY": 0.6911,
+      "uiMap": 1411,
+      "worldX": -627.8,
+      "worldY": -4339.5
+     }
+    ],
+    "progressed": 5,
+    "sources": 1,
+    "spellId": 19938,
+    "targets": {
+     "npc:10556": 5
+    },
+    "uses": 5
    }
   },
   "6395": {
@@ -191,9 +239,49 @@
   "92683": {
    "253666": {
     "objectives": {
-     "1": 4
+     "1": 9
     },
     "positions": [
+     {
+      "instance": 2991,
+      "mapX": 0.5116,
+      "mapY": 0.8354,
+      "uiMap": 2521,
+      "worldX": 1858.4,
+      "worldY": 1385.6
+     },
+     {
+      "instance": 2991,
+      "mapX": 0.5183,
+      "mapY": 0.8332,
+      "uiMap": 2521,
+      "worldX": 1866.5,
+      "worldY": 1348
+     },
+     {
+      "instance": 2991,
+      "mapX": 0.5176,
+      "mapY": 0.8274,
+      "uiMap": 2521,
+      "worldX": 1887.8,
+      "worldY": 1352.3
+     },
+     {
+      "instance": 2991,
+      "mapX": 0.5041,
+      "mapY": 0.8273,
+      "uiMap": 2521,
+      "worldX": 1888.4,
+      "worldY": 1427.2
+     },
+     {
+      "instance": 2991,
+      "mapX": 0.519,
+      "mapY": 0.8186,
+      "uiMap": 2521,
+      "worldX": 1920.7,
+      "worldY": 1344.5
+     },
      {
       "instance": 2991,
       "mapX": 0.4789,
@@ -235,13 +323,13 @@
       "worldY": 1472.4
      }
     ],
-    "progressed": 4,
-    "sources": 1,
+    "progressed": 9,
+    "sources": 2,
     "spellId": 1257010,
     "targets": {
-     "npc:251622": 7
+     "npc:251622": 12
     },
-    "uses": 7
+    "uses": 12
    }
   },
   "92684": {
@@ -370,6 +458,69 @@
     "uses": 3
    }
   },
+  "94013": {
+   "264163": {
+    "positions": [
+     {
+      "instance": 2991,
+      "mapX": 0.5984,
+      "mapY": 0.655,
+      "uiMap": 2521,
+      "worldX": 2527.5,
+      "worldY": 902.8
+     }
+    ],
+    "progressed": 1,
+    "sources": 1,
+    "spellId": 1271103,
+    "targets": {
+     "npc:250874": 1
+    },
+    "uses": 1
+   }
+  },
+  "94978": {
+   "267272": {
+    "positions": [
+     {
+      "instance": 2991,
+      "mapX": 0.5378,
+      "mapY": 0.7678,
+      "uiMap": 2521,
+      "worldX": 2108.9,
+      "worldY": 1239.9
+     }
+    ],
+    "progressed": 1,
+    "sources": 1,
+    "spellId": 1280003,
+    "targets": {
+     "npc:254588": 1
+    },
+    "uses": 1
+   }
+  },
+  "94979": {
+   "267298": {
+    "positions": [
+     {
+      "instance": 2991,
+      "mapX": 0.5729,
+      "mapY": 0.7134,
+      "uiMap": 2521,
+      "worldX": 2310.6,
+      "worldY": 1044.6
+     }
+    ],
+    "progressed": 1,
+    "sources": 1,
+    "spellId": 1280046,
+    "targets": {
+     "npc:251707": 1
+    },
+    "uses": 1
+   }
+  },
   "96435": {
    "273296": {
     "objectives": {
@@ -490,11 +641,19 @@
      "uiMap": 1445,
      "worldX": -4986.7,
      "worldY": -3835.7
+    },
+    {
+     "instance": 1,
+     "mapX": 0.5447,
+     "mapY": 0.8422,
+     "uiMap": 1445,
+     "worldX": -4981.2,
+     "worldY": -3834.6
     }
    ],
    "sources": 2,
    "spellId": 19937,
-   "uses": 3
+   "uses": 4
   }
  }
 }
