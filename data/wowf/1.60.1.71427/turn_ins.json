@@ -4,15 +4,342 @@
   "clientBuild": "1.60.1.71427",
   "collectedOn": {
    "first": "2026-12-15",
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "dataset": "turn_ins",
   "license": "CC BY 4.0",
   "product": "wowf",
   "schemaVersion": 1,
-  "sources": 5
+  "sources": 8
  },
  "quests": {
+  "185": [
+   {
+    "faction": "Alliance",
+    "level": 35,
+    "money": 0,
+    "race": "Human",
+    "sources": 1,
+    "xp": 1250
+   }
+  ],
+  "186": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 0,
+    "race": "Human",
+    "sources": 1,
+    "xp": 1300
+   }
+  ],
+  "187": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 0,
+    "race": "Human",
+    "sources": 1,
+    "xp": 2050
+   }
+  ],
+  "188": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 0,
+    "race": "Human",
+    "sources": 1,
+    "xp": 2850
+   }
+  ],
+  "189": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 3500,
+    "race": "Human",
+    "rep": [
+     {
+      "change": 100,
+      "factionId": 21,
+      "to": 925
+     },
+     {
+      "change": -500,
+      "factionId": 87,
+      "to": -8000
+     },
+     {
+      "change": 50,
+      "factionId": 169,
+      "to": 750
+     },
+     {
+      "change": 50,
+      "factionId": 369,
+      "to": 850
+     },
+     {
+      "change": 50,
+      "factionId": 470,
+      "to": 825
+     },
+     {
+      "change": 50,
+      "factionId": 577,
+      "to": 750
+     },
+     {
+      "change": 50,
+      "factionId": 2827,
+      "to": 750
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 2050
+   }
+  ],
+  "190": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 0,
+    "race": "Human",
+    "sources": 1,
+    "xp": 1250
+   }
+  ],
+  "194": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 0,
+    "race": "Human",
+    "sources": 1,
+    "xp": 1350
+   }
+  ],
+  "198": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 1600,
+    "race": "Human",
+    "rep": [
+     {
+      "change": 12,
+      "factionId": 47,
+      "to": 8228
+     },
+     {
+      "change": 12,
+      "factionId": 54,
+      "to": 6427
+     },
+     {
+      "change": 13,
+      "factionId": 69,
+      "to": 6496
+     },
+     {
+      "change": 50,
+      "factionId": 72,
+      "to": 17527
+     },
+     {
+      "change": 13,
+      "factionId": 469,
+      "to": 6265
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 650
+   }
+  ],
+  "201": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 1600,
+    "race": "Human",
+    "rep": [
+     {
+      "change": 50,
+      "factionId": 21,
+      "to": 675
+     },
+     {
+      "factionId": 87,
+      "to": -6750
+     },
+     {
+      "change": 25,
+      "factionId": 169,
+      "to": 625
+     },
+     {
+      "change": 25,
+      "factionId": 369,
+      "to": 725
+     },
+     {
+      "change": 25,
+      "factionId": 470,
+      "to": 700
+     },
+     {
+      "change": 25,
+      "factionId": 577,
+      "to": 625
+     },
+     {
+      "change": 25,
+      "factionId": 2827,
+      "to": 625
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 260
+   }
+  ],
+  "204": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 0,
+    "race": "Human",
+    "rep": [
+     {
+      "change": 25,
+      "factionId": 47,
+      "to": 8253
+     },
+     {
+      "change": 25,
+      "factionId": 54,
+      "to": 6452
+     },
+     {
+      "change": 25,
+      "factionId": 69,
+      "to": 6521
+     },
+     {
+      "change": 100,
+      "factionId": 72,
+      "to": 17627
+     },
+     {
+      "change": 25,
+      "factionId": 469,
+      "to": 6290
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 2700
+   }
+  ],
+  "210": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 0,
+    "race": "Human",
+    "rep": [
+     {
+      "change": 50,
+      "factionId": 21,
+      "to": 725
+     },
+     {
+      "change": -250,
+      "factionId": 87,
+      "to": -7000
+     },
+     {
+      "change": 25,
+      "factionId": 169,
+      "to": 650
+     },
+     {
+      "change": 25,
+      "factionId": 369,
+      "to": 750
+     },
+     {
+      "change": 25,
+      "factionId": 470,
+      "to": 725
+     },
+     {
+      "change": 25,
+      "factionId": 577,
+      "to": 650
+     },
+     {
+      "change": 25,
+      "factionId": 2827,
+      "to": 650
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 1400
+   }
+  ],
+  "578": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 4000,
+    "race": "Human",
+    "rep": [
+     {
+      "change": 100,
+      "factionId": 21,
+      "to": 825
+     },
+     {
+      "change": -500,
+      "factionId": 87,
+      "to": -7500
+     },
+     {
+      "change": 50,
+      "factionId": 169,
+      "to": 700
+     },
+     {
+      "change": 50,
+      "factionId": 369,
+      "to": 800
+     },
+     {
+      "change": 50,
+      "factionId": 470,
+      "to": 775
+     },
+     {
+      "change": 50,
+      "factionId": 577,
+      "to": 700
+     },
+     {
+      "change": 50,
+      "factionId": 2827,
+      "to": 700
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 2850
+   }
+  ],
   "583": [
    {
     "faction": "Alliance",
@@ -23,6 +350,54 @@
     "xp": 250
    }
   ],
+  "605": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 3500,
+    "race": "Human",
+    "rep": [
+     {
+      "change": 100,
+      "factionId": 21,
+      "to": 1025
+     },
+     {
+      "change": -500,
+      "factionId": 87,
+      "to": -8500
+     },
+     {
+      "change": 50,
+      "factionId": 169,
+      "to": 800
+     },
+     {
+      "change": 50,
+      "factionId": 369,
+      "to": 900
+     },
+     {
+      "change": 50,
+      "factionId": 470,
+      "to": 875
+     },
+     {
+      "change": 50,
+      "factionId": 577,
+      "to": 800
+     },
+     {
+      "change": 50,
+      "factionId": 2827,
+      "to": 800
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 2750
+   }
+  ],
   "616": [
    {
     "faction": "Alliance",
@@ -31,6 +406,180 @@
     "race": "Human",
     "sources": 1,
     "xp": 290
+   }
+  ],
+  "809": [
+   {
+    "faction": "Horde",
+    "level": 13,
+    "money": 0,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 50,
+      "factionId": 76,
+      "to": 7495
+     },
+     {
+      "change": 50,
+      "factionId": 530,
+      "to": 7920
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 460
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "rep": [
+     {
+      "change": 50,
+      "factionId": 76,
+      "to": 8845
+     },
+     {
+      "change": 50,
+      "factionId": 530,
+      "to": 7182
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 460
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 50,
+      "factionId": 76,
+      "to": 7895
+     },
+     {
+      "change": 50,
+      "factionId": 530,
+      "to": 8132
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 460
+   }
+  ],
+  "840": [
+   {
+    "faction": "Horde",
+    "level": 13,
+    "money": 0,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 50,
+      "factionId": 76,
+      "to": 7545
+     },
+     {
+      "change": 50,
+      "factionId": 530,
+      "to": 7970
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 460
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "rep": [
+     {
+      "change": 50,
+      "factionId": 76,
+      "to": 8795
+     },
+     {
+      "change": 50,
+      "factionId": 530,
+      "to": 7132
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 460
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 50,
+      "factionId": 76,
+      "to": 7845
+     },
+     {
+      "change": 50,
+      "factionId": 530,
+      "to": 8082
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 460
+   }
+  ],
+  "842": [
+   {
+    "faction": "Horde",
+    "level": 13,
+    "money": 0,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 100,
+      "factionId": 76,
+      "to": 7645
+     },
+     {
+      "change": 100,
+      "factionId": 530,
+      "to": 8070
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 900
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "rep": [
+     {
+      "change": 100,
+      "factionId": 76,
+      "to": 8945
+     },
+     {
+      "change": 100,
+      "factionId": 530,
+      "to": 7282
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 900
    }
   ],
   "844": [
@@ -299,6 +848,70 @@
     "xp": 87
    }
   ],
+  "914": [
+   {
+    "faction": "Horde",
+    "level": 24,
+    "money": 0,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 37,
+      "factionId": 67,
+      "to": 5408
+     },
+     {
+      "change": 38,
+      "factionId": 68,
+      "to": 4020
+     },
+     {
+      "change": 37,
+      "factionId": 76,
+      "to": 12098
+     },
+     {
+      "change": 150,
+      "factionId": 81,
+      "to": 6148
+     },
+     {
+      "change": 37,
+      "factionId": 530,
+      "to": 10228
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 4300
+   }
+  ],
+  "926": [
+   {
+    "faction": "Horde",
+    "level": 13,
+    "money": 0,
+    "race": "Troll",
+    "sources": 1,
+    "xp": 0
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "sources": 1,
+    "xp": 0
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "sources": 1,
+    "xp": 0
+   }
+  ],
   "1437": [
    {
     "faction": "Alliance",
@@ -527,6 +1140,35 @@
     "xp": 1950
    }
   ],
+  "1505": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "sources": 1,
+    "xp": 85
+   }
+  ],
+  "5251": [
+   {
+    "faction": "Alliance",
+    "level": 60,
+    "maxLevel": true,
+    "money": 33900,
+    "race": "NightElf",
+    "rep": [
+     {
+      "change": 150,
+      "factionId": 529,
+      "to": 9794
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 0
+   }
+  ],
   "5501": [
    {
     "faction": "Alliance",
@@ -610,6 +1252,16 @@
     "xp": 2000
    }
   ],
+  "5722": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "sources": 1,
+    "xp": 1800
+   }
+  ],
   "5723": [
    {
     "faction": "Horde",
@@ -684,6 +1336,254 @@
     "repFrom": "event",
     "sources": 1,
     "xp": 3038
+   }
+  ],
+  "5728": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 800,
+    "race": "Orc",
+    "rep": [
+     {
+      "change": 25,
+      "factionId": 67,
+      "to": 3625
+     },
+     {
+      "change": 25,
+      "factionId": 68,
+      "to": 625
+     },
+     {
+      "change": 100,
+      "factionId": 76,
+      "to": 8495
+     },
+     {
+      "change": 25,
+      "factionId": 81,
+      "to": 3225
+     },
+     {
+      "change": 25,
+      "factionId": 530,
+      "to": 6945
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 2350
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 800,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 25,
+      "factionId": 67,
+      "to": 3625
+     },
+     {
+      "change": 25,
+      "factionId": 68,
+      "to": 625
+     },
+     {
+      "change": 100,
+      "factionId": 76,
+      "to": 7545
+     },
+     {
+      "change": 25,
+      "factionId": 81,
+      "to": 3225
+     },
+     {
+      "change": 25,
+      "factionId": 530,
+      "to": 7895
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 2350
+   }
+  ],
+  "5729": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "sources": 1,
+    "xp": 110
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "sources": 1,
+    "xp": 110
+   }
+  ],
+  "5730": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "rep": [
+     {
+      "change": 37,
+      "factionId": 67,
+      "to": 3662
+     },
+     {
+      "change": 37,
+      "factionId": 68,
+      "to": 662
+     },
+     {
+      "change": 150,
+      "factionId": 76,
+      "to": 8645
+     },
+     {
+      "change": 37,
+      "factionId": 81,
+      "to": 3262
+     },
+     {
+      "change": 37,
+      "factionId": 530,
+      "to": 6982
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 1450
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 37,
+      "factionId": 67,
+      "to": 3662
+     },
+     {
+      "change": 37,
+      "factionId": 68,
+      "to": 662
+     },
+     {
+      "change": 150,
+      "factionId": 76,
+      "to": 7695
+     },
+     {
+      "change": 37,
+      "factionId": 81,
+      "to": 3262
+     },
+     {
+      "change": 37,
+      "factionId": 530,
+      "to": 7932
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 1450
+   }
+  ],
+  "5761": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 800,
+    "race": "Troll",
+    "sources": 1,
+    "xp": 2350
+   }
+  ],
+  "7023": [
+   {
+    "faction": "Alliance",
+    "level": 60,
+    "maxLevel": true,
+    "money": 0,
+    "race": "NightElf",
+    "sources": 1,
+    "xp": 0
+   }
+  ],
+  "7062": [
+   {
+    "faction": "Alliance",
+    "level": 60,
+    "maxLevel": true,
+    "money": 0,
+    "race": "NightElf",
+    "sources": 1,
+    "xp": 0
+   }
+  ],
+  "7063": [
+   {
+    "faction": "Alliance",
+    "level": 60,
+    "maxLevel": true,
+    "money": 0,
+    "race": "NightElf",
+    "rep": [
+     {
+      "change": 200,
+      "factionId": 47,
+      "to": 18482
+     },
+     {
+      "change": 50,
+      "factionId": 54,
+      "to": 12495
+     },
+     {
+      "change": 50,
+      "factionId": 69,
+      "to": 20910
+     },
+     {
+      "change": 50,
+      "factionId": 72,
+      "to": 22638
+     },
+     {
+      "change": 50,
+      "factionId": 469,
+      "to": 11193
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 0
+   }
+  ],
+  "81924": [
+   {
+    "faction": "Alliance",
+    "level": 60,
+    "maxLevel": true,
+    "money": 14500,
+    "race": "NightElf",
+    "sources": 1,
+    "xp": 0
    }
   ],
   "92460": [
@@ -776,6 +1676,25 @@
     "xp": 85
    }
   ],
+  "94248": [
+   {
+    "faction": "Alliance",
+    "level": 60,
+    "maxLevel": true,
+    "money": 0,
+    "race": "NightElf",
+    "rep": [
+     {
+      "change": 175,
+      "factionId": 2586,
+      "to": 5975
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 0
+   }
+  ],
   "94318": [
    {
     "faction": "Alliance",
@@ -788,6 +1707,25 @@
       "change": 300,
       "factionId": 2586,
       "to": 5500
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 0
+   }
+  ],
+  "94343": [
+   {
+    "faction": "Alliance",
+    "level": 60,
+    "maxLevel": true,
+    "money": 0,
+    "race": "NightElf",
+    "rep": [
+     {
+      "change": 300,
+      "factionId": 2586,
+      "to": 5800
      }
     ],
     "repFrom": "event",
@@ -813,6 +1751,88 @@
     "xp": 85
    }
   ],
+  "96877": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 250,
+    "race": "Orc",
+    "rep": [
+     {
+      "change": 75,
+      "factionId": 76,
+      "to": 8345
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 1150
+   }
+  ],
+  "97242": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "sources": 1,
+    "xp": 110
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "sources": 1,
+    "xp": 110
+   }
+  ],
+  "97246": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "sources": 1,
+    "xp": 110
+   }
+  ],
+  "97249": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "sources": 1,
+    "xp": 110
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "sources": 1,
+    "xp": 110
+   }
+  ],
+  "97275": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "sources": 1,
+    "xp": 800
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "sources": 1,
+    "xp": 800
+   }
+  ],
   "97284": [
    {
     "faction": "Alliance",
@@ -821,6 +1841,157 @@
     "race": "Human",
     "sources": 1,
     "xp": 2650
+   }
+  ],
+  "97326": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "rep": [
+     {
+      "change": 13,
+      "factionId": 67,
+      "to": 3600
+     },
+     {
+      "change": 13,
+      "factionId": 68,
+      "to": 600
+     },
+     {
+      "change": 50,
+      "factionId": 76,
+      "to": 8395
+     },
+     {
+      "change": 13,
+      "factionId": 81,
+      "to": 3200
+     },
+     {
+      "change": 13,
+      "factionId": 530,
+      "to": 6920
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 550
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 13,
+      "factionId": 67,
+      "to": 3600
+     },
+     {
+      "change": 13,
+      "factionId": 68,
+      "to": 600
+     },
+     {
+      "change": 50,
+      "factionId": 76,
+      "to": 7445
+     },
+     {
+      "change": 13,
+      "factionId": 81,
+      "to": 3200
+     },
+     {
+      "change": 13,
+      "factionId": 530,
+      "to": 7870
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 550
+   }
+  ],
+  "98463": [
+   {
+    "faction": "Alliance",
+    "level": 36,
+    "money": 0,
+    "race": "Human",
+    "sources": 1,
+    "xp": 270
+   }
+  ],
+  "99051": [
+   {
+    "faction": "Horde",
+    "level": 13,
+    "money": 300,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 100,
+      "factionId": 76,
+      "to": 7445
+     },
+     {
+      "change": 100,
+      "factionId": 530,
+      "to": 7870
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 875
+   }
+  ],
+  "99052": [
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Orc",
+    "rep": [
+     {
+      "change": 100,
+      "factionId": 76,
+      "to": 8745
+     },
+     {
+      "change": 100,
+      "factionId": 530,
+      "to": 7082
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 1100
+   },
+   {
+    "faction": "Horde",
+    "level": 14,
+    "money": 0,
+    "race": "Troll",
+    "rep": [
+     {
+      "change": 100,
+      "factionId": 76,
+      "to": 7795
+     },
+     {
+      "change": 100,
+      "factionId": 530,
+      "to": 8032
+     }
+    ],
+    "repFrom": "event",
+    "sources": 1,
+    "xp": 1100
    }
   ]
  },
