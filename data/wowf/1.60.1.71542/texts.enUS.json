@@ -1,0 +1,800 @@
+{
+ "books": {},
+ "gossip": {
+  "npc:10637": [
+   {
+    "broadcastTextIds": [
+     6128
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "The Thorium Brotherhood does not waste time on ants. Be gone!",
+    "times": 1
+   }
+  ],
+  "npc:11118": [
+   {
+    "broadcastTextIds": [
+     2828
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Come in, come in. Just don't sit too close to the stove. It hasn't exploded yet today, but just to be safe I think you should sit elsewhere.",
+    "times": 1
+   }
+  ],
+  "npc:2425": [
+   {
+    "broadcastTextIds": [
+     7217
+    ],
+    "sexes": {
+     "female": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Do not presume to speak to me as though you are my equal, $c. Sylvanas is my queen, and I will do as she bids.$B$BIf you do not show the proper respect, I assure you, we can find a more than suitable place for you in the Nether.$B$BBut there is no reason we cannot have words if you wish to aid the Dark Lady...",
+    "times": 2
+   }
+  ],
+  "npc:257591": [
+   {
+    "broadcastTextIds": [
+     307855
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Greetings, $c. As advisor to Demar, I would be happy to answer any questions you have about Farholde Keep.",
+    "times": 1
+   }
+  ],
+  "npc:264078": [
+   {
+    "broadcastTextIds": [
+     325752
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "It is my honor to handle supply and provisioning for the Earthen Ring. \r\n\r\nMy stock is limited at present, but check back with me often and I may have new equipment and supplies available for purchase.",
+    "times": 1
+   }
+  ],
+  "npc:270582": [
+   {
+    "broadcastTextIds": [
+     321055
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Greetings, $c.\r\n\r\nI can show you how to weave magic about yourself to change the appearance of your equipment, if you so desire. Do you wish to utilize my services?",
+    "times": 1
+   }
+  ],
+  "npc:281400": [
+   {
+    "broadcastTextIds": [
+     310778
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "No...not yet...",
+    "times": 1
+   }
+  ],
+  "npc:3310": [
+   {
+    "broadcastTextIds": [
+     8122
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "You haven't lived until you've looked down on the world from the back of a wind rider.",
+    "times": 1
+   }
+  ],
+  "npc:352": [
+   {
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "text": "Where is it ye would like to go lass? For just a few coin my Gryphons can get ye there faster than even the swiftest horse.",
+    "times": 1
+   }
+  ],
+  "npc:4568": [
+   {
+    "broadcastTextIds": [
+     2527
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Greetings.  I'm an undead mage trainer, and you're a mage.",
+    "times": 1
+   }
+  ],
+  "object:175927": [
+   {
+    "broadcastTextIds": [
+     6144
+    ],
+    "sexes": {
+     "male": 3
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "The Thorium Brotherhood Fall Catalogue:$B$BInside you will find the hottest deals on all of your adventuring needs! We'll even show you where to pick up those difficult to find components and supplies.",
+    "times": 3
+   }
+  ]
+ },
+ "greeting": {
+  "npc:259353": [
+   {
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "text": "Our defenses must never falter.",
+    "times": 2
+   }
+  ],
+  "npc:262399": [
+   {
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "text": "There's money to be made in these hills. Just you wait and see!",
+    "times": 1
+   }
+  ]
+ },
+ "meta": {
+  "attribution": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
+  "clientBuild": "1.60.1.71542",
+  "collectedOn": {
+   "first": "2026-12-18",
+   "last": "2026-12-18"
+  },
+  "dataset": "texts",
+  "license": "CC BY 4.0",
+  "locale": "enUS",
+  "product": "wowf",
+  "schemaVersion": 1,
+  "sources": 4,
+  "withheld": {
+   "addon": {
+    "books": 0,
+    "gossip": 0,
+    "greeting": 0,
+    "quests": 0
+   },
+   "names": {
+    "books": 0,
+    "gossip": 0,
+    "greeting": 0,
+    "quests": 0
+   }
+  }
+ },
+ "quests": {
+  "1048": {
+   "complete": [
+    {
+     "sexes": {
+      "female": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2425": 2
+     },
+     "text": "You have served the Dark Lady well, $c. 'Twas no small task I asked of you.\n\nYour loyalty to the Forsaken has been noted. And your tenacity in combat will be remembered.",
+     "times": 2
+    }
+   ]
+  },
+  "1113": {
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2055": 1
+     },
+     "text": "My what an abundance of gore you have brought me, $N! Your efforts have been most excellent!",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2055": 1
+     },
+     "text": "Have you returned from the Scarlet Monastery? I'll need many hearts for this delightful experiment!\n\nNo doubt, Varimathras and the Dark Lady will be pleased to be rid of the Scarlet Scum as well...",
+     "times": 1
+    }
+   ]
+  },
+  "3341": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2308": 1
+     },
+     "template": "questCache",
+     "text": "In the Barrens lies a horrid mess of tangled vines called Razorfen Downs. While our first observations of this place revealed little threat, our recent findings are much more serious...$B$BThe quilboar of Razorfen Downs have aligned themselves with the Scourge. A Lich named Amnennar the Coldbringer rules them now, using the power of his massive consciousness to control their every move.$B$BAmnennar has a direct telepathic link to Ner'zhul; we must sever this bond, $n. An end must come to the Coldbringer.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2308": 1
+     },
+     "template": "questCache",
+     "text": "Andrew Brownell wants you to kill Amnennar the Coldbringer and return his skull.",
+     "times": 1
+    }
+   ]
+  },
+  "3523": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Outstanding!  My name is Belnistrasz, and I thank you for rescuing me.  I had given myself up for dead... or worse, as a meal for these Scourge-infested vermin.  Yes - I said Scourge all right; they've brokered some sort of deal with the Quilboar here, and this nightmare is a result.$B$BListen... rather than just flee, I want to make a difference for all of our sakes.  Would you be up to helping me out to that end?  It's probably dangerous, but you seem to be the type not to worry about that too much.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "text": "Fantastic, I thought you looked to be the heroic type!  We've got our work cut out for us $N, I'm not going to lie to you.  If we stay focused on the task at hand, we should be able to come out on top.\n\nNow, let me bring you up to speed on what's been going on...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "If you agree to aid Belnistrasz, speak with him again and hand the Oathstone he gave you back to him.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 2
+     },
+     "text": "I'm not one for politics; I care not if your affiliations are for either Horde or Alliance.  I am more interested in squelching direct and dire threats to all the races... and we have quite a large one in here.\n\nIf you're willing to be a true hero for all people, then hand me the oathstone I have given you as a sign of commitment.  I'm... not from around these parts; an oathstone is important to people of my kind as a bond of agreement.",
+     "times": 2
+    }
+   ]
+  },
+  "3525": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Near the entrance is an idol that functions as a macabre oven for the Quilboar; the beasts... they literally consume their abductees from the Barrens.  I can shut down the idol and bind them from using it again, but I need your aid in doing so.  My plan: escort me to the idol.  Once we arrive, I'll commence the ritual.  I'll barely be able to communicate with you, let alone defend myself.  Protect me while I shut down the idol.  If they take me down, then it's all over for us.$B$BAre you with me?!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "text": "Belnistrasz's sudden departure has left behind a burning brazier.  As you stare in to the flame, the image of a great-winged red dragon fills your mind.  A more graveled version of Belnistrasz's voice speaks directly to you.\n\n\"Indeed mortals, you are the heroes I had hoped you would be.  Thanks to you the butchery these beasts were perpetrating is a thing of the past.  My faith in mortals such as yourself has been once more renewed.  Take this as a reward befitting of a hero.\"",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Escort Belnistrasz to the Quilboar's idol in Razorfen Downs.$B$BProtect Belnistrasz while he performs the ritual to shut down the idol.",
+     "times": 1
+    }
+   ]
+  },
+  "5047": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10637": 1
+     },
+     "text": "Alive? Suit worked? And what do we have here?",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:10637": 1
+     },
+     "text": "Yea?",
+     "times": 1
+    }
+   ]
+  },
+  "5063": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:175927": 1
+     },
+     "template": "questCache",
+     "text": "A finer cap you may never see. From the pristine hide of the beast, our expert crafters will create the most phenomenal hat a prestidigitator could ever hope to don!$B$BFifty gold pieces along with the listed items and your head shall be graced with the Cap of the Scarlet Savant:$B$B*The pristine hide of the Beast.$B$B*Frayed abomination stitchings.$B$B*Arcane crystals.$B$B*Enchanted scarlet thread.$B$BBEHOLD!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:175927": 1
+     },
+     "template": "questCache",
+     "text": "In order to create the Cap of the Scarlet Savant, you will be required to bring the following items back to Malyfous Darkhammer: 1 Pristine Hide of the Beast; 5 Frayed Abomination Stitchings; 8 Arcane Crystals; 5 Enchanted Scarlet Thread. $B$BYou will also be required to pay 50 gold pieces for the crafting of the item.",
+     "times": 1
+    }
+   ]
+  },
+  "5067": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:175927": 1
+     },
+     "template": "questCache",
+     "text": "While the crafting of such an item has never successfully been accomplished, it is thought to be possible - under the right circumstance.$B$BShould the seeker of arcanum desire to imbue leggings with immense power, the following they must find:$B$B* The pristine hide of the Beast.$B$B* Frayed abomination stitchings.$B$B*Arcanite Bars.$B$B*Frostwhisper's embalming fluid.$B$BBEHOLD!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:175927": 1
+     },
+     "template": "questCache",
+     "text": "In order to create the Leggings of Arcana, you will be required to bring the following items back to Malyfous Darkhammer: 1 Pristine Hide of the Beast; 5 Frayed Abomination Stitchings; 5 Arcanite Bars; 5 Frostwhisper's Embalming Fluid.$B$BYou will also be required to pay 50 gold pieces for the crafting of the item.",
+     "times": 1
+    }
+   ]
+  },
+  "5068": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:175927": 1
+     },
+     "template": "questCache",
+     "text": "It is said that only one Breastplate of Bloodthirst has ever been created and that it was made for the legendary assassin, Garona. Whether this world will ever see another is doubtful.$B$BRegardless! Our master crafters can reproduce the item given the necessary components:$B$B*The pristine hide of the Beast.$B$B*Frayed abomination stitchings.$B$B*Arcanite bars.$B$B*The skin of shadow.$B$BBEHOLD!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:175927": 1
+     },
+     "template": "questCache",
+     "text": "In order to create the Breastplate of Bloodthirst, you will be required to bring the following items back to Malyfous Darkhammer: 1 Pristine Hide of the Beast; 10 Frayed Abomination Stitchings; 5 Arcanite Bars; 5 Skin of Shadow.$B$BYou will also be required to pay 50 gold pieces for the crafting of the item.",
+     "times": 1
+    }
+   ]
+  },
+  "6626": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "The Forsaken do not pass on their... illness... from what I have seen. This diplomat seems to be granting undeath to would-be followers. I am beginning to think he is one of the Scourge.$B$BFor now, my concern is not with him though, it's with the growing ranks around him. They creep from the shadows daily, almost begging him for more power.$B$BI'm not powerful enough to fight them on my own, $n. What do you say? Are you up for some hunting?",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Kill 8 Razorfen Battleguard, 8 Razorfen Thornweavers, and 8 Death's Head Cultists and return to Myriam Moonsinger near the entrance to Razorfen Downs.",
+     "times": 1
+    }
+   ]
+  },
+  "93197": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11118": 1
+     },
+     "text": "So, all the latest news from the mountain! I'll get this into the post and out to the right people.\r\n\r\nIn the meantime, while you're here...",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11118": 1
+     },
+     "text": "You look like you got something for me!",
+     "times": 1
+    }
+   ]
+  },
+  "93406": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11118": 1
+     },
+     "template": "questCache",
+     "text": "So you need to bring the return mail back to Mount Hyjal, eh? There's a little problem...\r\n\r\nY'see, someone came through here and ransacked the outgoing mail just a few days ago! Probably looking for money in the mail. Ran off into the hills somewhere north of here and never came back. Probably got torn apart by a yeti or something!\r\n\r\nAnyway, if you wanna bring back the mail, you're gonna have to go get it first!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11118": 1
+     },
+     "template": "questCache",
+     "text": "Find $1oa pieces of Missing Mail in the hills north of Everlook and bring it back to Innkeeper Vizzie.",
+     "times": 1
+    }
+   ]
+  },
+  "94678": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:259353": 1
+     },
+     "text": "Is that gnoll spittle on you? No matter. Under any other circumstance I'd question where that came from, but this--\r\n\r\n<Cedric motions up and down your frame with his hand.>\r\n\r\nThis is what we do out here.",
+     "times": 1
+    }
+   ]
+  },
+  "94679": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:259353": 1
+     },
+     "text": "Gnolls value strength above all else. By killing their strongest, we not only lessen the threat they pose physically, but also strike fear into their hearts.\r\n\r\nIn a den among the Bristle Hills is a notorious gnoll by the name of Snargl. His death would no doubt sow panic among the Redridge's ranks.\r\n\r\nBring me his snout, and be quick about it.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:259353": 1
+     },
+     "text": "Locate Snargl in the Bristle Hills, kill him, and bring his snout to Cedric Dalton at Southern Watch.",
+     "times": 1
+    }
+   ]
+  },
+  "94879": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:257591": 1
+     },
+     "text": "This is a good start. But I believe these merely point to a larger prize.\r\n\r\nIn fact, Demar has news that may be of interest to us. Why don't you run along and speak to the good Knight Commander?",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:257591": 1
+     },
+     "text": "The Twilight's Hammer are dogmatic, but hardly organized. You're likely to find their pages scattered throughout Sunnyglade.",
+     "times": 1
+    }
+   ]
+  },
+  "94886": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:257558": 1
+     },
+     "text": "As helpful as you've been here in Farholde, I believe your talents could be put to better use elsewhere.\r\n\r\nA patrol of ours went missing some time ago. They were in charge of our western borders, but with the information Miss Amberhall has uncovered, I fear they walked right into the Twilight Hammer's central encampment.\r\n\r\nWe can handle the cleanup in Sunnyglade ourselves. If the good lady is right, it's critical that we check on our wayward sergeant. He could use all the help he can get.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:257558": 1
+     },
+     "text": "Find Sergeant Riftan near the Twilight's Shroud to the west.",
+     "times": 1
+    }
+   ]
+  },
+  "95943": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:260070": 1
+     },
+     "text": "<Bertrand cracks open the crate and pulls out a tankard and keg of ale.>\r\n\r\nNow that's the stuff! We'll get this keep up in a jiffy! Yer a real lifesaver, lad.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:260070": 1
+     },
+     "text": "Did ye find me things?",
+     "times": 1
+    }
+   ]
+  },
+  "96009": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:260070": 1
+     },
+     "text": "One thing that never ceases to amaze me is the drive of humans. They see a desolate warzone teemin' with orcs and cultists and figure that's the perfect spot tae set up shop! Amazin'.\r\n\r\nBut, it's not me job tae tell 'em where to build. Just gotta show 'em how. And if we want this keep tae be as big as they say, we're gonna need lots o' wood.\r\n\r\nWith how dangerous the roads have become our lumber shipments from the mill tae the northwest are slowin' to a crawl. Think ye can fetch a few bundles for us?",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:260070": 1
+     },
+     "text": "Collect 10 Wood Bundles from Turner's Logging Camp for Bertrand Ironbrow in Farholde Keep.",
+     "times": 1
+    }
+   ]
+  },
+  "97196": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:264078": 1
+     },
+     "template": "questCache",
+     "text": "There is a servant of the Lich King that makes his home deep in the Death's Head quilboar lair known as Razorfen Downs. It is known to us that he makes use of a scrying orb to observe and direct the movements of his minions elsewhere.\r\n\r\nWith this artifact, we'd be able to hunt down the covert agents of the Scourge and put an end to them and the threat they pose to Kalimdor forever.\r\n\r\nGo into Razorfen Downs to the lair of Amnennar the Coldbringer and retrieve the orb known as the Coldbringer's Eye for me.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:264078": 1
+     },
+     "template": "questCache",
+     "text": "Recover The Coldbringer's Eye from Razorfen Downs.",
+     "times": 1
+    }
+   ]
+  },
+  "97267": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "<You discovered an intriguing owl figurine while exploring the Barrow Deeps. It is carved out of an unusual and durable stone, with two sapphires socketed into its eyes. A small hum of magic accompanies a subtle, dying glow from the two gemstones.\r\n\r\nThe Watchers standing vigil outside of the tunnels would likely be interested in this discovery.>",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Unsullied Owl Statuette to someone interested.",
+     "times": 1
+    }
+   ]
+  }
+ }
+}

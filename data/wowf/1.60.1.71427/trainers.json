@@ -4,7 +4,7 @@
   "clientBuild": "1.60.1.71427",
   "collectedOn": {
    "first": "2026-12-15",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "dataset": "trainers",
   "license": "CC BY 4.0",
@@ -13,8 +13,113 @@
   "sources": 8
  },
  "trainers": {
+  "925": {
+   "lastSeen": "2026-12-18",
+   "name": "Brother Sammuel",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5033,
+     "mapY": 0.4222,
+     "uiMap": 1429,
+     "worldX": -8916.7,
+     "worldY": -211.4
+    }
+   ],
+   "services": {
+    "465": {
+     "costs": {
+      "5": 10
+     },
+     "icon": 135893,
+     "level": 0,
+     "name": "Devotion Aura",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 465
+    },
+    "498": {
+     "costs": {
+      "5": 100
+     },
+     "icon": 135954,
+     "level": 6,
+     "name": "Divine Protection",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 498
+    },
+    "639": {
+     "abilities": [
+      "Holy Light (Rank 1)"
+     ],
+     "costs": {
+      "5": 100
+     },
+     "icon": 135920,
+     "level": 6,
+     "name": "Holy Light",
+     "rankText": "Rank 2",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 639
+    },
+    "679": {
+     "costs": {
+      "5": 100
+     },
+     "icon": 626003,
+     "level": 6,
+     "name": "Holy Strike",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 679
+    },
+    "19740": {
+     "costs": {
+      "5": 100
+     },
+     "icon": 135906,
+     "level": 4,
+     "name": "Blessing of Might",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 19740
+    },
+    "20271": {
+     "costs": {
+      "5": 100
+     },
+     "icon": 135959,
+     "level": 4,
+     "name": "Judgement",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 20271
+    },
+    "21082": {
+     "costs": {
+      "5": 100
+     },
+     "icon": 135924,
+     "level": 6,
+     "name": "Seal of the Crusader",
+     "rankText": "Rank 1",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 21082
+    }
+   },
+   "sources": 1,
+   "tradeskill": false,
+   "trainerType": 0
+  },
   "2704": {
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-17",
    "name": "Hanashi",
    "positions": [
     {
@@ -40,7 +145,7 @@
      "level": 0,
      "name": "One-Handed Axes",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 196
     },
     "197": {
@@ -56,7 +161,7 @@
      "level": 0,
      "name": "Two-Handed Axes",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 197
     },
     "227": {
@@ -72,7 +177,7 @@
      "level": 0,
      "name": "Staves",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 227
     },
     "264": {
@@ -88,7 +193,7 @@
      "level": 0,
      "name": "Bows",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 264
     },
     "2567": {
@@ -104,11 +209,11 @@
      "level": 0,
      "name": "Thrown",
      "skillRank": 0,
-     "sources": 2,
+     "sources": 3,
      "spellId": 2567
     }
    },
-   "sources": 2,
+   "sources": 3,
    "tradeskill": false,
    "trainerType": 0
   },
@@ -2802,7 +2907,7 @@
    "trainerType": 0
   },
   "11868": {
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-17",
    "name": "Sayoc",
    "positions": [
     {
@@ -2821,11 +2926,14 @@
        "5": 1000
       }
      },
+     "costs": {
+      "4": 1000
+     },
      "icon": 132392,
      "level": 0,
      "name": "One-Handed Axes",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 196
     },
     "197": {
@@ -2834,11 +2942,14 @@
        "5": 1000
       }
      },
+     "costs": {
+      "4": 1000
+     },
      "icon": 132395,
      "level": 0,
      "name": "Two-Handed Axes",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 197
     },
     "264": {
@@ -2847,11 +2958,14 @@
        "5": 1000
       }
      },
+     "costs": {
+      "4": 1000
+     },
      "icon": 135493,
      "level": 0,
      "name": "Bows",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 264
     },
     "1180": {
@@ -2860,11 +2974,14 @@
        "5": 1000
       }
      },
+     "costs": {
+      "4": 1000
+     },
      "icon": 132321,
      "level": 0,
      "name": "Daggers",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 1180
     },
     "2567": {
@@ -2873,11 +2990,14 @@
        "5": 1000
       }
      },
+     "costs": {
+      "4": 1000
+     },
      "icon": 135426,
      "level": 0,
      "name": "Thrown",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 2567
     },
     "15590": {
@@ -2886,20 +3006,23 @@
        "5": 1000
       }
      },
+     "costs": {
+      "4": 1000
+     },
      "icon": 132938,
      "level": 0,
      "name": "Fist Weapons",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 15590
     }
    },
-   "sources": 1,
+   "sources": 2,
    "tradeskill": false,
    "trainerType": 0
   },
   "11869": {
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-17",
    "name": "Ansekhwa",
    "positions": [
     {
@@ -2944,11 +3067,14 @@
        "5": 1000
       }
      },
+     "costs": {
+      "5": 1000
+     },
      "icon": 135145,
      "level": 0,
      "name": "Staves",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 227
     },
     "266": {
@@ -2957,20 +3083,23 @@
        "5": 1000
       }
      },
+     "costs": {
+      "5": 1000
+     },
      "icon": 135610,
      "level": 0,
      "name": "Guns",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 266
     }
    },
-   "sources": 1,
+   "sources": 2,
    "tradeskill": false,
    "trainerType": 0
   },
   "11870": {
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-17",
    "name": "Archibald",
    "positions": [
     {
@@ -2983,18 +3112,43 @@
     }
    ],
    "services": {
+    "200": {
+     "costs": {
+      "4": 10000
+     },
+     "icon": 135129,
+     "level": 20,
+     "name": "Polearms",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 200
+    },
     "201": {
      "bartered": {
       "2": {
        "4": 1000
       }
      },
+     "costs": {
+      "4": 1000
+     },
      "icon": 132223,
      "level": 0,
      "name": "One-Handed Swords",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 201
+    },
+    "202": {
+     "costs": {
+      "4": 1000
+     },
+     "icon": 132223,
+     "level": 0,
+     "name": "Two-Handed Swords",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 202
     },
     "1180": {
      "bartered": {
@@ -3002,11 +3156,14 @@
        "4": 1000
       }
      },
+     "costs": {
+      "4": 1000
+     },
      "icon": 132321,
      "level": 0,
      "name": "Daggers",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 1180
     },
     "5011": {
@@ -3015,15 +3172,18 @@
        "4": 1000
       }
      },
+     "costs": {
+      "4": 1000
+     },
      "icon": 135530,
      "level": 0,
      "name": "Crossbows",
      "skillRank": 0,
-     "sources": 1,
+     "sources": 2,
      "spellId": 5011
     }
    },
-   "sources": 1,
+   "sources": 2,
    "tradeskill": false,
    "trainerType": 0
   },
