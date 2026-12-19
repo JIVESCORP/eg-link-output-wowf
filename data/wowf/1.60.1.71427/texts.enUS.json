@@ -541,12 +541,12 @@
      10753
     ],
     "sexes": {
-     "male": 5
+     "male": 6
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 5
+    "times": 6
    }
   ],
   "npc:1287": [
@@ -1042,11 +1042,11 @@
   "npc:16016": [
    {
     "sexes": {
-     "male": 1
+     "male": 3
     },
     "sources": 1,
     "text": "Ysida lives thanks to your courage, $N.  I am deeply in your debt and shall assist you as much as it is in my power.",
-    "times": 1
+    "times": 3
    }
   ],
   "npc:16227": [
@@ -1910,12 +1910,12 @@
      10753
     ],
     "sexes": {
-     "male": 4
+     "male": 5
     },
     "sources": 2,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 4
+    "times": 5
    }
   ],
   "npc:2916": [
@@ -2347,12 +2347,12 @@
     ],
     "sexes": {
      "female": 3,
-     "male": 4
+     "male": 5
     },
     "sources": 2,
     "template": "broadcastText",
     "text": "How may I be of service?",
-    "times": 7
+    "times": 8
    }
   ],
   "npc:4552": [
@@ -2739,12 +2739,12 @@
      9036
     ],
     "sexes": {
-     "male": 1
+     "male": 2
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Need some supplies?",
-    "times": 1
+    "times": 2
    }
   ],
   "object:175927": [
@@ -2969,7 +2969,7 @@
   "clientBuild": "1.60.1.71427",
   "collectedOn": {
    "first": "2026-12-15",
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "dataset": "texts",
   "license": "CC BY 4.0",
@@ -8772,6 +8772,19 @@
      "times": 1
     }
    ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16016": 1
+     },
+     "text": "You've recovered part of the medallion, $N?",
+     "times": 1
+    }
+   ],
    "objectives": [
     {
      "sexes": {
@@ -8783,6 +8796,19 @@
      },
      "template": "questCache",
      "text": "Travel to the Ring of the Law in Blackrock Depths and place the Banner of Provocation in its center as you are sentenced by High Justice Grimstone.  Slay Theldren and his gladiators and return to Anthion Harmon in the Eastern Plaguelands with the first piece of Lord Valthalak's amulet.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16016": 1
+     },
+     "text": "You're back, $N!",
      "times": 1
     }
    ]
@@ -8854,6 +8880,36 @@
       "npc:230319": 1
      },
      "text": "Have you brought me what I requested of you, $N?",
+     "times": 1
+    }
+   ]
+  },
+  "84187": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16016": 1
+     },
+     "template": "questCache",
+     "text": "Valthalak's soul was stored in this amulet.  In our greed we foolishly split it into three parts, not knowing the curse that would await us.$B$BThe only way to stop Valthalak's spell is to put the amulet back together.  Return to Mokvar and tell him that Bodley is his only hope for finding the remaining pieces.  Speak to him about any rewards you've arranged for.$B$BI, for once, shall rest in peace.  I wish you the best of luck; you shall need every bit of it!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16016": 1
+     },
+     "template": "questCache",
+     "text": "Return to Mokvar in Orgimmar with a set of Wildheart Boots, a Wildheart Kilt and Wildheart Spaulders.\r\n",
      "times": 1
     }
    ]

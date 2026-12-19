@@ -1,13 +1,13 @@
 {
  "levelCap": {
   "maxLevelForLatestExpansion": {
-   "60": 4
+   "60": 6
   },
   "maxLevelForPlayerExpansion": {
-   "60": 4
+   "60": 6
   },
   "maxPlayerLevel": {
-   "60": 4
+   "60": 6
   }
  },
  "meta": {
@@ -15,22 +15,30 @@
   "clientBuild": "1.60.1.71542",
   "collectedOn": {
    "first": "2026-12-18",
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "dataset": "game_rules",
   "license": "CC BY 4.0",
   "product": "wowf",
   "schemaVersion": 1,
-  "sources": 4
+  "sources": 6
  },
  "professionCaps": {
   "129": {
    "1": {
-    "75": 1
+    "75": 3
    },
    "2": {
     "150": 1
    },
+   "3": {
+    "225": 2
+   },
+   "4": {
+    "300": 2
+   }
+  },
+  "164": {
    "3": {
     "225": 1
    },
@@ -38,17 +46,23 @@
     "300": 1
    }
   },
-  "164": {
+  "165": {
    "4": {
-    "300": 1
+    "300": 2
    }
   },
   "171": {
+   "2": {
+    "150": 2
+   },
    "4": {
-    "300": 1
+    "300": 2
    }
   },
   "182": {
+   "2": {
+    "150": 1
+   },
    "4": {
     "300": 1
    }
@@ -57,34 +71,49 @@
    "1": {
     "75": 2
    },
+   "2": {
+    "150": 1
+   },
    "3": {
-    "225": 1
+    "225": 2
    },
    "4": {
-    "300": 2
+    "300": 3
    }
   },
   "186": {
    "2": {
-    "150": 1
+    "150": 3
+   },
+   "3": {
+    "225": 1
    },
    "4": {
     "300": 1
    }
   },
   "197": {
+   "2": {
+    "150": 1
+   },
    "3": {
     "225": 1
+   },
+   "4": {
+    "300": 1
    }
   },
   "202": {
    "2": {
-    "150": 1
+    "150": 2
+   },
+   "3": {
+    "225": 1
    }
   },
   "333": {
    "1": {
-    "75": 1
+    "75": 2
    },
    "3": {
     "225": 1
@@ -92,7 +121,7 @@
   },
   "356": {
    "3": {
-    "225": 2
+    "225": 3
    },
    "4": {
     "300": 1
@@ -100,12 +129,73 @@
   },
   "393": {
    "4": {
-    "300": 1
+    "300": 2
    }
   }
  },
  "questDifficulty": {
+  "10": {
+   "6": {
+    "1": 1
+   },
+   "7": {
+    "1": 1
+   },
+   "8": {
+    "2": 1
+   },
+   "10": {
+    "2": 1
+   },
+   "11": {
+    "2": 1
+   },
+   "12": {
+    "2": 1
+   }
+  },
+  "15": {
+   "6": {
+    "0": 1
+   },
+   "8": {
+    "0": 1
+   },
+   "10": {
+    "1": 1
+   },
+   "11": {
+    "1": 2
+   },
+   "12": {
+    "1": 2
+   },
+   "13": {
+    "2": 2
+   },
+   "14": {
+    "2": 1
+   },
+   "15": {
+    "2": 2
+   },
+   "16": {
+    "2": 2
+   },
+   "17": {
+    "2": 1
+   },
+   "18": {
+    "3": 1
+   },
+   "19": {
+    "3": 1
+   }
+  },
   "16": {
+   "10": {
+    "0": 1
+   },
    "11": {
     "1": 1
    },
@@ -122,12 +212,126 @@
     "2": 1
    },
    "16": {
+    "2": 2
+   },
+   "17": {
     "2": 1
    },
    "18": {
     "2": 1
    },
    "21": {
+    "4": 1
+   },
+   "22": {
+    "4": 2
+   }
+  },
+  "24": {
+   "15": {
+    "0": 1
+   },
+   "16": {
+    "0": 1
+   },
+   "17": {
+    "0": 1
+   },
+   "18": {
+    "1": 1
+   },
+   "19": {
+    "1": 1
+   },
+   "20": {
+    "1": 1
+   },
+   "21": {
+    "1": 1
+   },
+   "22": {
+    "2": 1
+   },
+   "23": {
+    "2": 1
+   },
+   "24": {
+    "2": 1
+   },
+   "25": {
+    "2": 1
+   },
+   "26": {
+    "2": 1
+   },
+   "27": {
+    "3": 1
+   },
+   "30": {
+    "4": 1
+   }
+  },
+  "25": {
+   "15": {
+    "0": 1
+   },
+   "18": {
+    "0": 1
+   },
+   "22": {
+    "1": 1
+   },
+   "24": {
+    "2": 1
+   },
+   "25": {
+    "2": 1
+   },
+   "26": {
+    "2": 1
+   },
+   "28": {
+    "3": 1
+   },
+   "30": {
+    "4": 1
+   },
+   "31": {
+    "4": 1
+   }
+  },
+  "35": {
+   "22": {
+    "0": 1
+   },
+   "25": {
+    "0": 1
+   },
+   "28": {
+    "1": 1
+   },
+   "30": {
+    "1": 1
+   },
+   "31": {
+    "1": 1
+   },
+   "32": {
+    "1": 1
+   },
+   "33": {
+    "2": 1
+   },
+   "35": {
+    "2": 1
+   },
+   "36": {
+    "2": 1
+   },
+   "37": {
+    "2": 1
+   },
+   "40": {
     "4": 1
    }
   },
@@ -256,6 +460,9 @@
    "38": {
     "2": 1
    },
+   "39": {
+    "2": 1
+   },
    "40": {
     "2": 1
    },
@@ -275,18 +482,109 @@
     "4": 1
    }
   },
+  "40": {
+   "33": {
+    "1": 1
+   },
+   "35": {
+    "1": 1
+   },
+   "36": {
+    "1": 1
+   },
+   "37": {
+    "1": 1
+   },
+   "38": {
+    "2": 1
+   },
+   "39": {
+    "2": 1
+   },
+   "40": {
+    "2": 1
+   },
+   "41": {
+    "2": 1
+   },
+   "42": {
+    "2": 1
+   },
+   "43": {
+    "3": 1
+   },
+   "44": {
+    "3": 1
+   }
+  },
+  "45": {
+   "35": {
+    "0": 1
+   },
+   "36": {
+    "1": 1
+   },
+   "37": {
+    "1": 1
+   },
+   "38": {
+    "1": 1
+   },
+   "40": {
+    "1": 1
+   },
+   "41": {
+    "1": 1
+   },
+   "42": {
+    "1": 1
+   },
+   "43": {
+    "2": 1
+   },
+   "44": {
+    "2": 1
+   },
+   "45": {
+    "2": 1
+   },
+   "46": {
+    "2": 1
+   },
+   "47": {
+    "2": 1
+   },
+   "50": {
+    "4": 1
+   }
+  },
   "60": {
    "36": {
+    "0": 2
+   },
+   "40": {
+    "0": 1
+   },
+   "41": {
     "0": 1
    },
    "45": {
     "0": 1
    },
+   "46": {
+    "0": 1
+   },
    "50": {
+    "1": 2
+   },
+   "52": {
+    "1": 1
+   },
+   "54": {
     "1": 1
    },
    "55": {
-    "1": 2
+    "1": 3
    },
    "56": {
     "1": 1
@@ -295,13 +593,13 @@
     "1": 1
    },
    "58": {
-    "2": 2
+    "2": 3
    },
    "59": {
     "2": 1
    },
    "60": {
-    "2": 2
+    "2": 3
    }
   }
  },
@@ -318,11 +616,11 @@
        "isAccountUnlock": false,
        "name": "Rank 1 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 750
     },
     "2": {
@@ -333,11 +631,11 @@
        "isAccountUnlock": false,
        "name": "Rank 2 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 1650
     },
     "3": {
@@ -348,11 +646,11 @@
        "isAccountUnlock": false,
        "name": "Rank 3 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 2700
     },
     "4": {
@@ -363,11 +661,11 @@
        "isAccountUnlock": false,
        "name": "Rank 4 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 3900
     },
     "5": {
@@ -378,11 +676,11 @@
        "isAccountUnlock": false,
        "name": "Rank 5 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 5250
     },
     "6": {
@@ -393,11 +691,11 @@
        "isAccountUnlock": false,
        "name": "Rank 6 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 6750
     },
     "7": {
@@ -408,11 +706,11 @@
        "isAccountUnlock": false,
        "name": "Rank 7 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 8400
     },
     "8": {
@@ -423,7 +721,7 @@
        "isAccountUnlock": false,
        "name": "Rank 8 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       },
       {
@@ -432,11 +730,11 @@
        "isAccountUnlock": false,
        "name": "Rank 8 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 10200
     },
     "9": {
@@ -447,11 +745,11 @@
        "isAccountUnlock": false,
        "name": "Rank 9 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 12150
     },
     "10": {
@@ -462,11 +760,11 @@
        "isAccountUnlock": false,
        "name": "Rank 10 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 14250
     },
     "11": {
@@ -477,7 +775,7 @@
        "isAccountUnlock": false,
        "name": "Rank 11 Rewards",
        "renownRewardID": 0,
-       "sources": 2,
+       "sources": 4,
        "uiOrder": 0
       },
       {
@@ -490,7 +788,7 @@
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 16600
     },
     "12": {
@@ -501,7 +799,7 @@
        "isAccountUnlock": false,
        "name": "Rank 12 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       },
       {
@@ -510,11 +808,11 @@
        "isAccountUnlock": false,
        "name": "Rank 12 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 19100
     },
     "13": {
@@ -525,7 +823,7 @@
        "isAccountUnlock": false,
        "name": "Rank 13 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       },
       {
@@ -534,11 +832,11 @@
        "isAccountUnlock": false,
        "name": "Rank 13 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 21750
     },
     "14": {
@@ -549,18 +847,18 @@
        "isAccountUnlock": false,
        "name": "Rank 14 Rewards",
        "renownRewardID": 0,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 24750
     }
    },
    "maxLevel": 14,
    "name": "PvP Rank Points",
    "renownLevelThreshold": 750,
-   "sources": 4
+   "sources": 6
   },
   "2802": {
    "expansionID": 0,
@@ -575,11 +873,11 @@
        "itemID": 276236,
        "renownRewardID": 0,
        "rewardType": 1,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 15
     },
     "25": {
@@ -592,11 +890,11 @@
        "name": "Spectral Bear Cub",
        "renownRewardID": 0,
        "rewardType": 1,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 25
     },
     "40": {
@@ -609,11 +907,11 @@
        "name": "Spectral Bear Tabard",
        "renownRewardID": 0,
        "rewardType": 1,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 40
     },
     "55": {
@@ -626,48 +924,48 @@
        "name": "Reins of the Spectral Bear",
        "renownRewardID": 0,
        "rewardType": 1,
-       "sources": 4,
+       "sources": 6,
        "uiOrder": 0
       }
      ],
-     "sources": 4,
+     "sources": 6,
      "totalReputation": 55
     }
    },
    "maxLevel": 90,
    "name": "Legacy Track",
    "renownLevelThreshold": 1,
-   "sources": 4
+   "sources": 6
   }
  },
  "rewardSpells": {},
  "standings": {
   "1": {
-   "-42000..-6000": 4
+   "-42000..-6000": 5
   },
   "2": {
    "-6000..-3000": 1
   },
   "3": {
-   "-3000..0": 2
+   "-3000..0": 3
   },
   "4": {
-   "0..3000": 4
+   "0..3000": 6
   },
   "5": {
-   "3000..9000": 4
+   "3000..9000": 6
   },
   "6": {
-   "9000..21000": 4
+   "9000..21000": 5
   },
   "7": {
-   "21000..42000": 1
+   "21000..42000": 2
   }
  },
  "starts": {},
  "teleports": {
   "3563": {
-   "count": 1,
+   "count": 4,
    "positions": [
     {
      "instance": 0,
@@ -681,17 +979,23 @@
    "sources": 1,
    "subZones": {
     "enUS": {
-     "Magic Quarter": 1
+     "Camp Gev'rek": 1,
+     "Kurzen's Compound": 1,
+     "Magic Quarter": 1,
+     "Rog'mar": 1
     }
    },
    "zones": {
     "enUS": {
+     "Mulgore": 1,
+     "Riverglades": 1,
+     "Stranglethorn Vale": 1,
      "Undercity": 1
     }
    }
   },
   "3566": {
-   "count": 2,
+   "count": 4,
    "positions": [
     {
      "instance": 1,
@@ -705,20 +1009,91 @@
    "sources": 1,
    "subZones": {
     "enUS": {
-     "Razorfen Downs": 1,
-     "Trade Quarter": 1
+     "Razorfen Downs": 2,
+     "Trade Quarter": 1,
+     "Valley of Spirits": 1
     }
    },
    "zones": {
     "enUS": {
+     "Orgrimmar": 1,
      "Razorfen Downs": 1,
+     "The Barrens": 1,
      "Undercity": 1
+    }
+   }
+  },
+  "3567": {
+   "count": 1,
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.5785,
+     "mapY": 0.4618,
+     "uiMap": 1414,
+     "worldX": 1470,
+     "worldY": -4222.5
+    }
+   ],
+   "sources": 1,
+   "subZones": {
+    "enUS": {
+     "Brill": 1
+    }
+   },
+   "zones": {
+    "enUS": {
+     "Tirisfal Glades": 1
+    }
+   }
+  },
+  "18960": {
+   "count": 5,
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.5627,
+     "mapY": 0.3241,
+     "uiMap": 1450,
+     "worldX": 7992.6,
+     "worldY": -2680
+    }
+   ],
+   "sources": 2,
+   "subZones": {
+    "enUS": {
+     "Darkwhisper Gorge": 1,
+     "Nighthaven": 2,
+     "Pillar of Assimilation": 1
+    }
+   },
+   "zones": {
+    "enUS": {
+     "Blackmaw Hold": 1,
+     "Moonglade": 2,
+     "The Shaper's Terrace": 1,
+     "Winterspring": 1
     }
    }
   }
  },
  "trivialRange": {
+  "10": {
+   "5": 1
+  },
+  "15": {
+   "5": 2
+  },
   "16": {
+   "5": 2
+  },
+  "24": {
+   "5": 1
+  },
+  "25": {
+   "5": 1
+  },
+  "35": {
    "5": 1
   },
   "37": {
@@ -730,8 +1105,14 @@
   "39": {
    "5": 1
   },
+  "40": {
+   "5": 1
+  },
+  "45": {
+   "5": 1
+  },
   "60": {
-   "5": 2
+   "5": 3
   }
  }
 }

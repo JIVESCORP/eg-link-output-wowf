@@ -4,15 +4,56 @@
   "clientBuild": "1.60.1.71542",
   "collectedOn": {
    "first": "2026-12-18",
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "dataset": "trainers",
   "license": "CC BY 4.0",
   "product": "wowf",
   "schemaVersion": 1,
-  "sources": 4
+  "sources": 6
  },
  "trainers": {
+  "2492": {
+   "lastSeen": "2026-12-19",
+   "name": "Lexington Mortaim",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.8404,
+     "mapY": 0.1592,
+     "uiMap": 1458,
+     "worldX": 1776,
+     "worldY": 66.9
+    }
+   ],
+   "services": {
+    "3563": {
+     "costs": {
+      "6": 1800
+     },
+     "icon": 135766,
+     "level": 0,
+     "name": "Teleport: Undercity",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 3563
+    },
+    "11418": {
+     "costs": {
+      "6": 13500
+     },
+     "icon": 135751,
+     "level": 40,
+     "name": "Portal: Undercity",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11418
+    }
+   },
+   "sources": 1,
+   "tradeskill": false,
+   "trainerType": 0
+  },
   "4568": {
    "lastSeen": "2026-12-18",
    "name": "Anastasia Hartwell",
@@ -20,9 +61,9 @@
     {
      "instance": 0,
      "mapX": 0.85,
-     "mapY": 0.1046,
+     "mapY": 0.1053,
      "uiMap": 1458,
-     "worldX": 1811,
+     "worldX": 1810.5,
      "worldY": 57.7
     }
    ],
@@ -2353,6 +2394,601 @@
    "sources": 1,
    "tradeskill": false,
    "trainerType": 0
+  },
+  "4773": {
+   "lastSeen": "2026-12-19",
+   "name": "Velma Warnam",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.6016,
+     "mapY": 0.5256,
+     "uiMap": 1420,
+     "worldX": 2254.3,
+     "worldY": 315.1
+    }
+   ],
+   "services": {
+    "33388": {
+     "costs": {
+      "6": 900000
+     },
+     "icon": 136103,
+     "level": 40,
+     "name": "Apprentice Riding",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 33388
+    },
+    "33391": {
+     "abilities": [
+      "Apprentice Riding (Apprentice)"
+     ],
+     "costs": {
+      "6": 9000000
+     },
+     "icon": 136103,
+     "level": 60,
+     "name": "Journeyman Riding",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 33391
+    }
+   },
+   "sources": 1,
+   "tradeskill": false,
+   "trainerType": 0
+  },
+  "5957": {
+   "lastSeen": "2026-12-19",
+   "name": "Birgitte Cranston",
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.2234,
+     "mapY": 0.1689,
+     "uiMap": 1456,
+     "worldX": -967.6,
+     "worldY": 283.5
+    }
+   ],
+   "services": {
+    "3566": {
+     "costs": {
+      "6": 7200
+     },
+     "icon": 135765,
+     "level": 0,
+     "name": "Teleport: Thunder Bluff",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 3566
+    },
+    "11420": {
+     "costs": {
+      "6": 28800
+     },
+     "icon": 135750,
+     "level": 50,
+     "name": "Portal: Thunder Bluff",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11420
+    }
+   },
+   "sources": 1,
+   "tradeskill": false,
+   "trainerType": 0
+  },
+  "5958": {
+   "lastSeen": "2026-12-19",
+   "name": "Thuul",
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.3851,
+     "mapY": 0.8548,
+     "uiMap": 1454,
+     "worldX": 1474.3,
+     "worldY": -4220.8
+    }
+   ],
+   "services": {
+    "3567": {
+     "costs": {
+      "5": 2000
+     },
+     "icon": 135759,
+     "level": 0,
+     "name": "Teleport: Orgrimmar",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 3567
+    },
+    "11417": {
+     "costs": {
+      "5": 15000
+     },
+     "icon": 135744,
+     "level": 40,
+     "name": "Portal: Orgrimmar",
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 11417
+    }
+   },
+   "sources": 1,
+   "tradeskill": false,
+   "trainerType": 0
+  },
+  "11031": {
+   "lastSeen": "2026-12-19",
+   "name": "Franklin Lloyd",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.7616,
+     "mapY": 0.7459,
+     "uiMap": 1458,
+     "worldX": 1400.5,
+     "worldY": 142.6
+    },
+    {
+     "instance": 0,
+     "mapX": 0.7567,
+     "mapY": 0.7403,
+     "uiMap": 1458,
+     "worldX": 1404.1,
+     "worldY": 147.2
+    }
+   ],
+   "services": {
+    "3922": {
+     "category": "Parts",
+     "costs": {
+      "4": 115
+     },
+     "icon": 134068,
+     "level": 0,
+     "name": "Handful of Copper Bolts",
+     "skill": "Engineering",
+     "skillRank": 30,
+     "sources": 1,
+     "spellId": 3922
+    },
+    "3923": {
+     "category": "Explosives",
+     "costs": {
+      "4": 130
+     },
+     "icon": 133717,
+     "level": 0,
+     "name": "Rough Copper Bomb",
+     "skill": "Engineering",
+     "skillRank": 30,
+     "sources": 1,
+     "spellId": 3923
+    },
+    "3924": {
+     "category": "Parts",
+     "costs": {
+      "4": 150
+     },
+     "icon": 133025,
+     "level": 0,
+     "name": "Copper Tube",
+     "skill": "Engineering",
+     "skillRank": 50,
+     "sources": 1,
+     "spellId": 3924
+    },
+    "3925": {
+     "category": "Ranged Weapons",
+     "costs": {
+      "4": 150
+     },
+     "icon": 135612,
+     "level": 0,
+     "name": "Rough Boomstick",
+     "skill": "Engineering",
+     "skillRank": 50,
+     "sources": 1,
+     "spellId": 3925
+    },
+    "3926": {
+     "category": "Parts",
+     "costs": {
+      "4": 225
+     },
+     "icon": 132997,
+     "level": 0,
+     "name": "Copper Modulator",
+     "skill": "Engineering",
+     "skillRank": 65,
+     "sources": 1,
+     "spellId": 3926
+    },
+    "3929": {
+     "category": "Parts",
+     "costs": {
+      "4": 250
+     },
+     "icon": 133849,
+     "level": 0,
+     "name": "Coarse Blasting Powder",
+     "skill": "Engineering",
+     "skillRank": 75,
+     "sources": 1,
+     "spellId": 3929
+    },
+    "3930": {
+     "category": "Ammunition",
+     "costs": {
+      "4": 250
+     },
+     "icon": 132384,
+     "level": 0,
+     "name": "Crafted Heavy Shot",
+     "skill": "Engineering",
+     "skillRank": 75,
+     "sources": 1,
+     "spellId": 3930
+    },
+    "3931": {
+     "category": "Explosives",
+     "costs": {
+      "4": 250
+     },
+     "icon": 133714,
+     "level": 0,
+     "name": "Coarse Dynamite",
+     "skill": "Engineering",
+     "skillRank": 75,
+     "sources": 1,
+     "spellId": 3931
+    },
+    "3932": {
+     "category": "Pets and Guardians",
+     "costs": {
+      "4": 300
+     },
+     "icon": 132766,
+     "level": 0,
+     "name": "Target Dummy",
+     "skill": "Engineering",
+     "skillRank": 85,
+     "sources": 1,
+     "spellId": 3932
+    },
+    "3934": {
+     "category": "Cloth Headgear",
+     "costs": {
+      "4": 400
+     },
+     "icon": 133149,
+     "level": 0,
+     "name": "Flying Tiger Goggles",
+     "skill": "Engineering",
+     "skillRank": 100,
+     "sources": 1,
+     "spellId": 3934
+    },
+    "3936": {
+     "category": "Ranged Weapons",
+     "costs": {
+      "4": 420
+     },
+     "icon": 135616,
+     "level": 0,
+     "name": "Deadly Blunderbuss",
+     "skill": "Engineering",
+     "skillRank": 105,
+     "sources": 1,
+     "spellId": 3936
+    },
+    "3937": {
+     "category": "Explosives",
+     "costs": {
+      "4": 450
+     },
+     "icon": 133709,
+     "level": 0,
+     "name": "Large Copper Bomb",
+     "skill": "Engineering",
+     "skillRank": 105,
+     "sources": 1,
+     "spellId": 3937
+    },
+    "3938": {
+     "category": "Parts",
+     "costs": {
+      "4": 450
+     },
+     "icon": 133024,
+     "level": 0,
+     "name": "Bronze Tube",
+     "skill": "Engineering",
+     "skillRank": 105,
+     "sources": 1,
+     "spellId": 3938
+    },
+    "3941": {
+     "category": "Explosives",
+     "costs": {
+      "4": 500
+     },
+     "icon": 133717,
+     "level": 0,
+     "name": "Small Bronze Bomb",
+     "skill": "Engineering",
+     "skillRank": 120,
+     "sources": 1,
+     "spellId": 3941
+    },
+    "3942": {
+     "category": "Parts",
+     "costs": {
+      "4": 500
+     },
+     "icon": 132996,
+     "level": 0,
+     "name": "Whirring Bronze Gizmo",
+     "skill": "Engineering",
+     "skillRank": 125,
+     "sources": 1,
+     "spellId": 3942
+    },
+    "3945": {
+     "category": "Parts",
+     "costs": {
+      "4": 500
+     },
+     "icon": 133853,
+     "level": 0,
+     "name": "Heavy Blasting Powder",
+     "skill": "Engineering",
+     "skillRank": 125,
+     "sources": 1,
+     "spellId": 3945
+    },
+    "3946": {
+     "category": "Explosives",
+     "costs": {
+      "4": 500
+     },
+     "icon": 133714,
+     "level": 0,
+     "name": "Heavy Dynamite",
+     "skill": "Engineering",
+     "skillRank": 125,
+     "sources": 1,
+     "spellId": 3946
+    },
+    "3947": {
+     "category": "Ammunition",
+     "costs": {
+      "4": 300
+     },
+     "icon": 132384,
+     "level": 0,
+     "name": "Crafted Solid Shot",
+     "skill": "Engineering",
+     "skillRank": 125,
+     "sources": 1,
+     "spellId": 3947
+    },
+    "3949": {
+     "category": "Ranged Weapons",
+     "costs": {
+      "4": 550
+     },
+     "icon": 135616,
+     "level": 0,
+     "name": "Silver-plated Shotgun",
+     "skill": "Engineering",
+     "skillRank": 130,
+     "sources": 1,
+     "spellId": 3949
+    },
+    "3950": {
+     "category": "Explosives",
+     "costs": {
+      "4": 600
+     },
+     "icon": 133713,
+     "level": 0,
+     "name": "Big Bronze Bomb",
+     "skill": "Engineering",
+     "skillRank": 140,
+     "sources": 1,
+     "spellId": 3950
+    },
+    "3953": {
+     "category": "Parts",
+     "costs": {
+      "4": 600
+     },
+     "icon": 133006,
+     "level": 0,
+     "name": "Bronze Framework",
+     "skill": "Engineering",
+     "skillRank": 145,
+     "sources": 1,
+     "spellId": 3953
+    },
+    "3955": {
+     "category": "Explosives",
+     "costs": {
+      "4": 750
+     },
+     "icon": 136071,
+     "level": 0,
+     "name": "Explosive Sheep",
+     "skill": "Engineering",
+     "skillRank": 150,
+     "sources": 1,
+     "spellId": 3955
+    },
+    "3956": {
+     "category": "Cloth Headgear",
+     "costs": {
+      "4": 750
+     },
+     "icon": 133149,
+     "level": 0,
+     "name": "Green Tinted Goggles",
+     "skill": "Engineering",
+     "skillRank": 150,
+     "sources": 1,
+     "spellId": 3956
+    },
+    "3973": {
+     "category": "Parts",
+     "costs": {
+      "4": 300
+     },
+     "icon": 133218,
+     "level": 0,
+     "name": "Silver Contact",
+     "skill": "Engineering",
+     "skillRank": 90,
+     "sources": 1,
+     "spellId": 3973
+    },
+    "3977": {
+     "category": "Scopes",
+     "costs": {
+      "4": 200
+     },
+     "icon": 134441,
+     "level": 0,
+     "name": "Crude Scope",
+     "skill": "Engineering",
+     "skillRank": 60,
+     "sources": 1,
+     "spellId": 3977
+    },
+    "3978": {
+     "category": "Scopes",
+     "costs": {
+      "4": 475
+     },
+     "icon": 134441,
+     "level": 0,
+     "name": "Standard Scope",
+     "skill": "Engineering",
+     "skillRank": 110,
+     "sources": 1,
+     "spellId": 3978
+    },
+    "4036": {
+     "costs": {
+      "4": 10
+     },
+     "icon": 136243,
+     "level": 1,
+     "name": "Apprentice Engineer",
+     "profession": true,
+     "skillRank": 0,
+     "sources": 1,
+     "spellId": 4036
+    },
+    "4037": {
+     "costs": {
+      "4": 500
+     },
+     "icon": 136243,
+     "level": 10,
+     "name": "Journeyman Engineer",
+     "skill": "Engineering",
+     "skillRank": 50,
+     "sources": 1,
+     "spellId": 4037,
+     "step": true
+    },
+    "6458": {
+     "category": "Scopes",
+     "costs": {
+      "4": 400
+     },
+     "icon": 134440,
+     "level": 0,
+     "name": "Ornate Spyglass",
+     "skill": "Engineering",
+     "skillRank": 135,
+     "sources": 1,
+     "spellId": 6458
+    },
+    "7430": {
+     "category": "Parts",
+     "costs": {
+      "4": 150
+     },
+     "icon": 134520,
+     "level": 0,
+     "name": "Arclight Spanner",
+     "skill": "Engineering",
+     "skillRank": 50,
+     "sources": 1,
+     "spellId": 7430
+    },
+    "8334": {
+     "category": "Consumable Devices",
+     "costs": {
+      "4": 300
+     },
+     "icon": 132594,
+     "level": 0,
+     "name": "Practice Lock",
+     "skill": "Engineering",
+     "skillRank": 100,
+     "sources": 1,
+     "spellId": 8334
+    },
+    "9271": {
+     "category": "Consumable Devices",
+     "costs": {
+      "4": 500
+     },
+     "icon": 133982,
+     "level": 0,
+     "name": "Aquadynamic Fish Attractor",
+     "skill": "Engineering",
+     "skillRank": 150,
+     "sources": 1,
+     "spellId": 9271
+    },
+    "12584": {
+     "category": "Parts",
+     "costs": {
+      "4": 1000
+     },
+     "icon": 132489,
+     "level": 0,
+     "name": "Gold Power Core",
+     "skill": "Engineering",
+     "skillRank": 150,
+     "sources": 1,
+     "spellId": 12584
+    },
+    "1230656": {
+     "category": "Camping",
+     "costs": {
+      "4": 100
+     },
+     "icon": 133871,
+     "level": 0,
+     "name": "Reagent Bot",
+     "rankText": "Tier 1",
+     "skill": "Engineering",
+     "skillRank": 20,
+     "sources": 1,
+     "spellId": 1230656
+    }
+   },
+   "sources": 1,
+   "tradeskill": true,
+   "trainerType": 2
   }
  }
 }
