@@ -1,0 +1,1360 @@
+{
+ "books": {},
+ "gossip": {
+  "npc:2457": [
+   {
+    "broadcastTextIds": [
+     3397
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "No one's ever stolen anything out of here. Not in the whole history of... the whole history!",
+    "times": 2
+   },
+   {
+    "broadcastTextIds": [
+     3405
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Welcome to the Bank of Stormwind. We offer financial accounts and safety deposit boxes for valuable items. Do you already have an account with us $g sir : ma'am;?",
+    "times": 1
+   }
+  ],
+  "npc:255897": [
+   {
+    "broadcastTextIds": [
+     316993
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Need something?",
+    "times": 2
+   }
+  ],
+  "npc:4944": [
+   {
+    "broadcastTextIds": [
+     4225
+    ],
+    "sexes": {
+     "male": 8
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "The guards of Theramore are the finest group of Alliance soldiers based in Kalimdor. It is our duty to uphold the laws of the Alliance even so far away from our homes.",
+    "times": 8
+   }
+  ],
+  "npc:4967": [
+   {
+    "broadcastTextIds": [
+     8917
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Well met, $n. We must be brief because there is much to do.",
+    "times": 1
+   }
+  ],
+  "npc:6272": [
+   {
+    "broadcastTextIds": [
+     2821
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Welcome to my Inn, weary traveler. What can I do for you?",
+    "times": 2
+   }
+  ],
+  "npc:6740": [
+   {
+    "broadcastTextIds": [
+     2821
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Welcome to my Inn, weary traveler. What can I do for you?",
+    "times": 1
+   }
+  ],
+  "npc:6807": [
+   {
+    "broadcastTextIds": [
+     2828
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Come in, come in. Just don't sit too close to the stove. It hasn't exploded yet today, but just to be safe I think you should sit elsewhere.",
+    "times": 1
+   }
+  ]
+ },
+ "greeting": {
+  "npc:20735": [
+   {
+    "sexes": {
+     "male": 4
+    },
+    "sources": 1,
+    "text": " ",
+    "times": 4
+   }
+  ],
+  "npc:4794": [
+   {
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "text": "Researching in Theramore is an interesting job, but it's sure hard to find a soft bed in this town!",
+    "times": 2
+   }
+  ]
+ },
+ "meta": {
+  "attribution": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
+  "clientBuild": "1.60.1.71619",
+  "collectedOn": {
+   "first": "2026-12-23",
+   "last": "2026-12-23"
+  },
+  "dataset": "texts",
+  "license": "CC BY 4.0",
+  "locale": "enUS",
+  "product": "wowf",
+  "schemaVersion": 1,
+  "sources": 1,
+  "withheld": {
+   "addon": {
+    "books": 0,
+    "gossip": 0,
+    "greeting": 0,
+    "quests": 0
+   },
+   "names": {
+    "books": 0,
+    "gossip": 0,
+    "greeting": 0,
+    "quests": 0
+   }
+  }
+ },
+ "quests": {
+  "580": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2491": 1
+     },
+     "template": "questCache",
+     "text": "We was splicin' the mainbrace somethin' fierce off of the Overlook Cliffs, ol' Hinterlands just in the distance.  Thought the seas was goin' to swallow us whole.$b$bOl' Slim knows all about liquid courage!  Cap'n had a crate of Pupellyverbos Port we commandeered from a privateer en route to Stormwind.$b$bSo when that storm off of Hinterlands hit, I busted into the grog.  Big wave hit and tossed them bottles overboard.  Cap'n is goin' to give me a taste o' the cat if ye don't help me get 'em back though!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2491": 1
+     },
+     "template": "questCache",
+     "text": "Whiskey Slim in Booty Bay wants you to bring him the bottles of Pupellyverbos Port he lost.",
+     "times": 1
+    }
+   ]
+  },
+  "1052": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:3980": 1
+     },
+     "text": "Brother Anton still spreads the word of the Scarlet Crusade? Oh my....",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:3980": 1
+     },
+     "text": "Who goes there? What do you want from me?",
+     "times": 1
+    }
+   ]
+  },
+  "1053": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:3980": 1
+     },
+     "template": "questCache",
+     "text": "I once served the Scarlet Crusade with honor, loyalty and pride. I believed their cause to be a noble one: to rid Azeroth of the undead.$b$bBut as I spent time at the Monastery in Tirisfal Glades I realized that their grasp on reality was slipping. They now think everyone is plagued who doesn't wear the tabard of the Crusade. Innocent men and women were tortured because they were supposedly plagued. $b$bThe Scarlet Crusade must be crushed in the name of the Light. You, $n, must destroy the deranged regime.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:3980": 1
+     },
+     "template": "questCache",
+     "text": "Kill High Inquisitor Whitemane, Scarlet Commander Mograine,  Herod, the Scarlet Champion and Houndmaster Loksey and then report back to Raleigh the Devout in Southshore.",
+     "times": 1
+    }
+   ]
+  },
+  "1177": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4503": 1
+     },
+     "template": "questCache",
+     "text": "Mud big ogre.$b$bMe hungry.$b$bGo bash fishy. Bring Mud food.$b$bYou feed Mud or Mud eat you.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4503": 1
+     },
+     "template": "questCache",
+     "text": "Mudcrush Durtfeet in northern Dustwallow wants 12 Mirefin Heads.",
+     "times": 1
+    }
+   ]
+  },
+  "1203": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "template": "questCache",
+     "text": "I have cutting to do.  I can't tell you what I'm going to cut, but... I need myself a blade.  A certain blade...$B$BSome people call it a moonsteel broadsword.  I call it a swing blade.$B$BYou help me?  Maybe you find it in town, maybe you talk to a blacksmith and he'll make it special.$B$BBut don't sleep on this.  What I'm cutting won't keep forever...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "template": "questCache",
+     "text": "Bring a Moonsteel Broadsword to Jarl in Dustwallow Marsh.",
+     "times": 1
+    }
+   ]
+  },
+  "1204": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4794": 1
+     },
+     "template": "questCache",
+     "text": "I'm working on a dish I call \"Mudrock Soup and Bugs.\"  I still need the major ingredients, and... well, I don't think I'd last long trudging through Dustwallow Marsh!$B$BSo, $n, can you do some hunting for me?  First, I need the tongues of Mudrock turtles.  You can find Mudrocks along the coast, mostly around the bay.$B$BBut I don't want just any tongues!  I hear that the tongues of some Mudrocks are forked...$B$BThey say the forked tongues have a distinct flavor, and I want that flavor in my dish...",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4794": 1
+     },
+     "text": "These will do fine!  Thank you, $N!\n\nNow I'll try different cooking techniques on these tongues to find the best way to bring out their flavor.\n\nEventually I'll have a dish worthy of serving at the Blue Recluse in Stormwind!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4794": 1
+     },
+     "template": "questCache",
+     "text": "Bring 8 Forked Mudrock Tongues to Morgan Stern in Theramore.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4794": 1
+     },
+     "text": "Did you get the forked tongues?",
+     "times": 1
+    }
+   ]
+  },
+  "1206": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "template": "questCache",
+     "text": "Eye juice is good juice for drinking.  Too bad most critters only have two eyes.$B$BBut spiders have lots of eyes.  Lots and lots.  And Darkmist eye juice is tasty.  Smooth and salty!  Unpopped spider eyes... I taste them already.$B$BDarkmist spiders are west of here, in the Darkmist Cavern.  You figure the spiders are named after the cave... or is it the other way around?",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "text": "You got the eyes!  You got the eyes!  Tasty, tasty spider eyes!\n\nSome eyes... when you stare at them they stare back. Eat those last.  They keep you company... out in the swamp.\n\nHello, little spider eyes.  Hello!  You taste like chicken.  Gooey, salty chicken!\n\nMmmh.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "template": "questCache",
+     "text": "Bring 40 Unpopped Darkmist Eyes to \"Swamp Eye\" Jarl at the Swamplight Manor.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "text": "Where are those eyes?",
+     "times": 1
+    }
+   ]
+  },
+  "1218": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "template": "questCache",
+     "text": "I like cooking.  Good swamp cooking.  Fried green frog legs and the like.$B$BAnd for cooking, I need spice.  Soothing spice.  Then I'll make a stew and stew it up and suck it down and give you some too.$B$BDo you like stew?",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "text": "Ah, that's the spice!  Now here's some swampy good stew.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "template": "questCache",
+     "text": "Bring 3 Soothing Spices to \"Swamp Eye\" Jarl in Dustwallow Marsh.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4792": 1
+     },
+     "text": "Spice.  We could all use some spice in our life.  You agree?",
+     "times": 1
+    }
+   ]
+  },
+  "1219": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:20985": 1
+     },
+     "template": "questCache",
+     "text": "Sifting through the loose dirt, the severed hand of an orc is found.  And clutched in the hand is a bone-carved tube.  And in the tube is a dirt-stained parchment.$B$BThe parchment is written in orcish... and it looks important.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4947": 1
+     },
+     "text": "Hm... I can't read orcish very well, but this looks like a report... written by an orc spy!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:20985": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Spy's Report to a Theramore Lieutenant.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4947": 1
+     },
+     "text": "Do you have a report to make?",
+     "times": 1
+    }
+   ]
+  },
+  "1220": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4947": 1
+     },
+     "template": "questCache",
+     "text": "Captain Vimes should see the orc report you found, $n.  He knows the orcish language better than most.  And he should know that there are Horde spies near Theramore!$B$BThe captain is in the barracks, on the northeastern side of Theramore Isle.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "text": "A report from an orc spy!  How did you find this?  No matter -- let's see what it says...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4947": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Spy's Report to Captain Garran Vimes.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "text": "You have something for me?",
+     "times": 1
+    }
+   ]
+  },
+  "1222": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4880": 1
+     },
+     "template": "questCache",
+     "text": "Great, finally something that doesn't want to eat me!$B$BI need help handling the critters around here, and you fit the mold, $gbuddy:lady;.$B$BThe cook Morgan Stern is researching a new recipe, and he sent me out here to gather bogbean leaves.  I guess he thinks they're tasty.$B$BAnyway, while looking for a bogbean plant... I got myself surrounded!  Can you help me out of here, and watch my back as I look for the bogbean?",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4794": 1
+     },
+     "text": "Mr. Ignatz was just here with the bogbean leaves, and he told me you helped him out of some real trouble.\n\nThank you, $N.  I will ask my uncle to treat you to a feast the next time you visit the Blue Recluse in Stormwind.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4880": 1
+     },
+     "template": "questCache",
+     "text": "Escort \"Stinky\" Ignatz, then speak with Morgan Stern in Theramore.",
+     "times": 1
+    }
+   ]
+  },
+  "1252": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:21042": 1
+     },
+     "template": "questCache",
+     "text": "A glint of light on the ground catches your eye from underneath the rubble. Brushing away debris and ash caked onto the object reveals the insignia of a gold anchor on white enameled on the surface: the sign of Theramore.$b$bUnderneath the anchor is embossed the name \"Lieutenant Paval Reethe\".",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "text": "It's never good news when a guard's badge is brought to me.\n\nSometimes it's a man or woman who's fallen in battle, and I'm left to bring the news to the grieving family. Other times we never find out what happened to them. And other times it's even worse than that.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:21042": 1
+     },
+     "template": "questCache",
+     "text": "Bring Reethe's Badge to Captain Garran Vimes in Theramore.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "text": "Have you found anything of interest at the Shady Rest Inn?",
+     "times": 1
+    }
+   ]
+  },
+  "1253": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:20992": 1
+     },
+     "template": "questCache",
+     "text": "An iron shield, blackened by the fire that raged through the inn, is affixed to the crumbling chimney, one of the few remaining parts of the structure that once made up the Shady Rest Inn.$b$bThe shield can be removed from the brick of the chimney.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "text": "Hm, I'm no expert with the construction of arms and armor. Their use, yes, but not their making.\n\nThis shield seems as ordinary as any, excepting the damage from the fire that engulfed the inn.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:20992": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Blackened Iron Shield to Captain Garran Vimes in Theramore.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "text": "Have you found evidence from the site of the Shady Rest Inn?",
+     "times": 1
+    }
+   ]
+  },
+  "1258": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4794": 1
+     },
+     "template": "questCache",
+     "text": "Another component of my new recipe is the shelled leg of a giant crab.  And the crabs they have in Dustwallow -- Muckshells they call them -- just won't do!  I'm afraid the only suitable crabs live far away, in the Swamp of Sorrows.$B$BThe shell of the crab leg is a key element of the dish's presentation so I need pristine, unscarred legs.  An adult crab might only have one or two such legs, and I need a lot in order to research my dish.$B$BSo, $n... are you willing to travel?",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4794": 1
+     },
+     "template": "questCache",
+     "text": "Bring 12 Pristine Crawler Legs to Morgan Stern in Theramore.",
+     "times": 1
+    }
+   ]
+  },
+  "1259": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "template": "questCache",
+     "text": "I don't recognize the name of Lieutenant Paval Reethe. Your best bet would be to check with Adjutant Tesoran. He keeps track of all the records for the Theramore guard, from personnel to their equipment.$b$bHe should be able to tell you who this Reethe is with a quick check of his books.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4948": 1
+     },
+     "text": "Hello, $N. You'd like information about a specific member of the Theramore guard? Reethe, was it?\n\nJust give me a moment to find the right book.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "template": "questCache",
+     "text": "Find out more about Reethe from Adjutant Tesoran in Theramore.",
+     "times": 1
+    }
+   ]
+  },
+  "1284": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 4
+     },
+     "sources": 1,
+     "speakers": {
+      "object:21015": 1,
+      "object:21016": 3
+     },
+     "template": "questCache",
+     "text": "Rows of hoofprints lead away from the still-smoking skeleton of the Shady Rest Inn. There are at least a few visible impressions, with more rows of prints almost imperceptible in the soft mud of the marsh.",
+     "times": 4
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 4
+     },
+     "sources": 1,
+     "speakers": {
+      "object:21015": 1,
+      "object:21016": 3
+     },
+     "template": "questCache",
+     "text": "Report about the suspicious prints at the Shady Rest Inn to Captain Garran Vimes in Theramore.",
+     "times": 4
+    }
+   ]
+  },
+  "1285": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4948": 1
+     },
+     "template": "questCache",
+     "text": "Reddon... Redpath... Ah, here it is! Lieutenant Paval Reethe.$b$bJoined the Theramore guard along with most of the recruits that came across the sea with Lady Proudmoore. Enlisted with the marines of Kul Tiras at the age of sixteen. Distinguished service, promotions...$b$bListed as missing.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "text": "Missing? That would be Tesoran's kind way of saying traitor.\n\nNo doubt he's one of those fools so blindly loyal to Admiral Daelin that he turned traitor.  Isn't that a delicious irony? The deserters accuse us of betraying the Alliance.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4948": 1
+     },
+     "template": "questCache",
+     "text": "Return the information about Reethe to Captain Garran Vimes in Theramore.",
+     "times": 1
+    }
+   ]
+  },
+  "1286": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "template": "questCache",
+     "text": "It has been a struggle maintaining a presence in the marsh, but through strength of our resolve, we have been able to maintain several defensive watchtowers throughout the area.$b$bThe latest information and scouting reports I have received indicate that a group of deserters has squatted in our abandoned tower at Lost Point, southeast of the inn.$b$bThe deserters' leader is a man named Jacken. See if you can get some information out of him.$b$bBe warned, $n. He may be a tough nut to crack.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:5089": 1
+     },
+     "text": "Did Vimes send you? Couldn't do his dirty work himself, could he...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "template": "questCache",
+     "text": "Get information about Reethe from Balos Jacken and the deserters in Dustwallow Marsh.",
+     "times": 1
+    }
+   ]
+  },
+  "1287": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:5089": 1
+     },
+     "template": "questCache",
+     "text": "Reethe? That coward?$b$bWe threw him out of camp because he insisted on raiding the supplies of the ogres up at Brackenwall Village. We're not so many in number that we could stand up to those mindless brutes.$b$bHe crossed the line one too many times, so we left him to fend for himself.$b$bNow, I helped you out... So, why don't you help us out and forget you bumped into us?",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "text": "I will send Lieutenant Caldwell to deal with the deserters at Lost Point. In addition, I will instruct him to find Reethe. The marsh is not so big and trackless that he should be unable to find him.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:5089": 1
+     },
+     "template": "questCache",
+     "text": "Speak with Captain Garran Vimes in Theramore about Reethe.",
+     "times": 1
+    }
+   ]
+  },
+  "1319": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "template": "questCache",
+     "text": "I'm sorry I can't be of much help, $n, but I can refer you to someone who would be. Caz Twosprocket, one of our best blacksmiths, works the forge at the smithy.$b$bTake the shield to him, and see what he can tell you.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4941": 1
+     },
+     "text": "Hm... interesting piece of iron you have here. Definitely not made by any of the blacksmiths I know over on this side of the sea, and it's certainly not my work.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "template": "questCache",
+     "text": "Show the Blackened Iron Shield to Caz Twosprocket in Theramore.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4941": 1
+     },
+     "text": "Something for me to look at?",
+     "times": 1
+    }
+   ]
+  },
+  "1320": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4941": 1
+     },
+     "template": "questCache",
+     "text": "Ah, I almost missed this... The leather strap on the back must have burned off, but it seems like it was made to fit a large person. I'd guess a tauren, actually.$b$bThat's about all I can tell you. Tell Captain Vimes I'm sorry I couldn't be of more help.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4944": 1
+     },
+     "text": "That's not much information to work on, but we'll have to keep it in mind. Hopefully some of the other pieces of this mystery will fall into place, and paint a more helpful picture of what happened.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4941": 1
+     },
+     "template": "questCache",
+     "text": "Speak with Captain Garran Vimes in Theramore.",
+     "times": 1
+    }
+   ]
+  },
+  "7070": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4967": 1
+     },
+     "template": "questCache",
+     "text": "I've recently begun testing various crystals and their arcane properties. Lady Proudmoore has given me leave to ask travelers heading into Desolace to seek out a place called Maraudon. Within the ruined temple are great elementals composed of purplish stones I've named shadowshards.$B$BIf you decide to head that direction and find some of the crystals, I would be very thankful. I could even fashion you a trinket from them if you so desired.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4967": 1
+     },
+     "template": "questCache",
+     "text": "Collect 10 Shadowshard Fragments from Maraudon and return them to Archmage Tervosh in Theramore on the coast of Dustwallow Marsh.",
+     "times": 1
+    }
+   ]
+  },
+  "95288": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:255897": 1
+     },
+     "text": "Looks like you learned your first lesson well, lackey. And I ain't even gonna charge ya for that nugget of wisdom! Am I a great boss or what?\r\n\r\nTake some time to reflect on this epiphany then it's off to your next assignment.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:255897": 1
+     },
+     "text": "How's trainin' comin'? It's just slittin' a few throats. I got high hopes for ya, kid.",
+     "times": 1
+    }
+   ]
+  },
+  "95293": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:255897": 1
+     },
+     "template": "questCache",
+     "text": "Those goods you procured from the Eastsea pirates were supposed to be shipped directly to me. That means ol' Bentcoin thinks he can muscle in on my turf. Looks like he's fixin' to start a trade war. We, however, are civilized people.\r\n\r\nLesson two, lackey. We don't need to stoop to their level. Take this crate I made 'specially for the good captain. You'll find him on his ship along the Eastwind Shore. He deserves a reward for his shrewd negotiatin' tactics.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:255897": 1
+     },
+     "template": "questCache",
+     "text": "Deliver The Friz Special to Captain Bentcoin in Eastwind Shore.",
+     "times": 1
+    }
+   ]
+  },
+  "96125": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:259057": 1
+     },
+     "text": "You come from Terral's Watch? Heh, I'm sure Cornelius isn't too happy with me right now.",
+     "times": 1
+    }
+   ]
+  },
+  "96126": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:259057": 1
+     },
+     "template": "questCache",
+     "text": "I'm not sure how you got in here, but please, listen to me.\r\n\r\nAs you know, I serve as a watchman for Farholde Keep.\r\n\r\nWhile on patrol, I was ambushed by a band of these brutes and taken prisoner. Now, I am forced to fight in the ring for their amusement.\r\n\r\nI haven't much strength left. If I'm to escape, it's now or never. \r\n\r\nMy captor is an ogre they call \"Gronok the Butcher\". He has the key to my shackles. Will you bring me that key and help me out of here?",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:259057": 1
+     },
+     "template": "questCache",
+     "text": "Find Gronok the Butcher, kill him, and bring Dunston the key to his shackles.",
+     "times": 1
+    }
+   ]
+  },
+  "96770": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:20735": 2
+     },
+     "template": "questCache",
+     "text": "There exists a troll witch doctor that goes by the name of Zum'rah. I have history with this particular troll, and I'd like you to kill him for me.\r\n\r\nGo to the Sandfury stronghold of Zul'Farrak, deep in the deserts of Tanaris. Find Zum'rah inside and destroy him. Bring his head to me--intact--and I'll see that you are fairly compensated.",
+     "times": 2
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:20735": 2
+     },
+     "template": "questCache",
+     "text": "Slay Witch Doctor Zum'rah and bring Zum'rah's Head to Archmage Lan'dalock in Dalaran.",
+     "times": 2
+    }
+   ]
+  },
+  "96773": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:20735": 2
+     },
+     "template": "questCache",
+     "text": "There is a servant of the Lich King that makes his home deep in the quilboar lair known as Razorfen Downs. It is known to us that he makes use of a scrying orb known as \"The Coldbringer's Eye\" to direct the movements of his lesser minions elsewhere.\r\n\r\nGo into Razorfen Downs and retrieve the Coldbringer's Eye on our behalf, $c. The Kirin Tor would pay handsomely to obtain this artifact so that we may study it and understand its inner workings.",
+     "times": 2
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:20735": 2
+     },
+     "template": "questCache",
+     "text": "Recover The Coldbringer's Eye from Razorfen Downs.",
+     "times": 2
+    }
+   ]
+  },
+  "97130": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:31439": 1
+     },
+     "text": "Thank you for recovering this. Lan'dalock and I have long debated the nature of Gurubashi blood magic. An artifact such as this should be invaluable in helping us better understand this primal magic.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:31439": 1
+     },
+     "text": "Gurubashi blood magic is most distasteful, but still highly fascinating. Did you know that the ancient troll empires would periodically initiate a ritual known as the \"Blood Moon\" that would deliberately induce an insatiable madness and bloodlust on their entire population?\r\n\r\nWhy deliberately inflict a period of merciless bedlam and carnage on your people? To what end? It's deeply fascinating in an academic sense, but I shudder to think of how brutal life must have been in such a culture.",
+     "times": 1
+    }
+   ]
+  },
+  "98233": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:271167": 1
+     },
+     "template": "questCache",
+     "text": "I was having a drink with my buddies over at the tavern a few nights back and they dared me to try and take on one of those nasty oozes alone.\r\n\r\nSeeing as I don't have a sword, you can probably guess how well that went.\r\n\r\nWhen I went to attack it my sword got stuck and things didn't go as planned.\r\n\r\nI need to get it back before my sergeant realizes I lost it! It should be stuck in an ooze out there somewhere, west of here across the bay.\r\n\r\nPlease, if you're headed out that way, can you look for it?",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:271167": 1
+     },
+     "text": "By the Light, that smells awful! I have no idea how I am going to get that foul odor off of this blade.\r\n\r\nOh great. Now I've gotten the ooze all over myself as well.\r\n\r\nWell, thank you for getting my sword back, $N. I endeavor to repay the favor someday.\r\n\r\nPreferably when I smell better than I do now.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:271167": 1
+     },
+     "template": "questCache",
+     "text": "Recover Jameson's Training Sword and bring it to Guard Jameson.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:271167": 1
+     },
+     "text": "Blast! I wish my friends hadn't goaded me into this. They told me that there was no way I could take on one of those wretched oozes by myself. Naturally in my...\r\n\r\n<Jameson clears his throat.>\r\n\r\n... completely sober state, I thought it was a good idea to prove them wrong.\r\n\r\nClearly it didn't go the way I had envisioned. That will teach me to try to fight and indulge in the same evening.",
+     "times": 1
+    }
+   ]
+  }
+ }
+}

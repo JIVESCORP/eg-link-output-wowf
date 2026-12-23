@@ -171,6 +171,18 @@
   ],
   "npc:11033": [
    {
+    "broadcastTextIds": [
+     11969
+    ],
+    "sexes": {
+     "female": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "I'm what you call a capitalist, $r.",
+    "times": 2
+   },
+   {
     "sexes": {
      "male": 1
     },
@@ -186,12 +198,12 @@
     ],
     "sexes": {
      "female": 3,
-     "male": 6
+     "male": 7
     },
-    "sources": 2,
+    "sources": 3,
     "template": "broadcastText",
     "text": "The plaguelands are an excellent place to strike against the Scourge!",
-    "times": 9
+    "times": 10
    }
   ],
   "npc:11036": [
@@ -220,6 +232,16 @@
     "sources": 1,
     "template": "broadcastText",
     "text": "With the cauldrons breeched, we are now able to introduce the counter agent into the environment.  This should give the scourge a taste of their own medicine, as it were!$B$BCheck with Apothecary Dithers on information regarding the reagents needed to use in the cauldrons.  I will be handling all information reports on how we are doing overall in turning the plague against the Scourge!",
+    "times": 1
+   }
+  ],
+  "npc:11067": [
+   {
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "text": "I do not have time to waste, stranger. State your business or be off!",
     "times": 1
    }
   ],
@@ -313,13 +335,13 @@
      6882
     ],
     "sexes": {
-     "female": 2,
-     "male": 12
+     "female": 3,
+     "male": 13
     },
-    "sources": 2,
+    "sources": 3,
     "template": "broadcastText",
     "text": "Greetings, $c.  I am Miranda Breechlock - one of but a few authorized equipment and materiel quartermasters for the Dawn.$B$BAs you fight evil under our commission - all the while earning our respect and trust - you'll earn valor tokens from Duke Zverenhoff.  Tokens serve two purposes: use them to gain increased standing within our ranks, or use them as tender in acquiring special items.$B$BAs you improve your standing with the Dawn, you'll discover that more items will be made available to you.",
-    "times": 14
+    "times": 16
    }
   ],
   "npc:11556": [
@@ -362,6 +384,16 @@
     "template": "broadcastText",
     "text": "My family worked  the Northridge Lumber Mill in what's now Western Plaguelands. They were dedicated to the Dumah family, and now the Scarlet Crusade have taken it over along with all of Hearthglen!$B$BI will not rest until those zealots are wiped from Azeroth.",
     "times": 2
+   }
+  ],
+  "npc:11800": [
+   {
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "text": "Would you like a flight to Rut'theran Village, courtesy of the Cenarion Circle?",
+    "times": 1
    }
   ],
   "npc:11801": [
@@ -452,12 +484,12 @@
      10753
     ],
     "sexes": {
-     "female": 1
+     "female": 4
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 1
+    "times": 4
    }
   ],
   "npc:12617": [
@@ -466,12 +498,12 @@
      10753
     ],
     "sexes": {
-     "female": 1
+     "female": 2
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 1
+    "times": 2
    }
   ],
   "npc:12636": [
@@ -494,12 +526,12 @@
      10753
     ],
     "sexes": {
-     "male": 8
+     "male": 9
     },
     "sources": 2,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 8
+    "times": 9
    }
   ],
   "npc:12866": [
@@ -645,12 +677,12 @@
      9000
     ],
     "sexes": {
-     "male": 1
+     "male": 2
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "I am in charge of recruitment for the Frostwolf Clan. As a soldier of Frostwolf, it is your responsibility to check in with me as your rank among the clan rises.$B$BHonor and respect are earned on this frigid field.",
-    "times": 1
+    "times": 2
    }
   ],
   "npc:1387": [
@@ -659,12 +691,12 @@
      10753
     ],
     "sexes": {
-     "male": 3
+     "male": 4
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 3
+    "times": 4
    }
   ],
   "npc:1430": [
@@ -725,12 +757,13 @@
      9819
     ],
     "sexes": {
-     "female": 1
+     "female": 1,
+     "male": 2
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Burninate's the name, smithin's my game.",
-    "times": 1
+    "times": 3
    }
   ],
   "npc:14729": [
@@ -753,12 +786,12 @@
      10528
     ],
     "sexes": {
-     "male": 11
+     "male": 18
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Lok'tar $c!  We have need of your services in Alterac Valley.  Shall I add you to the lists?",
-    "times": 11
+    "times": 18
    }
   ],
   "npc:14990": [
@@ -789,18 +822,32 @@
     "times": 19
    }
   ],
+  "npc:15021": [
+   {
+    "broadcastTextIds": [
+     10431
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "We must not allow the Alliance to expand their power base in Arathi!  Even their miniscule Refuge Pointe may one day grow to threaten us.",
+    "times": 1
+   }
+  ],
   "npc:15350": [
    {
     "broadcastTextIds": [
      10863
     ],
     "sexes": {
-     "male": 12
+     "male": 18
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "War is upon us, $n.  It's time for every member of the Horde to answer the call and join the fight against the cowardly Alliance.",
-    "times": 12
+    "times": 18
    }
   ],
   "npc:1573": [
@@ -809,12 +856,12 @@
      8217
     ],
     "sexes": {
-     "female": 11
+     "female": 16
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "The Wildhammer dwarves might have fast steeds, but can those Aerie Peak gryphons stand the heat of The Great Forge?  I think not!",
-    "times": 11
+    "times": 16
    }
   ],
   "npc:15760": [
@@ -828,6 +875,14 @@
     "sources": 1,
     "template": "broadcastText",
     "text": "I wish you a happy holiday, friend!",
+    "times": 1
+   },
+   {
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "text": "Season's greetings, and peace to you!",
     "times": 1
    }
   ],
@@ -879,12 +934,12 @@
      11831
     ],
     "sexes": {
-     "male": 4
+     "male": 5
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Welcome back, $n. Have I mentioned how good it is to have someone to talk to?$B$BAlright then, let's get down to business. What's next that we have to do?",
-    "times": 4
+    "times": 5
    },
    {
     "broadcastTextIds": [
@@ -917,12 +972,13 @@
      10753
     ],
     "sexes": {
+     "female": 1,
      "male": 2
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 2
+    "times": 3
    }
   ],
   "npc:1651": [
@@ -973,13 +1029,13 @@
      276311
     ],
     "sexes": {
-     "female": 4,
+     "female": 8,
      "male": 7
     },
     "sources": 3,
     "template": "broadcastText",
     "text": "Impulse purchases are the most fun kind of purchases!",
-    "times": 11
+    "times": 15
    }
   ],
   "npc:2299": [
@@ -1016,12 +1072,12 @@
      11904
     ],
     "sexes": {
-     "female": 3
+     "female": 4
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Try not to draw too much attention, I'm waiting for the King to grant me audience.  Not that I mind waiting, I feel pretty safe around all these burly guards.",
-    "times": 3
+    "times": 4
    }
   ],
   "npc:2389": [
@@ -1030,12 +1086,13 @@
      10753
     ],
     "sexes": {
-     "female": 1
+     "female": 1,
+     "male": 1
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 1
+    "times": 2
    }
   ],
   "npc:2425": [
@@ -1051,6 +1108,20 @@
     "template": "broadcastText",
     "text": "Do not presume to speak to me as though you are my equal, $c. Sylvanas is my queen, and I will do as she bids.$B$BIf you do not show the proper respect, I assure you, we can find a more than suitable place for you in the Nether.$B$BBut there is no reason we cannot have words if you wish to aid the Dark Lady...",
     "times": 9
+   }
+  ],
+  "npc:243855": [
+   {
+    "broadcastTextIds": [
+     303452
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "I am Toron Rockhoof, and I serve as the smith for all tasks here at the summit.\r\n\r\nRecently, matters have become... tense. I do not usually involve myself in politics, but it seems that there is a good deal of mistrust. Several druids have left to join a new faction, following one who calls himself the Wild King.\r\n\r\nIf the other druids do not sort out their problems, they may not be able to keep the summit protected!",
+    "times": 1
    }
   ],
   "npc:2457": [
@@ -1390,6 +1461,20 @@
     "times": 5
    }
   ],
+  "npc:263645": [
+   {
+    "broadcastTextIds": [
+     317058
+    ],
+    "sexes": {
+     "male": 3
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Well, well... are you ready to fight for the Horde in Darkspear Islands?",
+    "times": 3
+   }
+  ],
   "npc:264078": [
    {
     "broadcastTextIds": [
@@ -1402,6 +1487,16 @@
     "template": "broadcastText",
     "text": "It is my honor to handle supply and provisioning for the Earthen Ring. \r\n\r\nMy stock is limited at present, but check back with me often and I may have new equipment and supplies available for purchase.",
     "times": 3
+   }
+  ],
+  "npc:264797": [
+   {
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "text": "<Aisarra looks you over with a subtle nod of her head, but says nothing.>",
+    "times": 1
    }
   ],
   "npc:266484": [
@@ -1595,6 +1690,20 @@
     "times": 3
    }
   ],
+  "npc:270581": [
+   {
+    "broadcastTextIds": [
+     321055
+    ],
+    "sexes": {
+     "female": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Greetings, $c.\r\n\r\nI can show you how to weave magic about yourself to change the appearance of your equipment, if you so desire. Do you wish to utilize my services?",
+    "times": 2
+   }
+  ],
   "npc:270582": [
    {
     "broadcastTextIds": [
@@ -1623,6 +1732,56 @@
     "times": 8
    }
   ],
+  "npc:276730": [
+   {
+    "broadcastTextIds": [
+     327773
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "<As you near this saber, it growls menacingly. Its long tail lashes behind it.\r\n\r\nIt bares its teeth while digging its nails into the soft earth. It would seem its temperament is as stormy as its namesake.\r\n\r\nIt gently sniffs the air around you, then after a moment, huffs. It seems impressed when you stand your ground.\r\n\r\nIt seems this saber senses your determination and approves. It will accept you as a worthy rider and champion, should you choose it.>",
+    "times": 1
+   },
+   {
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "text": "<The saber lets out a low grumble, clearly not pleased at being woken from its nap.>",
+    "times": 1
+   }
+  ],
+  "npc:276731": [
+   {
+    "broadcastTextIds": [
+     327778
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "<The great cat stretches its long, nimble legs as you approach, making no sound with the motion.\r\n\r\nIt shakes its head, the armor on its body fitting it snugly so as to also be completely silent with its movements.\r\n\r\nIt watches you closely, as it flexes its sharp claws. This silent saber eyes you and sniffs the air around you.\r\n\r\nIn a slight bow it inclines its head toward you, impressed with all you have accomplished. It seems to have found you a worthy champion and rider should you choose it.>",
+    "times": 1
+   }
+  ],
+  "npc:276732": [
+   {
+    "broadcastTextIds": [
+     327780
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "<As you approach, the saber turns its great head to regard you.\r\n\r\nThrough the glowing visor of its helm, you can feel its piercing eyes evaluating you. It stands stock-still, the rustling of its fur in the gentle Teldrassil wind being the only movement. It almost seems as if it can sense how you have grown, and all the adventures and trials you have overcome.\r\n\r\nAfter a long moment, it lets out a low growl and inclines its armored head.\r\n\r\nIt would appear this saber has accepted you as both a stalwart champion and confident rider should you choose it.>",
+    "times": 1
+   }
+  ],
   "npc:281400": [
    {
     "broadcastTextIds": [
@@ -1644,12 +1803,12 @@
      10753
     ],
     "sexes": {
-     "male": 1
+     "male": 2
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 1
+    "times": 2
    }
   ],
   "npc:2859": [
@@ -1782,12 +1941,12 @@
      9841
     ],
     "sexes": {
-     "male": 5
+     "male": 8
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "As long as those dwarves stay over there we'll have no trouble.  Where are you heading $n?",
-    "times": 5
+    "times": 8
    }
   ],
   "npc:3309": [
@@ -1834,12 +1993,12 @@
      8122
     ],
     "sexes": {
-     "male": 27
+     "male": 34
     },
     "sources": 2,
     "template": "broadcastText",
     "text": "You haven't lived until you've looked down on the world from the back of a wind rider.",
-    "times": 27
+    "times": 34
    }
   ],
   "npc:3318": [
@@ -1920,7 +2079,29 @@
     "times": 1
    }
   ],
+  "npc:347": [
+   {
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "text": "The Stormpike Guard must be destroyed!  Ready for Alterac Valley $c?",
+    "times": 1
+   }
+  ],
   "npc:352": [
+   {
+    "broadcastTextIds": [
+     3408
+    ],
+    "sexes": {
+     "female": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "These great beasts know paths that ye can't find on foot, they'll get ye there fast and maybe show ye something new at the same time.",
+    "times": 2
+   },
    {
     "broadcastTextIds": [
      3407
@@ -1932,18 +2113,6 @@
     "template": "broadcastText",
     "text": "Where is it ye would like to go $g lad : lass;? For just a few coin my Gryphons can get ye there faster than even the swiftest horse.",
     "times": 2
-   },
-   {
-    "broadcastTextIds": [
-     3408
-    ],
-    "sexes": {
-     "female": 1
-    },
-    "sources": 1,
-    "template": "broadcastText",
-    "text": "These great beasts know paths that ye can't find on foot, they'll get ye there fast and maybe show ye something new at the same time.",
-    "times": 1
    }
   ],
   "npc:3549": [
@@ -2008,12 +2177,26 @@
      8095
     ],
     "sexes": {
-     "male": 20
+     "male": 25
     },
     "sources": 2,
     "template": "broadcastText",
     "text": "How may I be of service?",
-    "times": 20
+    "times": 25
+   }
+  ],
+  "npc:4556": [
+   {
+    "broadcastTextIds": [
+     8096
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Greetings, and welcome.  I am not very good at smiling, but trust me; I am happy to serve you.",
+    "times": 2
    }
   ],
   "npc:4568": [
@@ -2027,6 +2210,16 @@
     "sources": 1,
     "template": "broadcastText",
     "text": "Greetings.  I'm an undead mage trainer, and you're a mage.",
+    "times": 3
+   }
+  ],
+  "npc:4730": [
+   {
+    "sexes": {
+     "female": 3
+    },
+    "sources": 1,
+    "text": "Hello, friend! I would be happy to offer you a riding saber, but first you should train with Jartsam over there. These fearless creatures are not easily ridden, but once you know how to ride one you will not find a better companion.",
     "times": 3
    }
   ],
@@ -2058,6 +2251,16 @@
     "times": 4
    }
   ],
+  "npc:4753": [
+   {
+    "sexes": {
+     "female": 2
+    },
+    "sources": 1,
+    "text": "I can teach you the finer points of Tiger Riding, provided you have enough gold to cover the lesson!",
+    "times": 2
+   }
+  ],
   "npc:4773": [
    {
     "broadcastTextIds": [
@@ -2086,6 +2289,52 @@
     "times": 3
    }
   ],
+  "npc:5353": [
+   {
+    "sexes": {
+     "male": 3
+    },
+    "sources": 1,
+    "text": "I know who you are, $N.  Fate and forces beyond that have brought you to me for a reason, and it is one I take no pleasure in being a part of.  There are many decisions you will make in the coming times, and I hope you are wise enough to make the correct ones.\n\nBelieve me, skyborne, when I tell you this - there are correct choices.",
+    "times": 3
+   },
+   {
+    "broadcastTextIds": [
+     4479
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "The fact that you are here is a first step... a correct choice if you will, in aiding Ysera's Dragonflight.$B$BYou may be here for purely the lure of personal gain, or you may be here because you are morally compelled.  Neither reason is important on its own, but both are in fact critical to this end: The agony that Eranikus endures is what rousted me from my Dream, and it is now my charge to see his torment ended.  I now ask you to aid me in this quest.\r\n",
+    "times": 1
+   },
+   {
+    "broadcastTextIds": [
+     4477
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "The god that the Atal'ai trolls had brought forth is to blame for this.  We destroyed the god's physical manifestation and sunk the temple, but the god was much stronger than even we had anticipated.  Its seed of corruption ran deep, twisting everything in its path.$B$BEranikus was charged to watch over the sunken temple to ensure that neither the simple Atal'ai nor their god would rise again.  He was an unwitting victim of this corruption, and we in underestimating its potency.",
+    "times": 1
+   },
+   {
+    "broadcastTextIds": [
+     4475
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "You know I do, mortal; I am abandoning a fair number of pretenses here, and I recommend you do the same.$B$BYou have come here clearly because you know that what you possess, garnered from your actions within the Sunken Temple of the Atal'Hakkar, has brought you to me for a purpose.  This purpose is to put my associate... my brother, to rest.  He is trapped within a nightmare within the Dream itself.  He cannot break free alone.",
+    "times": 1
+   }
+  ],
   "npc:5396": [
    {
     "broadcastTextIds": [
@@ -2111,6 +2360,20 @@
     "sources": 1,
     "template": "broadcastText",
     "text": "I trust the Light is with you, $n. Is there something that I can I help you with?",
+    "times": 1
+   }
+  ],
+  "npc:5595": [
+   {
+    "broadcastTextIds": [
+     5077
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "What do ye need directions to?",
     "times": 1
    }
   ],
@@ -2192,12 +2455,12 @@
      10753
     ],
     "sexes": {
-     "male": 1
+     "male": 2
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Where would you like to fly to?",
-    "times": 1
+    "times": 2
    }
   ],
   "npc:6491": [
@@ -2207,12 +2470,12 @@
     ],
     "sexes": {
      "female": 2,
-     "male": 2
+     "male": 3
     },
     "sources": 3,
     "template": "broadcastText",
     "text": "It is not yet your time. I shall aid your journey back to the realm of the living... for a price.",
-    "times": 4
+    "times": 5
    }
   ],
   "npc:6740": [
@@ -2240,6 +2503,32 @@
     "sources": 1,
     "template": "broadcastText",
     "text": "Rest your weary bones for a spell.",
+    "times": 1
+   }
+  ],
+  "npc:68": [
+   {
+    "broadcastTextIds": [
+     320586
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Go to the Mage Quarter and seek out Fyrenz Stargazer, just northwest of the mage tower.",
+    "times": 1
+   },
+   {
+    "broadcastTextIds": [
+     2974
+    ],
+    "sexes": {
+     "female": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "What do you need directions to?",
     "times": 1
    }
   ],
@@ -2325,6 +2614,20 @@
     "template": "broadcastText",
     "text": "Belgrom sent us here from Orgrimmar to aid him in an unwise alliance, but if his gamble pays off it will be to the great benefit of all the Horde.$B$BMany orcs have perished due to his lust for riches and women. Still, he commands us, and our honor dictates we make the best of this situation.",
     "times": 1
+   }
+  ],
+  "npc:8579": [
+   {
+    "broadcastTextIds": [
+     4563
+    ],
+    "sexes": {
+     "female": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Through my studies, I see that defeating the god Hakkar's avatar has weakened him.  But the bulk of his strength remains, lurking at the far end of the Nether.$B$BYou have defeated his avatar once, $n.  Perhaps if you defeat it again you can further weaken the god so that, one day, we might face his true self.$B$BI have prepared a spell that you may use to again summon an avatar of Hakkar within the Sanctum of the Fallen God.  Do you want to confront it once again?",
+    "times": 2
    }
   ],
   "npc:8587": [
@@ -2474,11 +2777,12 @@
   "npc:11039": [
    {
     "sexes": {
+     "female": 3,
      "male": 112
     },
-    "sources": 1,
+    "sources": 2,
     "text": "Greetings, $N. I am Duke Nicholas Zverenhoff of the Argent Dawn.",
-    "times": 112
+    "times": 115
    }
   ],
   "npc:2055": [
@@ -2707,7 +3011,7 @@
   "clientBuild": "1.60.1.71542",
   "collectedOn": {
    "first": "2026-12-19",
-   "last": "2026-12-22"
+   "last": "2026-12-23"
   },
   "dataset": "texts",
   "license": "CC BY 4.0",
@@ -4880,6 +5184,62 @@
     }
    ]
   },
+  "3374": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "You engage the Oathstone, and Itharius speaks directly to your mind through the stone.$B$B\"By accepting the charge placed in this Oathstone, you agree to aid my cause and the cause of Ysera's Dragonflight in redeeming the corrupted soul of Eranikus.  The first sacrifice, one of many you and I will no doubt make, will be to relinquish the gem to me that has chained what free-willed part of Eranikus' psyche remains.\"$B$B\"Do this $n, and we will work together to redeem a soul worthy of redemption.\"",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:5353": 1
+     },
+     "text": "You have made your choice, and so it begins.  Your choices have been, to date, what I would consider to be the correct ones; your actions and deeds henceforth will determine whether this is to continue.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Bring the Oathstone of Ysera's Dragonflight and the Chained Essence of Eranikus to Itharius in the Swamp of Sorrows.  It is there that you will make your choice to aid Ysera's Dragonflight or not.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:5353": 1
+     },
+     "text": "Here we are $N, at yet another crossroads.  The time has come to make another choice.  What choice do you make, mortal?",
+     "times": 1
+    }
+   ]
+  },
   "3503": {
    "complete": [
     {
@@ -4921,6 +5281,36 @@
      },
      "template": "questCache",
      "text": "Kill $1oa Blood Elf Reclaimers and $2oa Blood Elf Surveyors, then find the source of Rimtori's power.",
+     "times": 1
+    }
+   ]
+  },
+  "3512": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:5353": 1
+     },
+     "template": "questCache",
+     "text": "$n, our first step will be to devise a method to speak with Eranikus through the gem.  He lies in a precarious state between sleep and death now, twisted within a weave of nightmares.  Though the essence you have given me is badly tainted, there is a chance we can reach him.$B$BTravel far to the icy lands of eastern Winterspring and seek one of our mortal allies, Umbranse the Spiritspeaker.  He is a human medium who speaks for the dead.  Though Eranikus is not truly dead, he may be of aid to us still.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:5353": 1
+     },
+     "template": "questCache",
+     "text": "Travel to the eastern part of Winterspring and speak with Umbranse the Spiritspeaker.",
      "times": 1
     }
    ]
@@ -5351,6 +5741,64 @@
      },
      "template": "questCache",
      "text": "Use the Eggscilloscope Prototype on an egg in the Rookery.",
+     "times": 1
+    }
+   ]
+  },
+  "4742": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "text": "<Vaelan's image blurs for a moment.>\n\n<The pieces that you had collected have disappeared.>\n\nThe Unforged Seal of Ascension is now ready. It is time for the final step.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "text": "Courage and patience above all else, mortal!\r\n",
+     "times": 1
+    }
+   ]
+  },
+  "4743": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Few of the black dragonkin, outside of those in the upper citadel, have the ability to forge the seal with their own flaming breath. Wyrmthalak is one such dragonkin, but his will is unbreakable.$B$BYou must travel to the Wyrmbog in Dustwallow Marsh. It is there that you will find an ancient drake known as Emberstrife. You must break his will, $n. Break it and use this orb on his weakened form. You will have scant seconds to control his mind and fan the flames that will forge the seal.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Travel to the Wyrmbog in Dustwallow Marsh. Find the ancient drake, Emberstrife and beat him without mercy until his will is broken.$B$BIt is at that moment which you must place the Unforged Seal of Ascension before the great beast. You must then be quick to use the Orb of Draconic Energy on his weakened form and claim dominion over his mental faculties. Control the beast and force the Flames of the Black Dragonflight upon the Unforged Seal of Ascension!",
      "times": 1
     }
    ]
@@ -5860,27 +6308,29 @@
    "complete": [
     {
      "sexes": {
+      "female": 1,
       "male": 1
      },
-     "sources": 1,
+     "sources": 2,
      "speakers": {
-      "npc:11033": 1
+      "npc:11033": 2
      },
      "text": "Oh sweet, sweet stogie, how I have missed you...",
-     "times": 1
+     "times": 2
     }
    ],
    "progress": [
     {
      "sexes": {
+      "female": 1,
       "male": 1
      },
-     "sources": 1,
+     "sources": 2,
      "speakers": {
-      "npc:11033": 1
+      "npc:11033": 2
      },
      "text": "I can't take it, $N! You gotta help me! I'm dying!\r\n",
-     "times": 1
+     "times": 2
     }
    ]
   },
@@ -5943,30 +6393,60 @@
    ]
   },
   "5262": {
-   "complete": [
+   "accept": [
     {
      "sexes": {
-      "male": 1
+      "female": 1
      },
      "sources": 1,
      "speakers": {
-      "npc:11039": 1
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "You try and gather your thoughts as the dust settles across the chamber. You go over the events that just transpired and still cannot comprehend the gravity of the situation.$B$BThe Grand Crusader of the Scarlet Crusade a demon? And not just any demon but brother to Varimathras, arch lord of the Undercity?$B$BYou carefully stow the severed head of the dreadlord into your pack. Surely, none would believe the tale you would tell without proof.$B$BDuke Nicholas Zverenhoff must be told at once!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1,
+      "male": 1
+     },
+     "sources": 2,
+     "speakers": {
+      "npc:11039": 2
      },
      "text": "What will this mean to the Crusade? Could it be possible that they have been under the control of this demon? Unwittingly serving as the pawns to a greater evil?",
+     "times": 2
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Take the Head of Balnazzar to Duke Nicholas Zverenhoff in the Eastern Plaguelands.",
      "times": 1
     }
    ],
    "progress": [
     {
      "sexes": {
+      "female": 1,
       "male": 1
      },
-     "sources": 1,
+     "sources": 2,
      "speakers": {
-      "npc:11039": 1
+      "npc:11039": 2
      },
      "text": "What have you got there, $N?",
-     "times": 1
+     "times": 2
     }
    ]
   },
@@ -5974,15 +6454,16 @@
    "accept": [
     {
      "sexes": {
+      "female": 1,
       "male": 1
      },
-     "sources": 1,
+     "sources": 2,
      "speakers": {
-      "npc:11039": 1
+      "npc:11039": 2
      },
      "template": "questCache",
      "text": "You display a natural aptitude for destruction and you follow orders. It is rare to see the two coexist. I am beginning to think that you may make an excellent vehicle of divine justice.$B$B<Zverenhoff clasps his hands together in front of his face.>$B$BKel'Thuzad's errand boy rules over Stratholme. Prove to me that you are a champion - my champion. Destroy Baron Rivendare and return to me with his head. \r\n",
-     "times": 1
+     "times": 2
     }
    ],
    "complete": [
@@ -6001,15 +6482,16 @@
    "objectives": [
     {
      "sexes": {
+      "female": 1,
       "male": 1
      },
-     "sources": 1,
+     "sources": 2,
      "speakers": {
-      "npc:11039": 1
+      "npc:11039": 2
      },
      "template": "questCache",
      "text": "Venture to Stratholme and destroy Baron Rivendare. Take his head and return to Duke Nicholas Zverenhoff.\r\n",
-     "times": 1
+     "times": 2
     }
    ],
    "progress": [
@@ -6885,14 +7367,14 @@
     {
      "sexes": {
       "female": 1,
-      "male": 1
+      "male": 2
      },
-     "sources": 2,
+     "sources": 3,
      "speakers": {
-      "npc:11035": 2
+      "npc:11035": 3
      },
      "text": "Excellent!  This will be invaluable in my continued studies of the machinations of the Scourge.  Thank you, $N, and if you find more of these scales please bring them to me!",
-     "times": 2
+     "times": 3
     }
    ],
    "objectives": [
@@ -6914,14 +7396,14 @@
     {
      "sexes": {
       "female": 1,
-      "male": 1
+      "male": 2
      },
-     "sources": 2,
+     "sources": 3,
      "speakers": {
-      "npc:11035": 2
+      "npc:11035": 3
      },
      "text": "$N, do you have something to show me?",
-     "times": 2
+     "times": 3
     }
    ]
   },
@@ -7368,6 +7850,34 @@
     }
    ]
   },
+  "7165": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:13840": 1
+     },
+     "text": "<Warmaster Laggrond roars.>\n\nThey have already begun telling tales of your deeds, soldier. The Stormpike shakes in fear when your name is uttered. Carry on!",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:13840": 1
+     },
+     "text": "So many slain. Blood drenches the fields. Yet... You live... You have persevered. You have led our armies to many victories. For this, then, soldier, you have earned a new rank.\n\nPresent your insignia.",
+     "times": 1
+    }
+   ]
+  },
   "7224": {
    "accept": [
     {
@@ -7424,6 +7934,49 @@
     }
    ]
   },
+  "7281": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Tragic... My brother faces me on the field of battle: A commander for the Stormpike.$B$BOf the four Stormpike Commanders, he is undoubtedly the most dangerous. Perhaps if he is slain, the Banshee Queen could turn him as she did me - show him the error of his ways...$B$BDeep within enemy territory you will find my brother. Slay him and return to me. I trust that you are capable of completing this mission, soldier.$B$BAnd soldier, do not go alone.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "text": "Your heroics will not go unnoticed, $N.\n\nI must waste no time if he is to be saved. Sylvanas must be contacted!\r\n",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Travel into Stormpike territory and slay Commander Karl Philips. Return to Commander Louis Philips when the task is complete.\r\n",
+     "times": 1
+    }
+   ]
+  },
   "7302": {
    "complete": [
     {
@@ -7435,6 +7988,34 @@
       "none": 1
      },
      "text": "Well done! The information you recovered will be invaluable to our cause.",
+     "times": 1
+    }
+   ]
+  },
+  "7441": {
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:14355": 1
+     },
+     "text": "You have found it! A curse upon that miserable imp. Alas, my material possessions are meager at best. You may choose from what I have to offer.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:14355": 1
+     },
+     "text": "I regret nothing, stranger. The Queen has long since passed. The works of the Shen'Dralar have been marred by the madness of Prince Tortheldrin. I seek only freedom... Escape...",
      "times": 1
     }
    ]
@@ -7542,6 +8123,19 @@
      "times": 1
     }
    ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:15021": 1
+     },
+     "text": "A Defiler scout came to me with a report of your success, $N.  Well done.\n\nAs you will learn, to win the battle for Arathi Basin, we must be ever vigilant and crush any attempts at Alliance expansion.  Do this, and our victory here is ensured.",
+     "times": 1
+    }
+   ],
    "objectives": [
     {
      "sexes": {
@@ -7591,27 +8185,27 @@
    "complete": [
     {
      "sexes": {
-      "male": 5
+      "male": 8
      },
      "sources": 1,
      "speakers": {
-      "npc:15350": 5
+      "npc:15350": 8
      },
      "text": "Good work, $N!  You should be proud of yourself.  The Alliance invaders must be expelled from Alterac!",
-     "times": 5
+     "times": 8
     }
    ],
    "progress": [
     {
      "sexes": {
-      "male": 6
+      "male": 9
      },
      "sources": 1,
      "speakers": {
-      "npc:15350": 6
+      "npc:15350": 9
      },
      "text": "The battle for Alterac rages on!  You must return to Alterac Valley and once more drive the invaders out of Frostwolf territory, $N!",
-     "times": 6
+     "times": 9
     }
    ]
   },
@@ -8465,6 +9059,19 @@
      "times": 1
     }
    ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16033": 1
+     },
+     "text": "Thank you for helping Mor Grayhoof, $N. Another spirit rests in peace, and we now have the reassembled amulet! But we still have the hardest test ahead of us.\n\nIn order for the brazier to be attuned to calling forth Lord Valthalak, there are a few more items that need to be gathered and brought back to me here.",
+     "times": 1
+    }
+   ],
    "objectives": [
     {
      "sexes": {
@@ -8476,6 +9083,64 @@
      },
      "template": "questCache",
      "text": "Use the Brazier of Beckoning to summon forth the spirit of Mor Grayhoof and slay him. Return to Bodley inside Blackrock Mountain with the recombined Lord Valthalak's Amulet and the Brazier of Beckoning.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16033": 1
+     },
+     "text": "Then it is done? You have retrieved the Right Piece of Lord Valthalak's Amulet, recombined the amulet into one whole, and finally put to rest the spirit of my old companion, Mor Grayhoof?",
+     "times": 1
+    }
+   ]
+  },
+  "8994": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16033": 1
+     },
+     "template": "questCache",
+     "text": "We're nearly there, $c. All that is left is to retrieve a few more components so that I can attune the brazier and enable it to beckon forth Lord Valthalak.$B$BTo begin I must ask you to journey forth into Blackrock Spire and slay the orcs therein. They wear bracers that contain trace metals that I will need, so I'll need more than a few to extract the right amount out of them. Then, to complete the imbuing process, you'll need to bring me a Flask of Supreme Power.$B$BGood luck, $n!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:16033": 1
+     },
+     "template": "questCache",
+     "text": "Gather 40 Blackrock Bracers and acquire a Flask of Supreme Power. Return them to Bodley inside Blackrock Mountain.",
+     "times": 1
+    }
+   ]
+  },
+  "78150": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:211022": 1
+     },
+     "text": "Thanks to your donations, the library is thriving.\r\n\r\nPlease, take this.",
      "times": 1
     }
    ]
@@ -9507,6 +10172,118 @@
     }
    ]
   },
+  "94346": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:257743": 1
+     },
+     "text": "My headband? In truth, I did not expect this order of all things to be filled, especially with such consideration for time. Prior to this, I have only requested things that Karazhan at large would benefit from, or on behalf of others needing tools for their trade.\r\n\r\n... Do you think a crafting order for a new mattress would be fulfilled, too?",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:257743": 1
+     },
+     "text": "Greetings, I hope you are the courier I was expecting, else I am afraid you will have to turn around and return home.",
+     "times": 1
+    }
+   ]
+  },
+  "94347": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11536": 1
+     },
+     "text": "Good, our first shipment! Small as it may be, we take all we can get around here.\r\n\r\nI hope to see you or your associates again soon. If you keep the goods coming, I'll keep the payment flowing.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:11536": 1
+     },
+     "text": "Supplies are runnin' low. Still have plenty available if you have earned your rank, but don't be expecting any discounts.",
+     "times": 1
+    }
+   ]
+  },
+  "94350": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "<Penned in faded ink, the note is requesting $2oa Runic Leather Bracers, along with information about delivery location and payment. At the bottom appears text denoting this writ is transferable.>",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:262016": 1
+     },
+     "text": "<It would appear your delivery arrived too late, though perhaps it is of some comfort that the body has clearly been here for quite some time. The likelihood of you arriving before her demise is slim to none.\r\n\r\nRegardless, you are left with an item you otherwise have no use for, and a $r $c like yourself must sometimes resort to desperate measures for your own survival. Who is going to argue you taking your deserved earnings?>",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:262016": 1
+     },
+     "text": "<The body before you is motionless.>",
+     "times": 1
+    }
+   ]
+  },
   "94357": {
    "accept": [
     {
@@ -9533,6 +10310,62 @@
      },
      "template": "questCache",
      "text": "Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",
+     "times": 1
+    }
+   ]
+  },
+  "94360": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "<Penned in faded ink, the note is requesting $2oa Soul Pouch, along with information about delivery location and payment. At the bottom appears text denoting this writ is transferable.>",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:262044": 1
+     },
+     "text": "Master will be pleased! Big pouch for shards. You smart for giving pouch. Would eat you otherwise!\r\n\r\n<The imp fiendishly licks his lips.>\r\n\r\nStill want eat you. Leave before change mind!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 1
+     },
+     "template": "questCache",
+     "text": "Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:262044": 1
+     },
+     "text": "Master gone! You got deal? Quick, quick, must seal deal!",
      "times": 1
     }
    ]
@@ -10424,6 +11257,66 @@
      },
      "template": "questCache",
      "text": "Gather $1oa Marsh Gas Vials for Sleebo Fizzlespout.",
+     "times": 1
+    }
+   ]
+  },
+  "96087": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1,
+      "male": 1
+     },
+     "sources": 2,
+     "speakers": {
+      "none": 1,
+      "npc:227853": 1
+     },
+     "template": "questCache",
+     "text": "A group of historians contracted me to recover records of the great plague. Prove who's guilty and who's not or some such. Acquire a few of these records for me, and I'll reward you generously.\r\n\r\nRetrieve the Headmaster's Records from Darkmaster Gandling in the Scholomance, Grain Shipment Orders from Baron Rivendare in the ever-burning city of Stratholme, and Dathrohan's Correspondence from Grand Crusader Saidan Dathrohan in the Scarlet Bastion of Stratholme.",
+     "times": 2
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:227853": 1
+     },
+     "text": "Well done. My buyers will pay well for these. Enjoy the spoils!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1,
+      "male": 1
+     },
+     "sources": 2,
+     "speakers": {
+      "none": 1,
+      "npc:227853": 1
+     },
+     "template": "questCache",
+     "text": "Acquire Headmaster's Records from Darkmaster Gandling, Grain Shipment Orders from Baron Rivendare, and Dathrohan's Correspondence from Grand Crusader Saidan Dathrohan, and bring them to Pix Xizzix in Booty Bay.",
+     "times": 2
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:227853": 1
+     },
+     "text": "You fetch me those records yet?",
      "times": 1
     }
    ]
@@ -11612,6 +12505,92 @@
       "npc:1495": 1
      },
      "text": "Have you dealt with our little problem?",
+     "times": 1
+    }
+   ]
+  },
+  "99205": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4753": 1
+     },
+     "template": "questCache",
+     "text": "You've returned, $n. Very good. It's time to learn to ride a proper mount, your armored sabercat.\r\n\r\nLelanai will provide you with a free mount once ye have trained with me, and after you will be able to purchase any additional mounts ye would like. There are many creatures out in the world, and each requires their own riding skill, but you will have to find trainers for each.\r\n\r\nSpeak to me when you have enough coin, and I will teach you all I know about riding sabers.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4730": 1
+     },
+     "text": "Greetings again, $c. Your training is now complete. \r\n\r\nLet's get you your first armored saber.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4753": 1
+     },
+     "template": "questCache",
+     "text": "Learn the Journeyman Riding skill from Jartsam.",
+     "times": 1
+    }
+   ]
+  },
+  "99214": {
+   "accept": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4730": 1
+     },
+     "template": "questCache",
+     "text": "Greetings, friend! I am pleased to see you again. Today you have enough experience and aptitude to bond with our fastest and fiercest sabers.\r\n\r\nThese sabers are, of course, extremely intelligent and fiercely loyal to their bonded rider. You won't find a more noble and steadfast companion.\r\n\r\nAs such, you have an important choice to make. You and your saber will traverse the world together, so choose wisely!\r\n\r\nGo, examine the armored sabers and return to me when you have made your choice.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4730": 1
+     },
+     "text": "Excellent, $N. I can see in your eyes that you have made a choice.\r\n\r\nI am so happy to be able to provide you with one of our fine armored sabers. I must say the one you have picked seems fond of you already. I hope you will take good care of it, and it of you.\r\n\r\nMay you both go into the world with Elune's blessing.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "female": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:4730": 1
+     },
+     "template": "questCache",
+     "text": "Inspect the armored riding sabers to choose your epic mount.",
      "times": 1
     }
    ]
