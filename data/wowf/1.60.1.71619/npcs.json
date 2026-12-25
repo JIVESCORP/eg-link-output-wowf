@@ -194,6 +194,21 @@
    "sources": 1,
    "times": 3
   },
+  "143985": {
+   "name": "Mailbox",
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.448,
+     "mapY": 0.5896,
+     "uiMap": 1456,
+     "worldX": -1260.3,
+     "worldY": 49.1
+    }
+   ],
+   "sources": 1,
+   "times": 3
+  },
   "143986": {
    "name": "Mailbox",
    "positions": [
@@ -1001,6 +1016,14 @@
    "positions": [
     {
      "instance": 0,
+     "mapX": 0.659,
+     "mapY": 0.46,
+     "uiMap": 1458,
+     "worldX": 1583.5,
+     "worldY": 240.9
+    },
+    {
+     "instance": 0,
      "mapX": 0.6589,
      "mapY": 0.4518,
      "uiMap": 1458,
@@ -1014,6 +1037,14 @@
      "uiMap": 1458,
      "worldX": 1589.6,
      "worldY": 232.9
+    },
+    {
+     "instance": 0,
+     "mapX": 0.673,
+     "mapY": 0.4407,
+     "uiMap": 1458,
+     "worldX": 1595.9,
+     "worldY": 227.5
     },
     {
      "instance": 0,
@@ -1033,7 +1064,7 @@
     }
    ],
    "sources": 1,
-   "times": 8
+   "times": 14
   },
   "644437": {
    "name": "Mailbox",
@@ -1158,7 +1189,7 @@
     }
    ],
    "sources": 1,
-   "times": 35
+   "times": 37
   },
   "644441": {
    "name": "Mailbox",
@@ -1173,7 +1204,7 @@
     }
    ],
    "sources": 1,
-   "times": 4
+   "times": 8
   },
   "644488": {
    "name": "Mailbox",
@@ -1520,7 +1551,7 @@
     }
    ],
    "sources": 2,
-   "times": 30
+   "times": 33
   },
   "659159": {
    "name": "Mailbox",
@@ -1592,20 +1623,20 @@
   },
   "6741": {
    "offers": {
-    "30": 2
+    "30": 3
    },
    "sources": 1,
    "takes": {
-    "30": 1
+    "30": 2
    }
   },
   "6801": {
    "offers": {
-    "30": 1
+    "30": 2
    },
    "sources": 1,
    "takes": {
-    "30": 1
+    "30": 2
    }
   },
   "6985": {
@@ -1616,11 +1647,11 @@
   },
   "7385": {
    "offers": {
-    "30": 1
+    "30": 2
    },
    "sources": 1,
    "takes": {
-    "30": 1
+    "30": 2
    }
   },
   "8995": {
@@ -1641,7 +1672,7 @@
   "clientBuild": "1.60.1.71619",
   "collectedOn": {
    "first": "2026-12-23",
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   "dataset": "npcs",
   "license": "CC BY 4.0",
@@ -1650,12 +1681,42 @@
   "sources": 6
  },
  "npcs": {
+  "347": {
+   "interactions": [
+    "BattleMaster",
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-24",
+   "levels": [
+    60
+   ],
+   "name": "Grizzle Halfmane",
+   "options": {
+    "97703": {
+     "icon": 132051,
+     "name": "I would like to go to the battleground."
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5619,
+     "mapY": 0.8551,
+     "uiMap": 1458,
+     "worldX": 1330.6,
+     "worldY": 334.1
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 2
+  },
   "352": {
    "interactions": [
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     55
    ],
@@ -1670,15 +1731,23 @@
     {
      "instance": 0,
      "mapX": 0.7132,
-     "mapY": 0.7244,
+     "mapY": 0.7252,
      "uiMap": 1453,
-     "worldX": -8835,
-     "worldY": 483.7
+     "worldX": -8835.9,
+     "worldY": 483.8
+    },
+    {
+     "instance": 0,
+     "mapX": 0.7145,
+     "mapY": 0.721,
+     "uiMap": 1453,
+     "worldX": -8831,
+     "worldY": 481.4
     }
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 10
+   "windows": 18
   },
   "376": {
    "interactions": [
@@ -1717,6 +1786,44 @@
    "side": "Alliance",
    "sources": 1,
    "windows": 2
+  },
+  "715": {
+   "interactions": [
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-25",
+   "levels": [
+    40
+   ],
+   "name": "Hemet Nesingwary",
+   "offers": {
+    "78830": {
+     "title": "Terror of the Desert Skies"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3568,
+     "mapY": 0.1079,
+     "uiMap": 1434,
+     "worldX": -11627.9,
+     "worldY": -55.7
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "197": {
+     "title": "Raptor Mastery"
+    },
+    "78823": {
+     "title": "Terror of the Desert Skies"
+    },
+    "78830": {
+     "title": "Terror of the Desert Skies"
+    }
+   },
+   "windows": 0
   },
   "1284": {
    "interactions": [
@@ -1815,7 +1922,7 @@
    "interactions": [
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     15
    ],
@@ -1823,6 +1930,9 @@
    "offers": {
     "298": {
      "title": "Excavation Progress Report"
+    },
+    "704": {
+     "title": "Agmond's Fate"
     },
     "738": {
      "title": "Find Agmond"
@@ -1841,8 +1951,14 @@
    "side": "Alliance",
    "sources": 1,
    "takes": {
+    "704": {
+     "title": "Agmond's Fate"
+    },
     "707": {
      "title": "Ironband Wants You!"
+    },
+    "739": {
+     "title": "Murdaloc"
     }
    },
    "windows": 0
@@ -2008,7 +2124,7 @@
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     55
    ],
@@ -2022,23 +2138,23 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.3406,
-     "mapY": 0.5106,
+     "mapX": 0.3402,
+     "mapY": 0.5108,
      "uiMap": 1432,
-     "worldX": -5426.8,
-     "worldY": -2933.2
+     "worldX": -5427.1,
+     "worldY": -2932.1
     }
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 2
+   "windows": 4
   },
   "1573": {
    "interactions": [
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "levels": [
     55
    ],
@@ -2060,8 +2176,8 @@
     }
    ],
    "side": "Alliance",
-   "sources": 1,
-   "windows": 2
+   "sources": 2,
+   "windows": 4
   },
   "2432": {
    "interactions": [
@@ -2098,7 +2214,7 @@
     "Banker",
     "Gossip"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     45
    ],
@@ -2121,7 +2237,7 @@
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 8
+   "windows": 12
   },
   "2458": {
    "interactions": [
@@ -2258,7 +2374,7 @@
    "interactions": [
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     37
    ],
@@ -2279,20 +2395,53 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.4237,
-     "mapY": 0.531,
+     "mapX": 0.4235,
+     "mapY": 0.5316,
      "uiMap": 1418,
-     "worldX": -6770.1,
-     "worldY": -3133
+     "worldX": -6771.1,
+     "worldY": -3132.7
     }
    ],
    "sources": 2,
    "takes": {
+    "703": {
+     "title": "Barbecued Buzzard Wings"
+    },
     "2418": {
      "title": "Power Stones"
     }
    },
    "windows": 0
+  },
+  "2835": {
+   "interactions": [
+    "Gossip",
+    "TaxiNode"
+   ],
+   "lastSeen": "2026-12-24",
+   "levels": [
+    55
+   ],
+   "name": "Cedrik Prose",
+   "options": {
+    "95852": {
+     "icon": 132057,
+     "name": "Show me where I can fly."
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.4581,
+     "mapY": 0.4598,
+     "uiMap": 1417,
+     "worldX": -1236.8,
+     "worldY": -2515.8
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "windows": 2
   },
   "2859": {
    "interactions": [
@@ -2348,11 +2497,19 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.5378,
-     "mapY": 0.4342,
+     "mapX": 0.5376,
+     "mapY": 0.4346,
      "uiMap": 1418,
-     "worldX": -6609.6,
-     "worldY": -3417
+     "worldX": -6610.2,
+     "worldY": -3416.5
+    },
+    {
+     "instance": 0,
+     "mapX": 0.5386,
+     "mapY": 0.4315,
+     "uiMap": 1418,
+     "worldX": -6605.2,
+     "worldY": -3418.8
     }
    ],
    "side": "Alliance",
@@ -2432,6 +2589,39 @@
    },
    "windows": 2
   },
+  "2909": {
+   "interactions": [
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-25",
+   "levels": [
+    40
+   ],
+   "name": "Hammertoe Grez",
+   "offers": {
+    "722": {
+     "title": "Amulet of Secrets"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3794,
+     "mapY": 0.1072,
+     "uiMap": 1418,
+     "worldX": -6067.3,
+     "worldY": -3022.9
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "takes": {
+    "721": {
+     "title": "A Sign of Hope"
+    }
+   },
+   "windows": 0
+  },
   "2910": {
    "interactions": [
     "QuestGiver"
@@ -2444,6 +2634,9 @@
    "offers": {
     "719": {
      "title": "A Dwarf and His Tools"
+    },
+    "721": {
+     "title": "A Sign of Hope"
     }
    },
    "positions": [
@@ -2458,6 +2651,11 @@
    ],
    "side": "Alliance",
    "sources": 1,
+   "takes": {
+    "720": {
+     "title": "A Sign of Hope"
+    }
+   },
    "windows": 0
   },
   "3309": {
@@ -2495,7 +2693,7 @@
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     55
    ],
@@ -2518,7 +2716,7 @@
    ],
    "side": "Horde",
    "sources": 2,
-   "windows": 10
+   "windows": 14
   },
   "3320": {
    "interactions": [
@@ -2571,7 +2769,7 @@
    ],
    "side": "Horde",
    "sources": 3,
-   "windows": 10
+   "windows": 12
   },
   "3838": {
    "interactions": [
@@ -2807,14 +3005,14 @@
    ],
    "side": "Horde",
    "sources": 2,
-   "windows": 13
+   "windows": 15
   },
   "4556": {
    "interactions": [
     "Gossip",
     "Merchant"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "levels": [
     30
    ],
@@ -2837,7 +3035,7 @@
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 3
+   "windows": 5
   },
   "4559": {
    "interactions": [
@@ -3569,6 +3767,14 @@
    },
    "positions": [
     {
+     "instance": 1,
+     "mapX": 0.6118,
+     "mapY": 0.3478,
+     "uiMap": 1452,
+     "worldX": 6887.1,
+     "worldY": -4660.6
+    },
+    {
      "instance": 2991,
      "mapX": 0.4112,
      "mapY": 0.2239,
@@ -3577,15 +3783,15 @@
      "worldY": 1944.2
     }
    ],
-   "sources": 1,
-   "windows": 2
+   "sources": 2,
+   "windows": 5
   },
   "6740": {
    "interactions": [
     "Gossip",
     "Merchant"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     30
    ],
@@ -3607,16 +3813,16 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.6031,
-     "mapY": 0.7537,
+     "mapX": 0.6034,
+     "mapY": 0.7543,
      "uiMap": 1453,
-     "worldX": -8868.9,
-     "worldY": 675
+     "worldX": -8869.5,
+     "worldY": 674.6
     }
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 8
+   "windows": 15
   },
   "6741": {
    "interactions": [
@@ -3727,6 +3933,43 @@
     }
    },
    "windows": 0
+  },
+  "6929": {
+   "interactions": [
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-24",
+   "levels": [
+    30
+   ],
+   "name": "Innkeeper Gryshka",
+   "options": {
+    "95571": {
+     "icon": 132053,
+     "name": "Tell me about dungeons I could explore."
+    },
+    "95573": {
+     "icon": 132052,
+     "name": "Make this inn your home."
+    },
+    "142282": {
+     "icon": 132060,
+     "name": "I would like to buy from you."
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.5394,
+     "mapY": 0.6885,
+     "uiMap": 1454,
+     "worldX": 1629.8,
+     "worldY": -4437.2
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
   },
   "7363": {
    "interactions": [
@@ -3915,7 +4158,7 @@
    "interactions": [
     "Auctioneer"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     50
    ],
@@ -3923,16 +4166,16 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.6084,
-     "mapY": 0.7141,
+     "mapX": 0.6079,
+     "mapY": 0.7143,
      "uiMap": 1453,
-     "worldX": -8823,
-     "worldY": 665.9
+     "worldX": -8823.3,
+     "worldY": 666.7
     }
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 8
+   "windows": 13
   },
   "8672": {
    "interactions": [
@@ -3979,6 +4222,29 @@
    "side": "Horde",
    "sources": 1,
    "windows": 2
+  },
+  "8674": {
+   "interactions": [
+    "Auctioneer"
+   ],
+   "lastSeen": "2026-12-24",
+   "levels": [
+    50
+   ],
+   "name": "Auctioneer Stampi",
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.4056,
+     "mapY": 0.5242,
+     "uiMap": 1456,
+     "worldX": -1214.7,
+     "worldY": 93.4
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
   },
   "8720": {
    "interactions": [
@@ -4038,22 +4304,22 @@
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.5551,
-     "mapY": 0.6488,
+     "mapX": 0.5549,
+     "mapY": 0.6489,
      "uiMap": 1454,
-     "worldX": 1667,
-     "worldY": -4459.2
+     "worldX": 1666.9,
+     "worldY": -4458.9
     }
    ],
    "side": "Horde",
    "sources": 3,
-   "windows": 23
+   "windows": 28
   },
   "9179": {
    "interactions": [
     "Merchant"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-25",
    "levels": [
     38
    ],
@@ -4061,15 +4327,15 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.4246,
+     "mapX": 0.4259,
      "mapY": 0.5268,
      "uiMap": 1418,
-     "worldX": -6763.1,
-     "worldY": -3135.5
+     "worldX": -6763.2,
+     "worldY": -3138.5
     }
    ],
-   "sources": 1,
-   "windows": 1
+   "sources": 2,
+   "windows": 2
   },
   "9856": {
    "interactions": [
@@ -4621,12 +4887,105 @@
    },
    "windows": 0
   },
+  "13219": {
+   "interactions": [
+    "Merchant"
+   ],
+   "lastSeen": "2026-12-24",
+   "levels": [
+    58
+   ],
+   "name": "Jekyll Flandring",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.6276,
+     "mapY": 0.5948,
+     "uiMap": 1416,
+     "worldX": 389.6,
+     "worldY": -973.9
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 5
+  },
+  "13420": {
+   "interactions": [
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-24",
+   "levels": [
+    30
+   ],
+   "name": "Penney Copperpinch",
+   "options": {
+    "96889": {
+     "icon": 132060,
+     "name": "Let me browse your seasonal fare."
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.5288,
+     "mapY": 0.66,
+     "uiMap": 1454,
+     "worldX": 1656.5,
+     "worldY": -4422.3
+    }
+   ],
+   "sources": 1,
+   "windows": 1
+  },
+  "13840": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-24",
+   "levels": [
+    62
+   ],
+   "name": "Warmaster Laggrond",
+   "offers": {
+    "7166": {
+     "level": 0,
+     "title": "Legendary Heroes"
+    },
+    "7167": {
+     "level": 0,
+     "title": "The Eye of Command"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.6228,
+     "mapY": 0.5905,
+     "uiMap": 1416,
+     "worldX": 397.8,
+     "worldY": -960.5
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "takes": {
+    "7166": {
+     "title": "Legendary Heroes"
+    },
+    "7167": {
+     "title": "The Eye of Command"
+    }
+   },
+   "windows": 3
+  },
   "14942": {
    "interactions": [
     "BattleMaster",
     "Gossip"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "levels": [
     60
    ],
@@ -4649,14 +5008,36 @@
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 15
+   "windows": 28
+  },
+  "14962": {
+   "interactions": [
+    "Merchant"
+   ],
+   "lastSeen": "2026-12-24",
+   "levels": [
+    60
+   ],
+   "name": "Dillord Copperpinch",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.6209,
+     "mapY": 0.5872,
+     "uiMap": 1416,
+     "worldX": 403.8,
+     "worldY": -955.2
+    }
+   ],
+   "sources": 1,
+   "windows": 2
   },
   "15350": {
    "interactions": [
     "Gossip",
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "levels": [
     60
    ],
@@ -4690,6 +5071,14 @@
    },
    "positions": [
     {
+     "instance": 0,
+     "mapX": 0.6301,
+     "mapY": 0.5989,
+     "uiMap": 1416,
+     "worldX": 382.1,
+     "worldY": -980.9
+    },
+    {
      "instance": 1,
      "mapX": 0.8052,
      "mapY": 0.3081,
@@ -4705,7 +5094,48 @@
      "title": "Invaders of Alterac Valley"
     }
    },
-   "windows": 13
+   "windows": 19
+  },
+  "15351": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-24",
+   "levels": [
+    60
+   ],
+   "name": "Alliance Brigadier General",
+   "offers": {
+    "8394": {
+     "infoId": 41,
+     "level": 49,
+     "title": "Claiming Arathi Basin"
+    },
+    "8401": {
+     "infoId": 41,
+     "level": 49,
+     "title": "Fight for Warsong Gulch"
+    },
+    "98897": {
+     "infoId": 41,
+     "level": 49,
+     "title": "Darkspear Islands Clash"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.4576,
+     "mapY": 0.4576,
+     "uiMap": 1417,
+     "worldX": -1231.6,
+     "worldY": -2514.2
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "windows": 1
   },
   "15682": {
    "interactions": [
@@ -4719,16 +5149,16 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.6779,
-     "mapY": 0.3618,
+     "mapX": 0.6794,
+     "mapY": 0.3619,
      "uiMap": 1458,
-     "worldX": 1646.4,
-     "worldY": 222.8
+     "worldX": 1646.3,
+     "worldY": 221.4
     }
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 12
+   "windows": 14
   },
   "16033": {
    "interactions": [
@@ -5775,7 +6205,8 @@
   "266861": {
    "interactions": [
     "Gossip",
-    "Merchant"
+    "Merchant",
+    "QuestGiver"
    ],
    "lastSeen": "2026-12-24",
    "levels": [
@@ -5791,15 +6222,21 @@
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.5293,
-     "mapY": 0.4036,
+     "mapX": 0.5291,
+     "mapY": 0.4037,
      "uiMap": 1452,
-     "worldX": 6623,
-     "worldY": -4074.8
+     "worldX": 6622.6,
+     "worldY": -4073.2
     }
    ],
-   "sources": 1,
-   "windows": 2
+   "sources": 2,
+   "takes": {
+    "97235": {
+     "level": 60,
+     "title": "A Ring of Gems"
+    }
+   },
+   "windows": 4
   },
   "268606": {
    "interactions": [
@@ -5811,6 +6248,12 @@
     63
    ],
    "name": "Thera Duskwhisper",
+   "offers": {
+    "97252": {
+     "level": 60,
+     "title": "Secret of the Barrow Deeps"
+    }
+   },
    "positions": [
     {
      "instance": 1,
@@ -5821,20 +6264,27 @@
      "worldY": -4074.5
     }
    ],
-   "sources": 1,
+   "sources": 2,
    "takes": {
+    "96266": {
+     "level": 60,
+     "title": "Secret of the Barrow Deeps"
+    },
+    "97252": {
+     "title": "Secret of the Barrow Deeps"
+    },
     "97267": {
      "level": 60,
      "title": "Unsullied Owl Statuette"
     }
    },
-   "windows": 1
+   "windows": 3
   },
   "269577": {
    "interactions": [
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     37
    ],
@@ -5847,15 +6297,20 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.5452,
+     "mapX": 0.5454,
      "mapY": 0.128,
      "uiMap": 1418,
      "worldX": -6101.8,
-     "worldY": -3435.3
+     "worldY": -3436
     }
    ],
    "side": "Alliance",
    "sources": 1,
+   "takes": {
+    "97617": {
+     "title": "Safety Checks"
+    }
+   },
    "windows": 0
   },
   "270582": {
@@ -5927,6 +6382,59 @@
   }
  },
  "objects": {
+  "2868": {
+   "interactions": [
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-24",
+   "name": "Crumpled Map",
+   "offers": {
+    "720": {
+     "title": "A Sign of Hope"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5309,
+     "mapY": 0.3382,
+     "uiMap": 1418,
+     "worldX": -6450.5,
+     "worldY": -3399.9
+    }
+   ],
+   "sources": 1,
+   "windows": 0
+  },
+  "2875": {
+   "interactions": [
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-24",
+   "name": "Battered Dwarven Skeleton",
+   "offers": {
+    "739": {
+     "title": "Murdaloc"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5095,
+     "mapY": 0.6234,
+     "uiMap": 1418,
+     "worldX": -6923.4,
+     "worldY": -3346.6
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "738": {
+     "title": "Find Agmond"
+    }
+   },
+   "windows": 0
+  },
   "20985": {
    "interactions": [
     "QuestGiver"
@@ -6093,6 +6601,25 @@
    "sources": 1,
    "windows": 7
   },
+  "143985": {
+   "interactions": [
+    "MailInfo"
+   ],
+   "lastSeen": "2026-12-24",
+   "name": "Mailbox",
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.4494,
+     "mapY": 0.5898,
+     "uiMap": 1456,
+     "worldX": -1260.4,
+     "worldY": 47.6
+    }
+   ],
+   "sources": 1,
+   "windows": 1
+  },
   "163313": {
    "interactions": [
     "MailInfo"
@@ -6203,6 +6730,25 @@
    },
    "windows": 0
   },
+  "556646": {
+   "interactions": [
+    "MailInfo"
+   ],
+   "lastSeen": "2026-12-24",
+   "name": "Mailbox",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.6242,
+     "mapY": 0.197,
+     "uiMap": 1424,
+     "worldX": -20.3,
+     "worldY": -930.7
+    }
+   ],
+   "sources": 1,
+   "windows": 1
+  },
   "644437": {
    "interactions": [
     "MailInfo"
@@ -6274,7 +6820,7 @@
     }
    ],
    "sources": 1,
-   "windows": 25
+   "windows": 27
   },
   "644441": {
    "interactions": [
@@ -6299,20 +6845,20 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "name": "Mailbox",
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.6772,
-     "mapY": 0.3849,
+     "mapX": 0.6803,
+     "mapY": 0.3873,
      "uiMap": 1458,
-     "worldX": 1631.6,
-     "worldY": 223.5
+     "worldX": 1630,
+     "worldY": 220.6
     }
    ],
-   "sources": 1,
-   "windows": 3
+   "sources": 2,
+   "windows": 5
   },
   "650577": {
    "interactions": [
@@ -6415,26 +6961,26 @@
     }
    ],
    "sources": 3,
-   "windows": 17
+   "windows": 20
   },
   "658970": {
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "name": "Mailbox",
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.6244,
-     "mapY": 0.4028,
+     "mapX": 0.6215,
+     "mapY": 0.4053,
      "uiMap": 1454,
-     "worldX": 1897.1,
-     "worldY": -4556.4
+     "worldX": 1894.7,
+     "worldY": -4552.4
     }
    ],
    "sources": 1,
-   "windows": 1
+   "windows": 2
   },
   "659159": {
    "interactions": [
@@ -6459,7 +7005,7 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "name": "Mailbox",
    "positions": [
     {
@@ -6472,13 +7018,13 @@
     }
    ],
    "sources": 1,
-   "windows": 4
+   "windows": 9
   },
   "696265": {
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "name": "Mailbox",
    "positions": [
     {
@@ -6491,7 +7037,7 @@
     }
    ],
    "sources": 1,
-   "windows": 5
+   "windows": 8
   },
   "696751": {
    "interactions": [

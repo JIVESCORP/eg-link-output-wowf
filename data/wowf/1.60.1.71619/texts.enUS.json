@@ -297,6 +297,34 @@
     "times": 1
    }
   ],
+  "npc:13420": [
+   {
+    "broadcastTextIds": [
+     8780
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "'Tis the season for great bargains!  Fah la la la la!",
+    "times": 1
+   }
+  ],
+  "npc:13840": [
+   {
+    "broadcastTextIds": [
+     9000
+    ],
+    "sexes": {
+     "male": 3
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "I am in charge of recruitment for the Frostwolf Clan. As a soldier of Frostwolf, it is your responsibility to check in with me as your rank among the clan rises.$B$BHonor and respect are earned on this frigid field.",
+    "times": 3
+   }
+  ],
   "npc:1470": [
    {
     "broadcastTextIds": [
@@ -317,12 +345,12 @@
      10528
     ],
     "sexes": {
-     "male": 7
+     "male": 12
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Lok'tar $c!  We have need of your services in Alterac Valley.  Shall I add you to the lists?",
-    "times": 7
+    "times": 12
    }
   ],
   "npc:15350": [
@@ -331,12 +359,26 @@
      10863
     ],
     "sexes": {
-     "male": 12
+     "male": 17
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "War is upon us, $n.  It's time for every member of the Horde to answer the call and join the fight against the cowardly Alliance.",
-    "times": 12
+    "times": 17
+   }
+  ],
+  "npc:15351": [
+   {
+    "broadcastTextIds": [
+     10862
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "The war against the Horde has reached full tilt, $n.  This is a time of great need for the Alliance and it's quite necessary that all of us do our part to help.",
+    "times": 1
    }
   ],
   "npc:1571": [
@@ -413,12 +455,12 @@
      3397
     ],
     "sexes": {
-     "male": 2
+     "male": 4
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "No one's ever stolen anything out of here. Not in the whole history of... the whole history!",
-    "times": 2
+    "times": 4
    },
    {
     "broadcastTextIds": [
@@ -659,15 +701,27 @@
      318415
     ],
     "sexes": {
-     "male": 1
+     "male": 2
     },
-    "sources": 1,
+    "sources": 2,
     "template": "broadcastText",
     "text": "Greetings, $n. You may seek shelter here amongst the Watchers as long as you need, but I will only offer aid to those who assist in restoring order to the Barrow Deeps.",
-    "times": 1
+    "times": 2
    }
   ],
   "npc:268606": [
+   {
+    "broadcastTextIds": [
+     318462
+    ],
+    "sexes": {
+     "male": 2
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "Ishnu-alah. Welcome to the hunt, $n. It is good to have a skilled $c like you join us.",
+    "times": 2
+   },
    {
     "sexes": {
      "male": 1
@@ -751,12 +805,12 @@
      8122
     ],
     "sexes": {
-     "male": 4
+     "male": 6
     },
     "sources": 2,
     "template": "broadcastText",
     "text": "You haven't lived until you've looked down on the world from the back of a wind rider.",
-    "times": 4
+    "times": 6
    }
   ],
   "npc:3320": [
@@ -770,6 +824,20 @@
     "sources": 1,
     "template": "broadcastText",
     "text": "Would you rather trust your goods with a goblin?",
+    "times": 1
+   }
+  ],
+  "npc:347": [
+   {
+    "broadcastTextIds": [
+     10527
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "The Stormpike Guard must be destroyed!  Ready for Alterac Valley $c?",
     "times": 1
    }
   ],
@@ -819,12 +887,12 @@
      8095
     ],
     "sexes": {
-     "male": 6
+     "male": 7
     },
     "sources": 2,
     "template": "broadcastText",
     "text": "How may I be of service?",
-    "times": 6
+    "times": 7
    }
   ],
   "npc:4556": [
@@ -833,12 +901,12 @@
      8096
     ],
     "sexes": {
-     "male": 1
+     "male": 2
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Greetings, and welcome.  I am not very good at smiling, but trust me; I am happy to serve you.",
-    "times": 1
+    "times": 2
    }
   ],
   "npc:4616": [
@@ -923,18 +991,32 @@
     "times": 2
    }
   ],
+  "npc:6491": [
+   {
+    "broadcastTextIds": [
+     2545
+    ],
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "template": "broadcastText",
+    "text": "It is not yet your time. I shall aid your journey back to the realm of the living... for a price.",
+    "times": 1
+   }
+  ],
   "npc:6740": [
    {
     "broadcastTextIds": [
      2821
     ],
     "sexes": {
-     "male": 4
+     "male": 8
     },
     "sources": 1,
     "template": "broadcastText",
     "text": "Welcome to my Inn, weary traveler. What can I do for you?",
-    "times": 4
+    "times": 8
    }
   ],
   "npc:6741": [
@@ -1022,11 +1104,11 @@
   "npc:1344": [
    {
     "sexes": {
-     "male": 2
+     "male": 4
     },
     "sources": 1,
     "text": "Although we're trudging through a slow period at these ruins, I'm confident it won't last long.  But in the meantime, I could use someone like you.  Would you like to aid the Dwarven Explorers' Guild?",
-    "times": 2
+    "times": 4
    }
   ],
   "npc:20735": [
@@ -1042,21 +1124,31 @@
   "npc:2817": [
    {
     "sexes": {
-     "male": 2
+     "male": 5
     },
     "sources": 1,
     "text": "You must be hard up to be wandering these Badlands, $c.  Hard up like me.\n\nOr maybe you're here because you're crazy.  Crazy, like me.",
-    "times": 2
+    "times": 5
    }
   ],
   "npc:2860": [
    {
     "sexes": {
-     "male": 5
+     "male": 6
     },
     "sources": 1,
     "text": "It was quite a departure, let me tell you, $c. We were grabbing whatever wasn't nailed down or could be removed quickly. We're a little spare on supplies because of it.",
-    "times": 5
+    "times": 6
+   }
+  ],
+  "npc:2910": [
+   {
+    "sexes": {
+     "male": 1
+    },
+    "sources": 1,
+    "text": "Bastards came right at us at night, after we'd gotten a few drinks in us. Otherwise, we could've taken 'em, count on it.\n\nEveryone's dead now... except a few of us.",
+    "times": 1
    }
   ],
   "npc:4794": [
@@ -1068,6 +1160,16 @@
     "text": "Researching in Theramore is an interesting job, but it's sure hard to find a soft bed in this town!",
     "times": 2
    }
+  ],
+  "npc:715": [
+   {
+    "sexes": {
+     "male": 3
+    },
+    "sources": 1,
+    "text": "Another fine day in the jungle!  It's going to be quite a hunt, I can feel it.  Once Barnil is done cleaning the guns, I'm taking the hunting party deep into the twisting vines.  Not such a bad way for an old war vet to spend his retirement, eh?",
+    "times": 3
+   }
   ]
  },
  "meta": {
@@ -1075,7 +1177,7 @@
   "clientBuild": "1.60.1.71619",
   "collectedOn": {
    "first": "2026-12-23",
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   "dataset": "texts",
   "license": "CC BY 4.0",
@@ -1189,7 +1291,7 @@
     }
    ]
   },
-  "705": {
+  "703": {
    "accept": [
     {
      "sexes": {
@@ -1200,7 +1302,7 @@
       "npc:2817": 1
      },
      "template": "questCache",
-     "text": "The Badlands is a harsh place, filled with vicious predators and bold scavengers.  Scary, especially for a short little goblin.  To survive, I have to be tricky!$B$BI know the recipe for flash bombs.  I use those to scare away wildlife.  But I'm running low on one of the ingredients: crushed blue pearl powder.  Get me some and I'll make it worth your efforts.$B$BHeh, and I hope you have good boots on.  The Blue Pearls I need are found from clams at the Vile Reef.$B$BYep, the Vile Reef in Stranglethorn!",
+     "text": "Oh yes, my barbecued buzzard wings are a favorite!  The sauce is rich and the meat is tangy.  And the smell will bring the hungry running from miles away!$B$BI have everything I need to cook up a batch.  Everything...except the buzzard wings!$B$BIf you want some then get me the buzzard wings.  Bring me enough, and I might even share the recipe with you!",
      "times": 1
     }
    ],
@@ -1214,8 +1316,68 @@
       "npc:2817": 1
      },
      "template": "questCache",
-     "text": "Bring 9 Blue Pearls to Rigglefuzz in the Badlands.",
+     "text": "Bring 4 Buzzard Wings to Rigglefuzz.",
      "times": 1
+    }
+   ]
+  },
+  "704": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1344": 1
+     },
+     "template": "questCache",
+     "text": "The last report I received from Agmond is troubling, more so now that he's dead!  He mentioned that his diggers uncovered \"ancient urns\" at the dig site outside Uldaman.  I fear that the urns he found at that site incited the troggs, just as did the idols I found here.$B$BI need you to get those urns for our studies.  Go to the Uldaman site, gather the urns, then return to me.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1344": 1
+     },
+     "template": "questCache",
+     "text": "Bring 4 Carved Stone Urns to Prospector Ironband in Loch Modan.",
+     "times": 1
+    }
+   ]
+  },
+  "705": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 3
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2817": 3
+     },
+     "template": "questCache",
+     "text": "The Badlands is a harsh place, filled with vicious predators and bold scavengers.  Scary, especially for a short little goblin.  To survive, I have to be tricky!$B$BI know the recipe for flash bombs.  I use those to scare away wildlife.  But I'm running low on one of the ingredients: crushed blue pearl powder.  Get me some and I'll make it worth your efforts.$B$BHeh, and I hope you have good boots on.  The Blue Pearls I need are found from clams at the Vile Reef.$B$BYep, the Vile Reef in Stranglethorn!",
+     "times": 3
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 3
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2817": 3
+     },
+     "template": "questCache",
+     "text": "Bring 9 Blue Pearls to Rigglefuzz in the Badlands.",
+     "times": 3
     }
    ]
   },
@@ -1380,29 +1542,145 @@
    "accept": [
     {
      "sexes": {
-      "male": 3
+      "male": 5
      },
      "sources": 1,
      "speakers": {
-      "npc:2910": 3
+      "npc:2910": 5
      },
      "template": "questCache",
      "text": "Hey, $n. Be careful 'round here. There be Dark Iron dwarves all around--looked like the Shadowforge clan.$B$BThey just attacked the excavation site I was workin' at--killed nearly everyone there, including my boss Hammertoe. I barely escaped with me life.$B$BThe site's just to the north of here, and I'm tryin' to plan a way to get some of our supplies back, especially me lucky pick.$B$BThink you'd be up to helpin' me out some? One of those damned Dark Iron must have my pick! Could be anyone of them.",
-     "times": 3
+     "times": 5
     }
    ],
    "objectives": [
     {
      "sexes": {
-      "male": 3
+      "male": 5
      },
      "sources": 1,
      "speakers": {
-      "npc:2910": 3
+      "npc:2910": 5
      },
      "template": "questCache",
      "text": "Find Ryedol's Lucky Pick and return it to Prospector Ryedol south of Hammertoe's Dig Site.",
-     "times": 3
+     "times": 5
+    }
+   ]
+  },
+  "720": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:2868": 1
+     },
+     "template": "questCache",
+     "text": "<There is text roughly scribbled in chalk on the map.>$B$B\"Ryedol, $BThey're taking me to Uldaman. Send help.$B-Hammertoe\"",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2910": 1
+     },
+     "text": "Hammertoe's alive?! This is amazin', $N!",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:2868": 1
+     },
+     "template": "questCache",
+     "text": "Find Prospector Ryedol and let him know Hammertoe Grez is alive.",
+     "times": 1
+    }
+   ]
+  },
+  "721": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2910": 1
+     },
+     "template": "questCache",
+     "text": "$n, can ye find him? Can you find Hammertoe in Uldaman?$B$BIf those dirty Shadowforge are holdin' him hostage to figure out what he knows about the titan excavations, then all of Ironforge could be in huge trouble.$B$BFor a long time now those Dark Irons have been lookin' for magics to make more powerful golems. Hammertoe was doin' the same, of course, but only to stop them.$B$BThey're probably keepin' him alive until they learn what he knows.Ye've got to hurry if you're gonna save him!",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2909": 1
+     },
+     "text": "Yes? Ah'm sorry... <cough> Feel so weak. Can ye come closer, $c?\n\nRyedol sent ye? Muradin be praised, that boy's not as slow in the head as I once thought. <cough>",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2910": 1
+     },
+     "template": "questCache",
+     "text": "Find Hammertoe Grez in Uldaman.",
+     "times": 1
+    }
+   ]
+  },
+  "722": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2909": 1
+     },
+     "template": "questCache",
+     "text": "Ye're brave... <cough>... to come into Uldaman fer me, $c.$B$BIf ye're really here to help... ol' Hammertoe, then... <cough>... you'll need to find... me amulet.$B$BDeepshadow's got it... Magregan Deepshadow. He's 'round here... in the ruins fer sure. That amulet'll lead 'em... <cough>...  right to the scrolls if he ain't stopped. It's up to you, $n. Please... get that amulet.$B$BThe scrolls will surely help the Dark Irons create even more powerful golems. I just know it. I can feel it in me bones.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:2909": 1
+     },
+     "template": "questCache",
+     "text": "Find Hammertoe's Amulet and return it to him in Uldaman.",
+     "times": 1
     }
    ]
   },
@@ -1537,6 +1815,19 @@
      "times": 1
     }
    ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:2875": 1
+     },
+     "text": "This skeleton must be the unfortunate remains of Agmond.  His body is broken and battered, and his bones picked clean.",
+     "times": 1
+    }
+   ],
    "objectives": [
     {
      "sexes": {
@@ -1548,6 +1839,49 @@
      },
      "template": "questCache",
      "text": "Find Agmond.",
+     "times": 1
+    }
+   ]
+  },
+  "739": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:2875": 1
+     },
+     "template": "questCache",
+     "text": "Agmond's tracks lead from the west.  It is easy to tell from the bloody smears across rock and sand that the dwarf crawled some distance.$B$BAnd here he died.$B$BUpon close inspection, the word \"Murdaloc\" is roughly scrawled in a patch of Badlands sandstone.$B$BScrawled next to Agmond's dead hand.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:1344": 1
+     },
+     "text": "This is sobering news, $N.  But Agmond had a strong arm and a fierce hammer-swing, and his skull was as thick as they come!  Although he was killed by those cursed troggs I'm sure he took a lot of them down with him.",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "object:2875": 1
+     },
+     "template": "questCache",
+     "text": "Slay Agmond's killer, Murdaloc.$B$BSlay 12 Stonevault Bonesnappers.$B$BReport to Prospector Ironband in Loch Modan.",
      "times": 1
     }
    ]
@@ -2547,6 +2881,7 @@
      "speakers": {
       "none": 2
      },
+     "template": "questCache",
      "text": "At an impasse of sorts, you know that you will need the book translated into a language you can understand.  There certainly are a number of people in the world who could do it; the closest location that might have someone who could, however, is the Kargath outpost in the Badlands.  Perhaps that is a good place to start.\r\n",
      "times": 2
     }
@@ -2573,6 +2908,7 @@
      "speakers": {
       "none": 2
      },
+     "template": "questCache",
      "text": "Find someone who can translate the paladin's journal.  The closest location that might have someone is Kargath, in the Badlands.",
      "times": 2
     }
@@ -3279,42 +3615,55 @@
    "complete": [
     {
      "sexes": {
+      "male": 5
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 5
+     },
+     "text": "Thanks again, $N.  You do the Horde proud...",
+     "times": 5
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 6
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 6
+     },
+     "text": "I need more armor scraps, $N!  Do you have any?",
+     "times": 6
+    }
+   ]
+  },
+  "6801": {
+   "complete": [
+    {
+     "sexes": {
       "male": 2
      },
      "sources": 1,
      "speakers": {
       "none": 2
      },
-     "text": "Thanks again, $N.  You do the Horde proud...",
+     "text": "The blood of our enemies has been shed. I shall mix this blood with the rest that has been gathered. Once the offering is complete, the Ice Lord shall show these Stormpike dogs the full wrath of the Frostwolf Clan!",
      "times": 2
     }
    ],
    "progress": [
     {
      "sexes": {
-      "male": 2
+      "male": 4
      },
      "sources": 1,
      "speakers": {
-      "none": 2
-     },
-     "text": "I need more armor scraps, $N!  Do you have any?",
-     "times": 2
-    }
-   ]
-  },
-  "6801": {
-   "progress": [
-    {
-     "sexes": {
-      "male": 1
-     },
-     "sources": 1,
-     "speakers": {
-      "none": 1
+      "none": 4
      },
      "text": "I come from Thunder Bluff, skyborne. Cairne himself has seen to it that I assist the Frostwolf Clan in these dire times.\n\nBut let us not waste any more time. You must strike down our enemies and bring to me their blood. Once enough blood has been gathered, the ritual of summoning may begin.\n\nVictory will be assured when the elemental lord is loosed upon the Stormpike army.",
-     "times": 1
+     "times": 4
     }
    ]
   },
@@ -3348,31 +3697,87 @@
     }
    ]
   },
-  "7385": {
+  "7166": {
    "complete": [
     {
      "sexes": {
-      "male": 4
+      "male": 1
      },
      "sources": 1,
      "speakers": {
-      "none": 4
+      "npc:13840": 1
      },
-     "text": "The blood of our enemies has been shed. I shall mix this blood with the rest that has been gathered. Once the offering is complete, the Ice Lord shall show these Stormpike dogs the full wrath of the Frostwolf Clan!",
-     "times": 4
+     "text": "Soon, all on the field of battle will be under your watchful eye. Command of the Valley and its troops will be yours!",
+     "times": 1
     }
    ],
    "progress": [
     {
      "sexes": {
-      "male": 4
+      "male": 1
      },
      "sources": 1,
      "speakers": {
-      "none": 4
+      "npc:13840": 1
+     },
+     "text": "Your radiate command and power, $c. Exalted in the eyes of Frostwolf - the enemy cowers at the mention of your name.\n\nRise, Hero of Frostwolf. Rise and be honored!\n\nPresent your insignia.",
+     "times": 1
+    }
+   ]
+  },
+  "7167": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:13840": 1
+     },
+     "text": "Channel the power of the insignia. Let the enemy hear your words. The might of the Horde is unquestionable!",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:13840": 1
+     },
+     "text": "Drek'Thar sings your praises. Kalimdor is abuzz with tales of your heroics. The Warchief glows - your stalwart defense of our clan has pleased him greatly.\n\nYou have earned the Eye of Command.\n\nPresent your insignia, Commander $N.\n\n<Warmaster Laggrond salutes.>",
+     "times": 1
+    }
+   ]
+  },
+  "7385": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 5
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 5
+     },
+     "text": "The blood of our enemies has been shed. I shall mix this blood with the rest that has been gathered. Once the offering is complete, the Ice Lord shall show these Stormpike dogs the full wrath of the Frostwolf Clan!",
+     "times": 5
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 6
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 6
      },
      "text": "You have the option of offering larger quantities of the blood taken from our enemies. I will be glad to accept gallon sized offerings, $N.",
-     "times": 4
+     "times": 6
     }
    ]
   },
@@ -3410,27 +3815,27 @@
    "complete": [
     {
      "sexes": {
-      "male": 6
+      "male": 8
      },
      "sources": 1,
      "speakers": {
-      "npc:15350": 6
+      "npc:15350": 8
      },
      "text": "Good work, $N!  You should be proud of yourself.  The Alliance invaders must be expelled from Alterac!",
-     "times": 6
+     "times": 8
     }
    ],
    "progress": [
     {
      "sexes": {
-      "male": 6
+      "male": 8
      },
      "sources": 1,
      "speakers": {
-      "npc:15350": 6
+      "npc:15350": 8
      },
      "text": "The battle for Alterac rages on!  You must return to Alterac Valley and once more drive the invaders out of Frostwolf territory, $N!",
-     "times": 6
+     "times": 8
     }
    ]
   },
@@ -3650,14 +4055,83 @@
    "accept": [
     {
      "sexes": {
+      "male": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 2
+     },
+     "template": "questCache",
+     "text": "The drawing is composed of rough, broad, strokes and seems to depict a large bird of prey. Despite the simple composition, the artist clearly viewed this creature with fear and awe. An expert on big game could likely tell you more.",
+     "times": 2
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
       "male": 1
      },
      "sources": 1,
      "speakers": {
-      "none": 1
+      "npc:715": 1
+     },
+     "text": "Well now. This is certainly interesting...",
+     "times": 1
+    }
+   ],
+   "objectives": [
+    {
+     "sexes": {
+      "male": 2
+     },
+     "sources": 1,
+     "speakers": {
+      "none": 2
      },
      "template": "questCache",
-     "text": "The drawing is composed of rough, broad, strokes and seems to depict a large bird of prey. Despite the simple composition, the artist clearly viewed this creature with fear and awe. An expert on big game could likely tell you more.",
+     "text": "Bring the Primitive Drawing to Hemet Nesingwary in Stranglethorn Vale.",
+     "times": 2
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:715": 1
+     },
+     "text": "Got something for me, $c?",
+     "times": 1
+    }
+   ]
+  },
+  "78830": {
+   "accept": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:715": 1
+     },
+     "template": "questCache",
+     "text": "This drawing reminds me of a story I'd heard on another expedition, not long ago. I was told of a great bird, Gharrik, who reigns over the Badlands as an apex predator.\r\n\r\nShe was last spotted northeast of Camp Cagg. Perhaps her nest is somewhere nearby?\r\n\r\nYou'll need live bait to draw her out. I'll lend you a cage to catch some. Small wildlife is scarce in the Badlands, so you'll need to find your bait elsewhere.\r\n\r\nA quill from Gharrik would make a fine prize. You'd certainly be the talk of the camp.",
+     "times": 1
+    }
+   ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:715": 1
+     },
+     "text": "Now there's a feather for your cap! Nicely done, $N.\r\n\r\nYou can rest here for a while, if you like. I'm sure your trek through the desert was arduous.",
      "times": 1
     }
    ],
@@ -3668,10 +4142,23 @@
      },
      "sources": 1,
      "speakers": {
-      "none": 1
+      "npc:715": 1
      },
      "template": "questCache",
-     "text": "Bring the Primitive Drawing to Hemet Nesingwary in Stranglethorn Vale.",
+     "text": "Get a Crimson Trophy Quill from Gharrik in the Badlands. Then, return to Hemet Nesingwary in Stranglethorn Vale.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:715": 1
+     },
+     "text": "How goes the hunt? Surely the bird hasn't got you beat!",
      "times": 1
     }
    ]
@@ -4480,6 +4967,34 @@
     }
    ]
   },
+  "96266": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:268606": 1
+     },
+     "text": "Seems you are not just a t'lara after all.\r\n\r\nWith these reagents, we now have a chance to regain control over the Barrow Deeps.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:268606": 1
+     },
+     "text": "Nelanna is charged with protecting our secrets. You would do well to impress her before demanding anything of her.",
+     "times": 1
+    }
+   ]
+  },
   "96770": {
    "accept": [
     {
@@ -4637,6 +5152,21 @@
     }
    ]
   },
+  "97252": {
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:268606": 1
+     },
+     "text": "It is finished. With this we can enter the Vord'anaar prisons and put an end to our fallen sisters.\r\n\r\nTake no pity on them, $N. They were dead the moment the corruption took hold of their hearts.\r\n\r\nAshal thera'das!",
+     "times": 1
+    }
+   ]
+  },
   "97267": {
    "complete": [
     {
@@ -4680,6 +5210,19 @@
      "times": 1
     }
    ],
+   "complete": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:269577": 1
+     },
+     "text": "Fantastic! This is more than enough to make the case to send folks back to the Badlands. I know everyone has their sights on Uldaman proper, but we can't let that distract us from the inevitable wealth of discoveries to be made all around the plains.\r\n\r\nI trust you scared off who or whatever had taken over those spots, right? Sure hope so, else the boss is going to chew my ear off for lying about their safety...",
+     "times": 1
+    }
+   ],
    "objectives": [
     {
      "sexes": {
@@ -4691,6 +5234,19 @@
      },
      "template": "questCache",
      "text": "Recover $1oa Unstudied Artifacts, an Explorers' League Mining Helmet, and a Pristine Mattock and bring them to Dorgaron at the border of Loch Modan and the Badlands.",
+     "times": 1
+    }
+   ],
+   "progress": [
+    {
+     "sexes": {
+      "male": 1
+     },
+     "sources": 1,
+     "speakers": {
+      "npc:269577": 1
+     },
+     "text": "Well?",
      "times": 1
     }
    ]
