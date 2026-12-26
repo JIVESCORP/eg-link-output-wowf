@@ -796,10 +796,26 @@
      "uiMap": 1451,
      "worldX": -6845.7,
      "worldY": 737.1
+    },
+    {
+     "instance": 1,
+     "mapX": 0.5158,
+     "mapY": 0.3794,
+     "uiMap": 1451,
+     "worldX": -6839.5,
+     "worldY": 740.7
+    },
+    {
+     "instance": 1,
+     "mapX": 0.5149,
+     "mapY": 0.3788,
+     "uiMap": 1451,
+     "worldX": -6838.3,
+     "worldY": 744
     }
    ],
    "sources": 1,
-   "times": 3
+   "times": 6
   },
   "181236": {
    "name": "Mailbox",
@@ -1594,6 +1610,21 @@
   }
  },
  "hidden": {
+  "2240": {
+   "offers": {
+    "70": 1
+   },
+   "sources": 1
+  },
+  "2278": {
+   "offers": {
+    "70": 1
+   },
+   "sources": 1,
+   "takes": {
+    "70": 2
+   }
+  },
   "2284": {
    "sources": 1,
    "takes": {
@@ -1605,6 +1636,12 @@
     "70": 1
    },
    "sources": 1
+  },
+  "2398": {
+   "sources": 1,
+   "takes": {
+    "70": 1
+   }
   },
   "4743": {
    "sources": 1,
@@ -1672,7 +1709,7 @@
   "clientBuild": "1.60.1.71619",
   "collectedOn": {
    "first": "2026-12-23",
-   "last": "2026-12-25"
+   "last": "2026-12-26"
   },
   "dataset": "npcs",
   "license": "CC BY 4.0",
@@ -1716,7 +1753,7 @@
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "levels": [
     55
    ],
@@ -1747,7 +1784,7 @@
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 18
+   "windows": 24
   },
   "376": {
    "interactions": [
@@ -1825,6 +1862,42 @@
    },
    "windows": 0
   },
+  "1105": {
+   "interactions": [
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    15
+   ],
+   "name": "Jern Hornhelm",
+   "offers": {
+    "301": {
+     "title": "Report to Ironforge"
+    },
+    "436": {
+     "title": "Ironband's Excavation"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.37,
+     "mapY": 0.469,
+     "uiMap": 1432,
+     "worldX": -5350.2,
+     "worldY": -3014.4
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "takes": {
+    "298": {
+     "title": "Excavation Progress Report"
+    }
+   },
+   "windows": 0
+  },
   "1284": {
    "interactions": [
     "QuestGiver"
@@ -1893,7 +1966,7 @@
     "Gossip",
     "Merchant"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     30
    ],
@@ -1907,22 +1980,22 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.6424,
-     "mapY": 0.6876,
+     "mapX": 0.6428,
+     "mapY": 0.6883,
      "uiMap": 1453,
-     "worldX": -8792.3,
-     "worldY": 606.7
+     "worldX": -8793.1,
+     "worldY": 606.1
     }
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 2
+   "windows": 4
   },
   "1344": {
    "interactions": [
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "levels": [
     15
    ],
@@ -1941,11 +2014,11 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.6579,
-     "mapY": 0.6553,
+     "mapX": 0.658,
+     "mapY": 0.6556,
      "uiMap": 1432,
-     "worldX": -5692.9,
-     "worldY": -3808.3
+     "worldX": -5693.6,
+     "worldY": -3808.7
     }
    ],
    "side": "Alliance",
@@ -2047,7 +2120,7 @@
     "Gossip",
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     25
    ],
@@ -2082,12 +2155,16 @@
    "side": "Alliance",
    "sources": 1,
    "takes": {
+    "17": {
+     "level": 42,
+     "title": "Uldaman Reagent Run"
+    },
     "2500": {
      "level": 39,
      "title": "Badlands Reagent Run"
     }
    },
-   "windows": 3
+   "windows": 4
   },
   "1571": {
    "interactions": [
@@ -2124,7 +2201,7 @@
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "levels": [
     55
    ],
@@ -2143,18 +2220,26 @@
      "uiMap": 1432,
      "worldX": -5427.1,
      "worldY": -2932.1
+    },
+    {
+     "instance": 0,
+     "mapX": 0.3383,
+     "mapY": 0.5075,
+     "uiMap": 1432,
+     "worldX": -5421.2,
+     "worldY": -2926.8
     }
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 4
+   "windows": 6
   },
   "1573": {
    "interactions": [
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     55
    ],
@@ -2177,7 +2262,30 @@
    ],
    "side": "Alliance",
    "sources": 2,
-   "windows": 4
+   "windows": 8
+  },
+  "2057": {
+   "interactions": [
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    15
+   ],
+   "name": "Huldar",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5204,
+     "mapY": 0.6928,
+     "uiMap": 1432,
+     "worldX": -5761.9,
+     "worldY": -3429.2
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "windows": 1
   },
   "2432": {
    "interactions": [
@@ -2418,7 +2526,7 @@
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     55
    ],
@@ -2432,16 +2540,16 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.4581,
-     "mapY": 0.4598,
+     "mapX": 0.4573,
+     "mapY": 0.4601,
      "uiMap": 1417,
-     "worldX": -1236.8,
-     "worldY": -2515.8
+     "worldX": -1237.6,
+     "worldY": -2512.9
     }
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 2
+   "windows": 4
   },
   "2859": {
    "interactions": [
@@ -2556,13 +2664,15 @@
     "Gossip",
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     50
    ],
    "name": "Garek",
    "offers": {
     "717": {
+     "infoId": 1,
+     "level": 50,
      "title": "Tremors of the Earth"
     },
     "732": {
@@ -2587,13 +2697,13 @@
      "title": "Tremors of the Earth"
     }
    },
-   "windows": 2
+   "windows": 3
   },
   "2909": {
    "interactions": [
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "levels": [
     40
    ],
@@ -2601,6 +2711,9 @@
    "offers": {
     "722": {
      "title": "Amulet of Secrets"
+    },
+    "723": {
+     "title": "Prospect of Faith"
     }
    },
    "positions": [
@@ -2618,6 +2731,9 @@
    "takes": {
     "721": {
      "title": "A Sign of Hope"
+    },
+    "722": {
+     "title": "Amulet of Secrets"
     }
    },
    "windows": 0
@@ -2626,7 +2742,7 @@
    "interactions": [
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     35
    ],
@@ -2637,6 +2753,9 @@
     },
     "721": {
      "title": "A Sign of Hope"
+    },
+    "724": {
+     "title": "Prospect of Faith"
     }
    },
    "positions": [
@@ -2654,9 +2773,176 @@
    "takes": {
     "720": {
      "title": "A Sign of Hope"
+    },
+    "723": {
+     "title": "Prospect of Faith"
     }
    },
    "windows": 0
+  },
+  "2916": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    20
+   ],
+   "name": "Historian Karnik",
+   "offers": {
+    "725": {
+     "level": 40,
+     "title": "Passing Word of a Threat"
+    },
+    "762": {
+     "title": "An Ambassador of Evil"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.7736,
+     "mapY": 0.1174,
+     "uiMap": 1455,
+     "worldX": -4631.2,
+     "worldY": -1325.3
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "takes": {
+    "724": {
+     "level": 40,
+     "title": "Prospect of Faith"
+    },
+    "726": {
+     "level": 40,
+     "title": "Passing Word of a Threat"
+    }
+   },
+   "windows": 3
+  },
+  "2918": {
+   "interactions": [
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    40
+   ],
+   "name": "Advisor Belgrum",
+   "offers": {
+    "726": {
+     "title": "Passing Word of a Threat"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.7724,
+     "mapY": 0.1021,
+     "uiMap": 1455,
+     "worldX": -4623.1,
+     "worldY": -1324.3
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "takes": {
+    "725": {
+     "title": "Passing Word of a Threat"
+    },
+    "762": {
+     "title": "An Ambassador of Evil"
+    }
+   },
+   "windows": 0
+  },
+  "3296": {
+   "interactions": [
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    55
+   ],
+   "name": "Orgrimmar Grunt",
+   "options": {
+    "95996": {
+     "icon": 132053,
+     "name": "A profession trainer"
+    },
+    "95997": {
+     "icon": 132053,
+     "name": "A class trainer"
+    },
+    "95998": {
+     "icon": 132053,
+     "name": "The battlemaster"
+    },
+    "95999": {
+     "icon": 132053,
+     "name": "The officers' lounge"
+    },
+    "96000": {
+     "icon": 132053,
+     "name": "The stable master"
+    },
+    "96001": {
+     "icon": 132053,
+     "name": "The weapon master"
+    },
+    "96002": {
+     "icon": 132053,
+     "name": "The zeppelin master"
+    },
+    "96003": {
+     "icon": 132053,
+     "name": "The auction house"
+    },
+    "96004": {
+     "icon": 132053,
+     "name": "The mailbox"
+    },
+    "96005": {
+     "icon": 132053,
+     "name": "The inn"
+    },
+    "96006": {
+     "icon": 132053,
+     "name": "The guild master"
+    },
+    "96007": {
+     "icon": 132053,
+     "name": "The wind rider master"
+    },
+    "96008": {
+     "icon": 132053,
+     "name": "The bank"
+    },
+    "141421": {
+     "icon": 132053,
+     "name": "The transmogrifier"
+    },
+    "141990": {
+     "icon": 132053,
+     "name": "The barbershop"
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.4572,
+     "mapY": 0.5318,
+     "uiMap": 1454,
+     "worldX": 1776.4,
+     "worldY": -4321.9
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
   },
   "3309": {
    "interactions": [
@@ -2752,7 +3038,7 @@
    "interactions": [
     "Merchant"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     30
    ],
@@ -2769,7 +3055,7 @@
    ],
    "side": "Horde",
    "sources": 3,
-   "windows": 12
+   "windows": 13
   },
   "3838": {
    "interactions": [
@@ -2798,6 +3084,36 @@
     }
    ],
    "side": "Alliance",
+   "sources": 1,
+   "windows": 2
+  },
+  "3890": {
+   "interactions": [
+    "BattleMaster",
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    61
+   ],
+   "name": "Brakgul Deathbringer",
+   "options": {
+    "96557": {
+     "icon": 132051,
+     "name": "I would like to go to the battleground."
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.7934,
+     "mapY": 0.3072,
+     "uiMap": 1454,
+     "worldX": 1986.5,
+     "worldY": -4793.4
+    }
+   ],
+   "side": "Horde",
    "sources": 1,
    "windows": 2
   },
@@ -3754,7 +4070,7 @@
     "Gossip",
     "SpiritHealer"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     60
    ],
@@ -3766,6 +4082,14 @@
     }
    },
    "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5691,
+     "mapY": 0.2444,
+     "uiMap": 1418,
+     "worldX": -6295,
+     "worldY": -3494.8
+    },
     {
      "instance": 1,
      "mapX": 0.6118,
@@ -3783,15 +4107,49 @@
      "worldY": 1944.2
     }
    ],
-   "sources": 2,
-   "windows": 5
+   "sources": 3,
+   "windows": 7
+  },
+  "6546": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-25",
+   "levels": [
+    62
+   ],
+   "name": "Tabetha",
+   "offers": {
+    "2846": {
+     "title": "Tiara of the Deep"
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.4602,
+     "mapY": 0.5713,
+     "uiMap": 1445,
+     "worldX": -4032.8,
+     "worldY": -3391.1
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "2861": {
+     "level": 46,
+     "title": "Tabetha's Task"
+    }
+   },
+   "windows": 1
   },
   "6740": {
    "interactions": [
     "Gossip",
     "Merchant"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "levels": [
     30
    ],
@@ -3818,11 +4176,19 @@
      "uiMap": 1453,
      "worldX": -8869.5,
      "worldY": 674.6
+    },
+    {
+     "instance": 0,
+     "mapX": 0.6052,
+     "mapY": 0.75,
+     "uiMap": 1453,
+     "worldX": -8864.5,
+     "worldY": 671.4
     }
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 15
+   "windows": 20
   },
   "6741": {
    "interactions": [
@@ -3897,6 +4263,48 @@
    ],
    "sources": 1,
    "windows": 1
+  },
+  "6826": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    50
+   ],
+   "name": "Talvash del Kissel",
+   "offers": {
+    "2199": {
+     "title": "Lore for a Price"
+    },
+    "2200": {
+     "title": "Back to Uldaman"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3606,
+     "mapY": 0.0393,
+     "uiMap": 1455,
+     "worldX": -4590,
+     "worldY": -998.7
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "takes": {
+    "2198": {
+     "level": 41,
+     "title": "The Shattered Necklace"
+    },
+    "2199": {
+     "level": 41,
+     "title": "Lore for a Price"
+    }
+   },
+   "windows": 2
   },
   "6868": {
    "interactions": [
@@ -4158,7 +4566,7 @@
    "interactions": [
     "Auctioneer"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "levels": [
     50
    ],
@@ -4175,7 +4583,7 @@
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 13
+   "windows": 22
   },
   "8672": {
    "interactions": [
@@ -4296,7 +4704,7 @@
    "interactions": [
     "Auctioneer"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     50
    ],
@@ -4313,7 +4721,7 @@
    ],
    "side": "Horde",
    "sources": 3,
-   "windows": 28
+   "windows": 31
   },
   "9179": {
    "interactions": [
@@ -4357,6 +4765,29 @@
     }
    ],
    "side": "Horde",
+   "sources": 1,
+   "windows": 1
+  },
+  "9859": {
+   "interactions": [
+    "Auctioneer"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    50
+   ],
+   "name": "Auctioneer Lympkin",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.2569,
+     "mapY": 0.7552,
+     "uiMap": 1455,
+     "worldX": -4967.7,
+     "worldY": -916.7
+    }
+   ],
+   "side": "Alliance",
    "sources": 1,
    "windows": 1
   },
@@ -4619,6 +5050,44 @@
    ],
    "sources": 1,
    "windows": 1
+  },
+  "11406": {
+   "interactions": [
+    "Gossip",
+    "Trainer"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    60
+   ],
+   "name": "High Priest Rohan",
+   "options": {
+    "97321": {
+     "icon": 132053,
+     "name": "I wish to unlearn my class or legacy talents."
+    },
+    "97322": {
+     "icon": 132058,
+     "name": "I seek more training in the priestly ways."
+    },
+    "131690": {
+     "icon": 132053,
+     "name": "Learn about Dual Talent Specialization."
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.2503,
+     "mapY": 0.0811,
+     "uiMap": 1455,
+     "worldX": -4612,
+     "worldY": -911.5
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "windows": 2
   },
   "11536": {
    "interactions": [
@@ -5032,6 +5501,52 @@
    "sources": 1,
    "windows": 2
   },
+  "15105": {
+   "interactions": [
+    "BattleMaster",
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    30
+   ],
+   "name": "Warsong Emissary",
+   "options": {
+    "98061": {
+     "icon": 132051,
+     "name": "I wish to join the battle!"
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.5067,
+     "mapY": 0.6568,
+     "uiMap": 1454,
+     "worldX": 1659.5,
+     "worldY": -4391.3
+    },
+    {
+     "instance": 1,
+     "mapX": 0.5742,
+     "mapY": 0.3953,
+     "uiMap": 1454,
+     "worldX": 1904.1,
+     "worldY": -4485.9
+    },
+    {
+     "instance": 1,
+     "mapX": 0.7336,
+     "mapY": 0.3574,
+     "uiMap": 1454,
+     "worldX": 1939.6,
+     "worldY": -4709.5
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 8
+  },
   "15350": {
    "interactions": [
     "Gossip",
@@ -5141,7 +5656,7 @@
    "interactions": [
     "Auctioneer"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "levels": [
     50
    ],
@@ -5158,7 +5673,7 @@
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 14
+   "windows": 17
   },
   "16033": {
    "interactions": [
@@ -5217,7 +5732,7 @@
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-25",
    "levels": [
     55
    ],
@@ -5231,15 +5746,15 @@
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.6306,
-     "mapY": 0.3714,
+     "mapX": 0.6309,
+     "mapY": 0.3718,
      "uiMap": 1413,
-     "worldX": -896.9,
-     "worldY": -3767.6
+     "worldX": -899.7,
+     "worldY": -3770
     }
    ],
    "sources": 1,
-   "windows": 2
+   "windows": 4
   },
   "20735": {
    "interactions": [
@@ -6318,7 +6833,7 @@
     "Gossip",
     "Transmogrifier"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "levels": [
     55
    ],
@@ -6336,16 +6851,16 @@
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.4624,
-     "mapY": 0.5377,
+     "mapX": 0.461,
+     "mapY": 0.5382,
      "uiMap": 1454,
-     "worldX": 1770.9,
-     "worldY": -4329.1
+     "worldX": 1770.4,
+     "worldY": -4327.2
     }
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 2
+   "windows": 6
   },
   "271167": {
    "interactions": [
@@ -6686,7 +7201,7 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-25",
    "name": "Mailbox",
    "positions": [
     {
@@ -6696,10 +7211,18 @@
      "uiMap": 1451,
      "worldX": -6845.5,
      "worldY": 737
+    },
+    {
+     "instance": 1,
+     "mapX": 0.5163,
+     "mapY": 0.3796,
+     "uiMap": 1451,
+     "worldX": -6840.2,
+     "worldY": 738.9
     }
    ],
    "sources": 1,
-   "windows": 1
+   "windows": 2
   },
   "417072": {
    "interactions": [
@@ -6799,7 +7322,7 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "name": "Mailbox",
    "positions": [
     {
@@ -6820,7 +7343,7 @@
     }
    ],
    "sources": 1,
-   "windows": 27
+   "windows": 29
   },
   "644441": {
    "interactions": [
@@ -6883,7 +7406,7 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "name": "Mailbox",
    "positions": [
     {
@@ -6895,8 +7418,8 @@
      "worldY": -973
     }
    ],
-   "sources": 1,
-   "windows": 3
+   "sources": 2,
+   "windows": 4
   },
   "652323": {
    "interactions": [
@@ -6940,7 +7463,7 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "name": "Mailbox",
    "positions": [
     {
@@ -6961,7 +7484,7 @@
     }
    ],
    "sources": 3,
-   "windows": 20
+   "windows": 24
   },
   "658970": {
    "interactions": [
@@ -7005,7 +7528,7 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "name": "Mailbox",
    "positions": [
     {
@@ -7018,7 +7541,7 @@
     }
    ],
    "sources": 1,
-   "windows": 9
+   "windows": 11
   },
   "696265": {
    "interactions": [
@@ -7037,13 +7560,13 @@
     }
    ],
    "sources": 1,
-   "windows": 8
+   "windows": 10
   },
   "696751": {
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "name": "Mailbox",
    "positions": [
     {
@@ -7056,15 +7579,15 @@
     },
     {
      "instance": 0,
-     "mapX": 0.6174,
-     "mapY": 0.7576,
+     "mapX": 0.6172,
+     "mapY": 0.7579,
      "uiMap": 1453,
-     "worldX": -8873.3,
-     "worldY": 650.1
+     "worldX": -8873.7,
+     "worldY": 650.5
     }
    ],
    "sources": 1,
-   "windows": 2
+   "windows": 4
   }
  }
 }

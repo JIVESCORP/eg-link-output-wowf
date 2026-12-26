@@ -271,6 +271,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "89": {
+   "classification": 0,
+   "creatureDifficultyId": 89,
+   "displays": [
+    {
+     "displayId": 131450,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 2.0,
+   "movementInfoId": 1699,
+   "name": "Infernal",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 3,
+   "unitClass": 1
+  },
   "92": {
    "classification": 0,
    "creatureDifficultyId": 92,
@@ -3370,7 +3394,7 @@
     1129,
     884
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -3530,7 +3554,7 @@
     1129,
     884
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -4422,6 +4446,36 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Rebel Watchman",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "760": {
+   "classification": 0,
+   "creatureDifficultyId": 760,
+   "displays": [
+    {
+     "displayId": 628,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.15,
+   "movementInfoId": 1693,
+   "name": "Lost One Muckdweller",
+   "proxyCreatureIds": [
+    254797
+   ],
+   "questItems": [
+    274045
+   ],
    "sources": 1,
    "totalProbability": 1.0,
    "type": 7,
@@ -6899,7 +6953,7 @@
     6930,
     7131
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 8
@@ -8113,6 +8167,33 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Stonesplinter Skullthumper",
+   "questItems": [
+    2536
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "1164": {
+   "classification": 0,
+   "creatureDifficultyId": 1164,
+   "displays": [
+    {
+     "displayId": 722,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Stonesplinter Bonesnapper",
    "questItems": [
     2536
    ],
@@ -12750,7 +12831,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Magistrate Sevren",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -12774,7 +12855,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Executor Zygand",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -12889,7 +12970,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Rotting Ancestor",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 4.0,
    "type": 6,
    "unitClass": 1
@@ -12942,7 +13023,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1695,
    "name": "Wailing Ancestor",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -13538,6 +13619,38 @@
    "type": 7,
    "unitClass": 8
   },
+  "1660": {
+   "classification": 0,
+   "creatureDifficultyId": 1660,
+   "displays": [
+    {
+     "displayId": 3144,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 3145,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Scarlet Bodyguard",
+   "questItems": [
+    2875
+   ],
+   "sources": 1,
+   "totalProbability": 2.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "1662": {
    "classification": 0,
    "creatureDifficultyId": 1662,
@@ -13584,6 +13697,33 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Captain Vachon",
+   "questItems": [
+    2875
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "1665": {
+   "classification": 0,
+   "creatureDifficultyId": 1665,
+   "displays": [
+    {
+     "displayId": 1739,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Captain Melrache",
    "questItems": [
     2875
    ],
@@ -14518,7 +14658,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Slavering Ghoul",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -14542,7 +14682,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Rotting Ghoul",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -14619,6 +14759,30 @@
    "type": 6,
    "unitClass": 1
   },
+  "1802": {
+   "classification": 0,
+   "creatureDifficultyId": 1802,
+   "displays": [
+    {
+     "displayId": 4629,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1693,
+   "name": "Hungering Wraith",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 6,
+   "unitClass": 1
+  },
   "1809": {
    "classification": 0,
    "creatureDifficultyId": 1809,
@@ -14672,7 +14836,7 @@
     20610,
     20611
    ],
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -14696,7 +14860,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Rotting Behemoth",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 4,
    "unitClass": 1
@@ -14724,7 +14888,7 @@
    "questItems": [
     20611
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -14752,7 +14916,7 @@
    "questItems": [
     20611
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -14777,7 +14941,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Diseased Wolf",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -14833,7 +14997,7 @@
    "questItems": [
     20610
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -14970,7 +15134,7 @@
     285962,
     272023
    ],
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 2
@@ -15320,6 +15484,34 @@
    "type": 7,
    "unitClass": 1
   },
+  "1943": {
+   "classification": 0,
+   "creatureDifficultyId": 1943,
+   "displays": [
+    {
+     "displayId": 10856,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Raging Rot Hide",
+   "questItems": [
+    3236,
+    267412
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 6,
+   "unitClass": 1
+  },
   "1949": {
    "classification": 0,
    "creatureDifficultyId": 1949,
@@ -15435,7 +15627,7 @@
    "questItems": [
     3257
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 4,
    "unitClass": 1
@@ -15769,7 +15961,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Raleigh Andrean",
-   "sources": 2,
+   "sources": 3,
    "title": "Ex-Chef",
    "totalProbability": 1.0,
    "type": 7,
@@ -17468,7 +17660,7 @@
    "hpMultiplier": 1.15,
    "movementInfoId": 1693,
    "name": "Andrew Brownell",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -18231,6 +18423,34 @@
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 2
+  },
+  "2374": {
+   "classification": 0,
+   "creatureDifficultyId": 2374,
+   "displays": [
+    {
+     "displayId": 1305,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Torn Fin Muckdweller",
+   "questItems": [
+    3510,
+    3716
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
   },
   "2376": {
    "classification": 0,
@@ -19632,7 +19852,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Randolph Montague",
-   "sources": 2,
+   "sources": 3,
    "title": "Banker",
    "totalProbability": 100.0,
    "type": 7,
@@ -19657,7 +19877,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Mortimer Montague",
-   "sources": 2,
+   "sources": 3,
    "title": "Banker",
    "totalProbability": 100.0,
    "type": 7,
@@ -20681,7 +20901,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Son of Arugal",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -21073,6 +21293,30 @@
    "type": 1,
    "unitClass": 1
   },
+  "2564": {
+   "classification": 0,
+   "creatureDifficultyId": 2564,
+   "displays": [
+    {
+     "displayId": 1054,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.1,
+   "movementInfoId": 1693,
+   "name": "Boulderfist Enforcer",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "2565": {
    "classification": 0,
    "creatureDifficultyId": 2565,
@@ -21269,7 +21513,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Mesa Buzzard",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -21294,7 +21538,7 @@
    "hpMultiplier": 1.15,
    "movementInfoId": 1693,
    "name": "Elder Mesa Buzzard",
-   "sources": 2,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -21762,7 +22006,7 @@
    "hpMultiplier": 0.01,
    "movementInfoId": 1693,
    "name": "Earthbind Totem",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -22020,7 +22264,7 @@
    "hpMultiplier": 0.2,
    "movementInfoId": 1693,
    "name": "Mechanical Squirrel",
-   "sources": 4,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -22068,7 +22312,7 @@
    "hpMultiplier": 2.0,
    "movementInfoId": 1693,
    "name": "Advanced Target Dummy",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 9,
    "unitClass": 1
@@ -22092,7 +22336,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1707,
    "name": "Explosive Sheep",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -22146,6 +22390,30 @@
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
+  },
+  "2694": {
+   "classification": 0,
+   "creatureDifficultyId": 2694,
+   "displays": [
+    {
+     "displayId": 6548,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1693,
+   "name": "Highvale Ranger",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
   },
   "2695": {
    "classification": 0,
@@ -22270,6 +22538,31 @@
    ],
    "sources": 1,
    "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "2704": {
+   "classification": 0,
+   "creatureDifficultyId": 2704,
+   "displays": [
+    {
+     "displayId": 12989,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 7.0,
+   "movementInfoId": 1693,
+   "name": "Hanashi",
+   "sources": 1,
+   "title": "Weapon Master",
+   "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
   },
@@ -23596,7 +23889,7 @@
    "questItems": [
     7847
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -24707,7 +25000,7 @@
    "hpMultiplier": 1.2,
    "movementInfoId": 1693,
    "name": "Keeper Bel'dugur",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -24924,7 +25217,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Seer Graytongue",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -24948,7 +25241,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Seer Wiserunner",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -25651,6 +25944,35 @@
    "type": 7,
    "unitClass": 1
   },
+  "3035": {
+   "classification": 0,
+   "creatureDifficultyId": 3035,
+   "displays": [
+    {
+     "displayId": 1059,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 2,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Flatland Cougar",
+   "questItems": [
+    4805,
+    4802
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
   "3050": {
    "classification": 0,
    "creatureDifficultyId": 3050,
@@ -25963,7 +26285,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1695,
    "name": "Dire Mottled Boar",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -26185,6 +26507,30 @@
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
+  },
+  "3113": {
+   "classification": 0,
+   "creatureDifficultyId": 3113,
+   "displays": [
+    {
+     "displayId": 6088,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Razormane Dustrunner",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
   },
   "3116": {
    "classification": 0,
@@ -27171,6 +27517,33 @@
    "type": 7,
    "unitClass": 8
   },
+  "3205": {
+   "classification": 0,
+   "creatureDifficultyId": 3205,
+   "displays": [
+    {
+     "displayId": 4078,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Zalazane",
+   "questItems": [
+    4866
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
   "3208": {
    "classification": 0,
    "creatureDifficultyId": 3208,
@@ -27320,7 +27693,7 @@
    "questItems": [
     4888
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -27657,7 +28030,7 @@
     4894,
     5087
    ],
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -27686,7 +28059,7 @@
     5087,
     4894
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -27989,7 +28362,7 @@
    "questItems": [
     5085
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -28016,7 +28389,7 @@
    "questItems": [
     5085
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 2
@@ -28043,7 +28416,7 @@
    "questItems": [
     5085
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 2
@@ -28070,7 +28443,7 @@
    "questItems": [
     5085
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 8
@@ -28179,6 +28552,61 @@
     5030
    ],
    "sources": 2,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "3276": {
+   "classification": 0,
+   "creatureDifficultyId": 3276,
+   "displays": [
+    {
+     "displayId": 3218,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Witchwing Harpy",
+   "questItems": [
+    5064
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "3278": {
+   "classification": 0,
+   "creatureDifficultyId": 3278,
+   "displays": [
+    {
+     "displayId": 2163,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Witchwing Slayer",
+   "questItems": [
+    5065,
+    5064
+   ],
+   "sources": 1,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -28859,7 +29287,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Mirket",
-   "sources": 2,
+   "sources": 3,
    "title": "Warlock Trainer",
    "totalProbability": 100.0,
    "type": 7,
@@ -29612,6 +30040,56 @@
    "type": 7,
    "unitClass": 1
   },
+  "3360": {
+   "classification": 0,
+   "creatureDifficultyId": 3360,
+   "displays": [
+    {
+     "displayId": 1382,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Koru",
+   "sources": 1,
+   "title": "Mace & Staves Vendor",
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "3361": {
+   "classification": 0,
+   "creatureDifficultyId": 3361,
+   "displays": [
+    {
+     "displayId": 1383,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Shoma",
+   "sources": 1,
+   "title": "Weapon Vendor",
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "3363": {
    "classification": 0,
    "creatureDifficultyId": 3363,
@@ -29909,7 +30387,7 @@
    "hpMultiplier": 1.02,
    "movementInfoId": 1693,
    "name": "Bael'dun Excavator",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 2.0,
    "type": 7,
    "unitClass": 1
@@ -30181,6 +30659,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "3387": {
+   "classification": 0,
+   "creatureDifficultyId": 3387,
+   "displays": [
+    {
+     "displayId": 3845,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.1,
+   "movementInfoId": 1693,
+   "name": "Jorn Skyseer",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "3388": {
    "classification": 0,
    "creatureDifficultyId": 3388,
@@ -30200,6 +30702,30 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Mahren Skyseer",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "3389": {
+   "classification": 0,
+   "creatureDifficultyId": 3389,
+   "displays": [
+    {
+     "displayId": 3847,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Regthar Deathgate",
    "sources": 1,
    "totalProbability": 1.0,
    "type": 7,
@@ -30248,7 +30774,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Gazlowe",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -30482,6 +31008,31 @@
    "type": 7,
    "unitClass": 1
   },
+  "3406": {
+   "classification": 0,
+   "creatureDifficultyId": 3406,
+   "displays": [
+    {
+     "displayId": 4239,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1693,
+   "name": "Xor'juul",
+   "sources": 1,
+   "title": "Hunter Trainer",
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "3408": {
    "classification": 0,
    "creatureDifficultyId": 3408,
@@ -30503,6 +31054,31 @@
    "name": "Zel'mak",
    "sources": 1,
    "title": "Warrior Trainer",
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "3409": {
+   "classification": 0,
+   "creatureDifficultyId": 3409,
+   "displays": [
+    {
+     "displayId": 4363,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Zendo'jian",
+   "sources": 1,
+   "title": "Weapon Vendor",
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -30608,6 +31184,31 @@
    "sources": 1,
    "totalProbability": 1.0,
    "type": 1,
+   "unitClass": 1
+  },
+  "3419": {
+   "classification": 0,
+   "creatureDifficultyId": 3419,
+   "displays": [
+    {
+     "displayId": 1814,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.02,
+   "movementInfoId": 1693,
+   "name": "Apothecary Zamah",
+   "sources": 1,
+   "title": "Royal Apothecary Society",
+   "totalProbability": 100.0,
+   "type": 7,
    "unitClass": 1
   },
   "3424": {
@@ -30762,7 +31363,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Mangletooth",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -30810,7 +31411,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Mankrik",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -30834,7 +31435,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Sputtervalve",
-   "sources": 2,
+   "sources": 3,
    "title": "Tinkers' Union",
    "totalProbability": 1.0,
    "type": 7,
@@ -30883,7 +31484,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1695,
    "name": "Dig Rat",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 8,
    "unitClass": 1
@@ -30907,7 +31508,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Mebok Mizzyrix",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -30931,7 +31532,7 @@
    "hpMultiplier": 1.02,
    "movementInfoId": 1693,
    "name": "Tonga Runetotem",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -30955,7 +31556,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Darsok Swiftdagger",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -31895,7 +32496,7 @@
    "hpMultiplier": 2.0,
    "movementInfoId": 1693,
    "name": "Ratchet Bruiser",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 5.0,
    "type": 7,
    "unitClass": 1
@@ -32233,7 +32834,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Healing Stream Totem",
-   "sources": 2,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -32606,7 +33207,31 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Mana Spring Totem",
-   "sources": 3,
+   "sources": 5,
+   "totalProbability": 1.0,
+   "type": 11,
+   "unitClass": 1
+  },
+  "3579": {
+   "classification": 0,
+   "creatureDifficultyId": 3579,
+   "displays": [
+    {
+     "displayId": 4588,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.26,
+   "movementInfoId": 1693,
+   "name": "Stoneclaw Totem",
+   "sources": 1,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -32902,7 +33527,7 @@
    "questItems": [
     6443
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -33199,6 +33824,90 @@
    "type": 7,
    "unitClass": 1
   },
+  "3762": {
+   "classification": 0,
+   "creatureDifficultyId": 3762,
+   "displays": [
+    {
+     "displayId": 2011,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Felmusk Felsworn",
+   "questItems": [
+    5481,
+    7128
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 3,
+   "unitClass": 2
+  },
+  "3767": {
+   "classification": 0,
+   "creatureDifficultyId": 3767,
+   "displays": [
+    {
+     "displayId": 2018,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Bleakheart Trickster",
+   "questItems": [
+    7128,
+    5481
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 3,
+   "unitClass": 1
+  },
+  "3771": {
+   "classification": 0,
+   "creatureDifficultyId": 3771,
+   "displays": [
+    {
+     "displayId": 2013,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Bleakheart Hellcaller",
+   "questItems": [
+    5481,
+    7128
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 3,
+   "unitClass": 2
+  },
   "3811": {
    "classification": 0,
    "creatureDifficultyId": 3811,
@@ -33243,7 +33952,7 @@
    "hpMultiplier": 1.02,
    "movementInfoId": 1694,
    "name": "Shadowhorn Stag",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -33267,7 +33976,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1694,
    "name": "Elder Shadowhorn Stag",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -33396,6 +34105,30 @@
    "type": 6,
    "unitClass": 1
   },
+  "3873": {
+   "classification": 1,
+   "creatureDifficultyId": 3873,
+   "displays": [
+    {
+     "displayId": 3225,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Tormented Officer",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 6,
+   "unitClass": 1
+  },
   "3890": {
    "classification": 1,
    "creatureDifficultyId": 3890,
@@ -33440,7 +34173,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Searing Totem II",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -33464,7 +34197,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Searing Totem III",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -33488,7 +34221,7 @@
    "hpMultiplier": 1.15,
    "movementInfoId": 1693,
    "name": "Searing Totem IV",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -33512,7 +34245,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Healing Stream Totem II",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -33536,7 +34269,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Healing Stream Totem III",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -33560,7 +34293,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Healing Stream Totem IV",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -33608,7 +34341,7 @@
    "hpMultiplier": 0.325,
    "movementInfoId": 1693,
    "name": "Stoneclaw Totem II",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -33632,7 +34365,7 @@
    "hpMultiplier": 0.455,
    "movementInfoId": 1693,
    "name": "Stoneclaw Totem IV",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -33689,6 +34422,30 @@
    "sources": 1,
    "totalProbability": 0.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "3928": {
+   "classification": 0,
+   "creatureDifficultyId": 3928,
+   "displays": [
+    {
+     "displayId": 2028,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.02,
+   "movementInfoId": 1693,
+   "name": "Rotting Slime",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
    "unitClass": 1
   },
   "3934": {
@@ -33834,7 +34591,7 @@
    "hpMultiplier": 0.01,
    "movementInfoId": 1693,
    "name": "Sentry Totem",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -34079,6 +34836,33 @@
    "type": 7,
    "unitClass": 1
   },
+  "4003": {
+   "classification": 0,
+   "creatureDifficultyId": 4003,
+   "displays": [
+    {
+     "displayId": 163,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.02,
+   "movementInfoId": 1693,
+   "name": "Windshear Geomancer",
+   "questItems": [
+    7126
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 8
+  },
   "4004": {
    "classification": 0,
    "creatureDifficultyId": 4004,
@@ -34101,7 +34885,7 @@
    "questItems": [
     7126
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -34128,7 +34912,7 @@
    "questItems": [
     5582
    ],
-   "sources": 1,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -34209,7 +34993,7 @@
    "questItems": [
     277936
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 2
@@ -34240,6 +35024,59 @@
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 2
+  },
+  "4036": {
+   "classification": 0,
+   "creatureDifficultyId": 4036,
+   "displays": [
+    {
+     "displayId": 4607,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.02,
+   "movementInfoId": 1693,
+   "name": "Rogue Flame Spirit",
+   "questItems": [
+    5659,
+    16312
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 4,
+   "unitClass": 2
+  },
+  "4043": {
+   "classification": 0,
+   "creatureDifficultyId": 4043,
+   "displays": [
+    {
+     "displayId": 4612,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Galthuk",
+   "sources": 1,
+   "title": "Two-Handed Weapons Merchant",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
   },
   "4047": {
    "classification": 0,
@@ -34285,7 +35122,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Mirkfallon Keeper",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -34706,7 +35543,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Gravelsnout Forager",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -34986,7 +35823,7 @@
     5854,
     5853
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -35039,7 +35876,7 @@
    "questItems": [
     5794
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -35067,7 +35904,7 @@
    "questItems": [
     5794
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -35985,7 +36822,7 @@
    "questItems": [
     11507
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -36255,6 +37092,62 @@
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
+  },
+  "4277": {
+   "classification": 0,
+   "creatureDifficultyId": 4277,
+   "displays": [
+    {
+     "displayId": 2421,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1694,
+   "name": "Eye of Kilrogg",
+   "sources": 2,
+   "totalProbability": 1.0,
+   "type": 3,
+   "unitClass": 1
+  },
+  "4291": {
+   "classification": 1,
+   "creatureDifficultyId": 4291,
+   "displays": [
+    {
+     "displayId": 2507,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 2508,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 2.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Scarlet Diviner",
+   "questItems": [
+    5805
+   ],
+   "sources": 1,
+   "totalProbability": 2.0,
+   "type": 7,
+   "unitClass": 2
   },
   "4311": {
    "classification": 0,
@@ -36829,6 +37722,30 @@
    "type": 7,
    "unitClass": 2
   },
+  "4374": {
+   "classification": 1,
+   "creatureDifficultyId": 4374,
+   "displays": [
+    {
+     "displayId": 2423,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 2.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1695,
+   "name": "Strashaz Hydra",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 1,
+   "unitClass": 1
+  },
   "4376": {
    "classification": 0,
    "creatureDifficultyId": 4376,
@@ -36880,7 +37797,7 @@
    "questItems": [
     5884
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -37167,7 +38084,7 @@
    "questItems": [
     280203
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -37850,6 +38767,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "4457": {
+   "classification": 0,
+   "creatureDifficultyId": 4457,
+   "displays": [
+    {
+     "displayId": 652,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.15,
+   "movementInfoId": 1693,
+   "name": "Murkgill Forager",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "4463": {
    "classification": 0,
    "creatureDifficultyId": 4463,
@@ -38004,7 +38945,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Genavie Callow",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -38028,7 +38969,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Parqual Fintallas",
-   "sources": 1,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -38222,7 +39163,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Rotting Agam'ar",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -38246,6 +39187,33 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Death's Head Priest",
+   "questItems": [
+    5825
+   ],
+   "sources": 2,
+   "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "4525": {
+   "classification": 1,
+   "creatureDifficultyId": 4525,
+   "displays": [
+    {
+     "displayId": 4647,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Razorfen Earthbreaker",
    "questItems": [
     5825
    ],
@@ -38297,7 +39265,7 @@
    "hpMultiplier": 5.0,
    "movementInfoId": 1693,
    "name": "High Inquisitor Fairbanks",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 6,
    "unitClass": 2
@@ -38321,7 +39289,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "William Montague",
-   "sources": 2,
+   "sources": 3,
    "title": "Banker",
    "totalProbability": 100.0,
    "type": 7,
@@ -38346,7 +39314,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Ophelia Montague",
-   "sources": 2,
+   "sources": 3,
    "title": "Banker",
    "totalProbability": 100.0,
    "type": 6,
@@ -38371,7 +39339,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Michael Garrett",
-   "sources": 2,
+   "sources": 3,
    "title": "Bat Handler",
    "totalProbability": 1.0,
    "type": 7,
@@ -38396,7 +39364,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Eunice Burch",
-   "sources": 2,
+   "sources": 3,
    "title": "Cooking Trainer",
    "totalProbability": 1.0,
    "type": 7,
@@ -38421,7 +39389,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Ronald Burch",
-   "sources": 2,
+   "sources": 3,
    "title": "Cooking Supplier",
    "totalProbability": 1.0,
    "type": 7,
@@ -38446,7 +39414,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Tawny Grisette",
-   "sources": 2,
+   "sources": 3,
    "title": "Mushroom Vendor",
    "totalProbability": 1.0,
    "type": 7,
@@ -38471,7 +39439,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Eleanor Rusk",
-   "sources": 2,
+   "sources": 3,
    "title": "General Goods Vendor",
    "totalProbability": 1.0,
    "type": 7,
@@ -38496,7 +39464,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Gordon Wendham",
-   "sources": 2,
+   "sources": 3,
    "title": "Weapons Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -38521,7 +39489,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Louis Warren",
-   "sources": 2,
+   "sources": 3,
    "title": "Weapons Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -38546,7 +39514,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Lauren Newcomb",
-   "sources": 2,
+   "sources": 3,
    "title": "Light Armor Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -38571,7 +39539,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Timothy Weldon",
-   "sources": 2,
+   "sources": 3,
    "title": "Heavy Armor Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -38596,7 +39564,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Walter Ellingson",
-   "sources": 2,
+   "sources": 3,
    "title": "Heavy Armor Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -38621,7 +39589,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Daniel Bartlett",
-   "sources": 2,
+   "sources": 3,
    "title": "General Trade Supplier",
    "totalProbability": 1.0,
    "type": 7,
@@ -38646,7 +39614,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Thomas Mordan",
-   "sources": 2,
+   "sources": 3,
    "title": "Reagent Vendor",
    "totalProbability": 1.0,
    "type": 7,
@@ -38846,7 +39814,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Sydney Upton",
-   "sources": 2,
+   "sources": 3,
    "title": "Staff Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -38871,7 +39839,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Morley Bates",
-   "sources": 2,
+   "sources": 3,
    "title": "Fungus Vendor",
    "totalProbability": 1.0,
    "type": 7,
@@ -38995,7 +39963,7 @@
    "hpMultiplier": 1.2,
    "movementInfoId": 1693,
    "name": "Josef Gregorian",
-   "sources": 2,
+   "sources": 3,
    "title": "Artisan Tailor",
    "totalProbability": 1.0,
    "type": 7,
@@ -39020,7 +39988,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Millie Gregorian",
-   "sources": 2,
+   "sources": 3,
    "title": "Tailoring Supplies",
    "totalProbability": 1.0,
    "type": 7,
@@ -39070,7 +40038,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Lucille Castleton",
-   "sources": 2,
+   "sources": 3,
    "title": "Robe Vendor",
    "totalProbability": 1.0,
    "type": 7,
@@ -39095,7 +40063,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Salazar Bloch",
-   "sources": 2,
+   "sources": 3,
    "title": "Book Dealer",
    "totalProbability": 1.0,
    "type": 7,
@@ -39395,7 +40363,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "James Van Brunt",
-   "sources": 2,
+   "sources": 3,
    "title": "Expert Blacksmith",
    "totalProbability": 1.0,
    "type": 7,
@@ -39420,7 +40388,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Samuel Van Brunt",
-   "sources": 2,
+   "sources": 3,
    "title": "Blacksmithing Supplier",
    "totalProbability": 1.0,
    "type": 7,
@@ -39495,7 +40463,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Geoffrey Hartwell",
-   "sources": 2,
+   "sources": 3,
    "title": "Weapon Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -39520,7 +40488,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Francis Eliot",
-   "sources": 2,
+   "sources": 3,
    "title": "Weapon Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -39545,7 +40513,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Benijah Fenner",
-   "sources": 2,
+   "sources": 3,
    "title": "Weapon Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -39570,7 +40538,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Nicholas Atwood",
-   "sources": 2,
+   "sources": 3,
    "title": "Gun Merchant",
    "totalProbability": 1.0,
    "type": 7,
@@ -39620,7 +40588,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Basil Frye",
-   "sources": 2,
+   "sources": 3,
    "title": "Journeyman Blacksmith",
    "totalProbability": 1.0,
    "type": 7,
@@ -39820,7 +40788,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Christopher Drakul",
-   "sources": 2,
+   "sources": 3,
    "title": "Guild Master",
    "totalProbability": 1.0,
    "type": 7,
@@ -40157,10 +41125,60 @@
    "questItems": [
     6250
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 3,
    "unitClass": 2
+  },
+  "4690": {
+   "classification": 0,
+   "creatureDifficultyId": 4690,
+   "displays": [
+    {
+     "displayId": 10271,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 25,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.4,
+   "movementInfoId": 1693,
+   "name": "Rabid Bonepaw",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "4695": {
+   "classification": 0,
+   "creatureDifficultyId": 4695,
+   "displays": [
+    {
+     "displayId": 10825,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 7,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.15,
+   "movementInfoId": 1693,
+   "name": "Carrion Horror",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 1,
+   "unitClass": 1
   },
   "4706": {
    "classification": 0,
@@ -40428,7 +41446,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Felicia Doan",
-   "sources": 2,
+   "sources": 3,
    "title": "General Trade Goods Vendor",
    "totalProbability": 1.0,
    "type": 7,
@@ -40528,6 +41546,30 @@
    "sources": 1,
    "totalProbability": 1.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "4829": {
+   "classification": 1,
+   "creatureDifficultyId": 4829,
+   "displays": [
+    {
+     "displayId": 2837,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    128,
+    0
+   ],
+   "hpMultiplier": 10.0,
+   "movementInfoId": 1693,
+   "name": "Aku'mai",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
    "unitClass": 1
   },
   "4834": {
@@ -42429,7 +43471,7 @@
    "hpMultiplier": 1.02,
    "movementInfoId": 1693,
    "name": "Edward Remington",
-   "sources": 2,
+   "sources": 3,
    "title": "Guild Tabard Designer",
    "totalProbability": 1.0,
    "type": 7,
@@ -44121,6 +45163,123 @@
    "type": 7,
    "unitClass": 1
   },
+  "5243": {
+   "classification": 1,
+   "creatureDifficultyId": 5243,
+   "displays": [
+    {
+     "displayId": 4779,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 4780,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Cursed Atal'ai",
+   "questItems": [
+    6181,
+    234728
+   ],
+   "sources": 1,
+   "totalProbability": 2.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "5249": {
+   "classification": 0,
+   "creatureDifficultyId": 5249,
+   "displays": [
+    {
+     "displayId": 8598,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.2,
+   "movementInfoId": 1693,
+   "name": "Woodpaw Mongrel",
+   "questItems": [
+    9237
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "5263": {
+   "classification": 1,
+   "creatureDifficultyId": 5263,
+   "displays": [
+    {
+     "displayId": 4769,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 4770,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Mummified Atal'ai",
+   "questItems": [
+    6181
+   ],
+   "sources": 1,
+   "totalProbability": 2.0,
+   "type": 6,
+   "unitClass": 1
+  },
+  "5288": {
+   "classification": 0,
+   "creatureDifficultyId": 5288,
+   "displays": [
+    {
+     "displayId": 3203,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 1,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1693,
+   "name": "Rabid Longtooth",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 1,
+   "unitClass": 1
+  },
   "5386": {
    "classification": 0,
    "creatureDifficultyId": 5386,
@@ -44475,7 +45634,7 @@
    "questItems": [
     9439
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -44566,6 +45725,57 @@
    "type": 1,
    "unitClass": 1
   },
+  "5441": {
+   "classification": 0,
+   "creatureDifficultyId": 5441,
+   "displays": [
+    {
+     "displayId": 482,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1693,
+   "name": "Hazzali Wasp",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
+   "unitClass": 1
+  },
+  "5455": {
+   "classification": 0,
+   "creatureDifficultyId": 5455,
+   "displays": [
+    {
+     "displayId": 92,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1693,
+   "name": "Centipaar Wasp",
+   "questItems": [
+    8587
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
+   "unitClass": 1
+  },
   "5464": {
    "classification": 0,
    "creatureDifficultyId": 5464,
@@ -44616,6 +45826,33 @@
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
+  },
+  "5475": {
+   "classification": 0,
+   "creatureDifficultyId": 5475,
+   "displays": [
+    {
+     "displayId": 11542,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 2.0,
+   "flags": [
+    134217728,
+    67108864,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1696,
+   "name": "Dunemaul Warlock",
+   "questItems": [
+    278186
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 2
   },
   "5484": {
    "classification": 0,
@@ -45394,7 +46631,7 @@
    "hpMultiplier": 2.0,
    "movementInfoId": 1693,
    "name": "Undercity Guardian",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 100.0,
    "type": 6,
    "unitClass": 1
@@ -45699,7 +46936,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Patrick Garrett",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -46060,7 +47297,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Mattie Alred",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -46108,7 +47345,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Edrick Killian",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -46132,7 +47369,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Practice Target",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 9,
    "unitClass": 1
@@ -46180,7 +47417,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Summoned Voidwalker",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 3,
    "unitClass": 1
@@ -46204,7 +47441,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Summoned Succubus",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 3,
    "unitClass": 2
@@ -46448,7 +47685,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Samantha Shackleton",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -46472,7 +47709,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Selina Pickman",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -46592,7 +47829,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Davitt Hickson",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -46616,7 +47853,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Reginald Grimsford",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -46690,7 +47927,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Apothecary Vallia",
-   "sources": 2,
+   "sources": 3,
    "title": "Royal Apothecary Society",
    "totalProbability": 100.0,
    "type": 7,
@@ -46740,7 +47977,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Apothecary Lycanus",
-   "sources": 1,
+   "sources": 2,
    "title": "Royal Apothecary Society",
    "totalProbability": 0.0,
    "type": 7,
@@ -46955,7 +48192,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Hepzibah Sedgewick",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 8
@@ -47004,7 +48241,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Zane Bradford",
-   "sources": 2,
+   "sources": 3,
    "title": "Wand Vendor",
    "totalProbability": 1.0,
    "type": 7,
@@ -47341,7 +48578,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Mirelle Tremayne",
-   "sources": 2,
+   "sources": 3,
    "title": "Heavy Armor Merchant",
    "totalProbability": 100.0,
    "type": 7,
@@ -47391,7 +48628,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Sheldon Von Croy",
-   "sources": 2,
+   "sources": 3,
    "title": "Cloth Armor Merchant",
    "totalProbability": 100.0,
    "type": 7,
@@ -47985,7 +49222,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Stoneskin Totem",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48009,7 +49246,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Strength of Earth Totem",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48132,7 +49369,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Seer Ravenfeather",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -48228,7 +49465,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Kranal Fiss",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -48375,7 +49612,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Stoneskin Totem II",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48399,7 +49636,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Stoneskin Totem III",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48423,7 +49660,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Strength of Earth Totem II",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48447,7 +49684,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Strength of Earth Totem III",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48471,7 +49708,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Poison Cleansing Totem",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48495,7 +49732,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Disease Cleansing Totem",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48524,6 +49761,54 @@
    "type": 11,
    "unitClass": 1
   },
+  "5926": {
+   "classification": 0,
+   "creatureDifficultyId": 5926,
+   "displays": [
+    {
+     "displayId": 4589,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    262144,
+    0
+   ],
+   "hpMultiplier": 0.05,
+   "movementInfoId": 1693,
+   "name": "Frost Resistance Totem",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 11,
+   "unitClass": 1
+  },
+  "5927": {
+   "classification": 0,
+   "creatureDifficultyId": 5927,
+   "displays": [
+    {
+     "displayId": 4587,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.05,
+   "movementInfoId": 1693,
+   "name": "Fire Resistance Totem",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 11,
+   "unitClass": 1
+  },
   "5929": {
    "classification": 0,
    "creatureDifficultyId": 5929,
@@ -48543,7 +49828,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Magma Totem",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48592,7 +49877,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Flametongue Totem",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -48748,6 +50033,54 @@
    "type": 7,
    "unitClass": 1
   },
+  "5976": {
+   "classification": 0,
+   "creatureDifficultyId": 5976,
+   "displays": [
+    {
+     "displayId": 11584,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1696,
+   "name": "Dreadmaul Brute",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "5978": {
+   "classification": 0,
+   "creatureDifficultyId": 5978,
+   "displays": [
+    {
+     "displayId": 11543,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    0,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.3,
+   "movementInfoId": 1696,
+   "name": "Dreadmaul Warlock",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 8
+  },
   "5988": {
    "classification": 0,
    "creatureDifficultyId": 5988,
@@ -48796,6 +50129,73 @@
    "title": "High Priest",
    "totalProbability": 100.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "6009": {
+   "classification": 0,
+   "creatureDifficultyId": 6009,
+   "displays": [
+    {
+     "displayId": 6784,
+     "probability": 25.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 6783,
+     "probability": 25.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 6785,
+     "probability": 25.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 6786,
+     "probability": 25.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.3,
+   "movementInfoId": 1693,
+   "name": "Shadowsworn Dreadweaver",
+   "questItems": [
+    227658,
+    220214
+   ],
+   "sources": 1,
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 8
+  },
+  "6012": {
+   "classification": 0,
+   "creatureDifficultyId": 6012,
+   "displays": [
+    {
+     "displayId": 4589,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    262144,
+    0
+   ],
+   "hpMultiplier": 1.15,
+   "movementInfoId": 1693,
+   "name": "Flametongue Totem II",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 11,
    "unitClass": 1
   },
   "6013": {
@@ -49151,7 +50551,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Windfury Totem",
-   "sources": 2,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -49403,7 +50803,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Arkkoran Muckdweller",
-   "sources": 2,
+   "sources": 4,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -49810,7 +51210,7 @@
     18624,
     235645
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 3,
    "unitClass": 1
@@ -50071,7 +51471,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Jorah Annison",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 2
@@ -50475,7 +51875,7 @@
    "hpMultiplier": 1.2,
    "movementInfoId": 1693,
    "name": "Velora Nitely",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -50619,7 +52019,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Spirit Healer",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -50726,6 +52126,33 @@
    "sources": 1,
    "totalProbability": 0.0,
    "type": 10,
+   "unitClass": 1
+  },
+  "6518": {
+   "classification": 0,
+   "creatureDifficultyId": 6518,
+   "displays": [
+    {
+     "displayId": 9010,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.3,
+   "movementInfoId": 1693,
+   "name": "Tar Lurker",
+   "questItems": [
+    11834
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 4,
    "unitClass": 1
   },
   "6522": {
@@ -50847,7 +52274,7 @@
     22435,
     11837
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -50874,7 +52301,7 @@
    "questItems": [
     11837
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -50901,7 +52328,7 @@
    "questItems": [
     11837
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -50929,7 +52356,7 @@
     22435,
     11837
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -50956,7 +52383,7 @@
    "questItems": [
     11837
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -50980,6 +52407,33 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Muculent Ooze",
+   "questItems": [
+    12235
+   ],
+   "sources": 2,
+   "totalProbability": 0.0,
+   "type": 10,
+   "unitClass": 1
+  },
+  "6559": {
+   "classification": 0,
+   "creatureDifficultyId": 6559,
+   "displays": [
+    {
+     "displayId": 1146,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.3,
+   "movementInfoId": 1693,
+   "name": "Glutinous Ooze",
    "questItems": [
     12235
    ],
@@ -51466,7 +52920,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Innkeeper Norman",
-   "sources": 2,
+   "sources": 3,
    "title": "Innkeeper",
    "totalProbability": 1.0,
    "type": 7,
@@ -51646,6 +53100,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "6826": {
+   "classification": 0,
+   "creatureDifficultyId": 6826,
+   "displays": [
+    {
+     "displayId": 5647,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1693,
+   "name": "Talvash del Kissel",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 8
+  },
   "6867": {
    "classification": 0,
    "creatureDifficultyId": 6867,
@@ -51666,7 +53144,7 @@
    "hpMultiplier": 0.5,
    "movementInfoId": 1693,
    "name": "Tracking Hound",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -52495,7 +53973,7 @@
    "questItems": [
     12230
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -52598,9 +54076,36 @@
     12230,
     20614
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 10,
+   "unitClass": 1
+  },
+  "7101": {
+   "classification": 0,
+   "creatureDifficultyId": 7101,
+   "displays": [
+    {
+     "displayId": 2832,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.3,
+   "movementInfoId": 1693,
+   "name": "Warpwood Shredder",
+   "questItems": [
+    11503
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 4,
    "unitClass": 1
   },
   "7106": {
@@ -52652,7 +54157,7 @@
    "questItems": [
     11674
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 3,
    "unitClass": 2
@@ -52745,7 +54250,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Jaedenar Cultist",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 8
@@ -52915,7 +54420,7 @@
     12822,
     238798
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 4,
    "unitClass": 1
@@ -53035,7 +54540,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Deadwood Avenger",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -53059,7 +54564,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Deadwood Shaman",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 2
@@ -53110,6 +54615,33 @@
    "sources": 2,
    "totalProbability": 0.0,
    "type": 9,
+   "unitClass": 1
+  },
+  "7168": {
+   "classification": 0,
+   "creatureDifficultyId": 7168,
+   "displays": [
+    {
+     "displayId": 5866,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": " Polly",
+   "questItems": [
+    7968
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 1,
    "unitClass": 1
   },
   "7170": {
@@ -53207,6 +54739,31 @@
    "sources": 1,
    "title": "Armor Crafter",
    "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "7231": {
+   "classification": 0,
+   "creatureDifficultyId": 7231,
+   "displays": [
+    {
+     "displayId": 6006,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1693,
+   "name": "Kelgruk Bloodaxe",
+   "sources": 1,
+   "title": "Weapon Crafter",
+   "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
   },
@@ -53323,7 +54880,7 @@
    "questItems": [
     9238
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -53350,7 +54907,7 @@
    "questItems": [
     277112
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 2
@@ -53378,7 +54935,7 @@
     9523,
     10660
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -53488,7 +55045,7 @@
    "questItems": [
     9523
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 2.0,
    "type": 6,
    "unitClass": 1
@@ -53539,6 +55096,30 @@
    "sources": 2,
    "title": "Vault Administrator",
    "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "7294": {
+   "classification": 0,
+   "creatureDifficultyId": 7294,
+   "displays": [
+    {
+     "displayId": 6064,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.1,
+   "movementInfoId": 1693,
+   "name": "Shim'la",
+   "sources": 1,
+   "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
   },
@@ -53731,7 +55312,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Withered Spearhide",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -54019,7 +55600,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Boneflayer Ghoul",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -54043,7 +55624,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Thorn Eater Ghoul",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -54187,7 +55768,7 @@
    "hpMultiplier": 8.0,
    "movementInfoId": 1693,
    "name": "Tuten'kash",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -54286,7 +55867,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Stoneskin Totem IV",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -54310,7 +55891,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Stoneskin Totem V",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -54358,7 +55939,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Siamese",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54382,7 +55963,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Silver Tabby",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54406,7 +55987,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Orange Tabby",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54454,7 +56035,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Cornish Rex",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54478,7 +56059,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Bombay",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54502,7 +56083,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "White Kitten",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54526,7 +56107,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Green Wing Macaw",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54550,7 +56131,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Senegal",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54598,7 +56179,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Hyacinth Macaw",
-   "sources": 4,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54622,7 +56203,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Prairie Chicken",
-   "sources": 4,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54646,7 +56227,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Ancona Chicken",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54670,7 +56251,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Cockroach",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -54694,7 +56275,7 @@
    "hpMultiplier": 0.455,
    "movementInfoId": 1693,
    "name": "Stoneclaw Totem V",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -54718,7 +56299,7 @@
    "hpMultiplier": 0.455,
    "movementInfoId": 1693,
    "name": "Stoneclaw Totem VI",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -54766,7 +56347,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Searing Totem VI",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -54790,7 +56371,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Strength of Earth Totem IV",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -54913,7 +56494,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Frost Resistance Totem II",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -54937,7 +56518,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Frost Resistance Totem III",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -54961,7 +56542,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Mana Spring Totem II",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -54985,7 +56566,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Mana Spring Totem III",
-   "sources": 4,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -55010,6 +56591,30 @@
    "movementInfoId": 1693,
    "name": "Mana Spring Totem IV",
    "sources": 6,
+   "totalProbability": 1.0,
+   "type": 11,
+   "unitClass": 1
+  },
+  "7424": {
+   "classification": 0,
+   "creatureDifficultyId": 7424,
+   "displays": [
+    {
+     "displayId": 4587,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.05,
+   "movementInfoId": 1693,
+   "name": "Fire Resistance Totem II",
+   "sources": 1,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -55305,7 +56910,7 @@
    "questItems": [
     240835
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -55538,7 +57143,7 @@
     18590,
     227914
    ],
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -55896,7 +57501,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Magma Totem II",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -55920,7 +57525,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Magma Totem III",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -55945,6 +57550,30 @@
    "movementInfoId": 1693,
    "name": "Magma Totem IV",
    "sources": 5,
+   "totalProbability": 1.0,
+   "type": 11,
+   "unitClass": 1
+  },
+  "7467": {
+   "classification": 0,
+   "creatureDifficultyId": 7467,
+   "displays": [
+    {
+     "displayId": 4590,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.05,
+   "movementInfoId": 1693,
+   "name": "Nature Resistance Totem",
+   "sources": 1,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -56016,7 +57645,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Windfury Totem II",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -56064,7 +57693,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Grace of Air Totem",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -56112,7 +57741,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Bloodmage Drazial",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 8
@@ -56136,7 +57765,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Bloodmage Lynnore",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -56163,7 +57792,7 @@
    "questItems": [
     21936
    ],
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 0.0,
    "type": 6,
    "unitClass": 2
@@ -56214,7 +57843,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Dark Whelpling",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -56262,7 +57891,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Emerald Whelpling",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -56286,7 +57915,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Bronze Whelpling",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -56334,7 +57963,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Tree Frog",
-   "sources": 3,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -56358,7 +57987,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Great Horned Owl",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -56382,7 +58011,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Hawk Owl",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -56454,7 +58083,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Snowshoe Rabbit",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -56605,6 +58234,33 @@
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
+  },
+  "7667": {
+   "classification": 1,
+   "creatureDifficultyId": 7667,
+   "displays": [
+    {
+     "displayId": 6768,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 12.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 9.0,
+   "movementInfoId": 1693,
+   "name": "Lady Sevine",
+   "questItems": [
+    10754
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 3,
+   "unitClass": 2
   },
   "7683": {
    "classification": 0,
@@ -57029,7 +58685,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Oran Snakewrithe",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -57117,7 +58773,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1694,
    "name": "Dream Vision",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -57635,6 +59291,33 @@
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
+  },
+  "7995": {
+   "classification": 1,
+   "creatureDifficultyId": 7995,
+   "displays": [
+    {
+     "displayId": 7121,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 2.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 5.0,
+   "movementInfoId": 1693,
+   "name": "Vile Priestess Hexx",
+   "questItems": [
+    9472
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 8
   },
   "8023": {
    "classification": 0,
@@ -58480,7 +60163,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Mechanical Chicken",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -58629,7 +60312,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Jeremiah Payson",
-   "sources": 2,
+   "sources": 3,
    "title": "Cockroach Vendor",
    "totalProbability": 1.0,
    "type": 7,
@@ -58971,7 +60654,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Eranikus the Chained",
-   "sources": 3,
+   "sources": 5,
    "totalProbability": 0.0,
    "type": 2,
    "unitClass": 1
@@ -59067,7 +60750,55 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Plague Ravager",
-   "sources": 3,
+   "sources": 4,
+   "totalProbability": 0.0,
+   "type": 4,
+   "unitClass": 1
+  },
+  "8521": {
+   "classification": 0,
+   "creatureDifficultyId": 8521,
+   "displays": [
+    {
+     "displayId": 11171,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1693,
+   "name": "Blighted Horror",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 4,
+   "unitClass": 1
+  },
+  "8522": {
+   "classification": 0,
+   "creatureDifficultyId": 8522,
+   "displays": [
+    {
+     "displayId": 11172,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1693,
+   "name": "Plague Monstrosity",
+   "sources": 1,
    "totalProbability": 0.0,
    "type": 4,
    "unitClass": 1
@@ -59120,7 +60851,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Cursed Mage",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 0.0,
    "type": 6,
    "unitClass": 8
@@ -59337,7 +61068,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Diseased Flayer",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 0.0,
    "type": 6,
    "unitClass": 1
@@ -59751,7 +61482,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Crypt Horror",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 6,
    "unitClass": 1
@@ -60064,7 +61795,7 @@
    "questItems": [
     238935
    ],
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 0.0,
    "type": 3,
    "unitClass": 1
@@ -60203,7 +61934,7 @@
     13853,
     238935
    ],
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -60231,7 +61962,7 @@
     13853,
     238935
    ],
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -60255,7 +61986,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Living Decay",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -60279,7 +62010,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Rotting Sludge",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -60472,7 +62203,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Auctioneer Leeka",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -60844,6 +62575,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "8776": {
+   "classification": 0,
+   "creatureDifficultyId": 8776,
+   "displays": [
+    {
+     "displayId": 694,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.3,
+   "movementInfoId": 1693,
+   "name": "Emerald Dragon Whelp",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 2,
+   "unitClass": 8
+  },
   "8836": {
    "classification": 0,
    "creatureDifficultyId": 8836,
@@ -60863,7 +62618,7 @@
    "hpMultiplier": 0.35,
    "movementInfoId": 1693,
    "name": "Battle Chicken",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 9,
    "unitClass": 1
@@ -61387,6 +63142,114 @@
    "type": 1,
    "unitClass": 1
   },
+  "8927": {
+   "classification": 0,
+   "creatureDifficultyId": 8927,
+   "displays": [
+    {
+     "displayId": 138638,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138639,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 24,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Dark Screecher",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "8928": {
+   "classification": 0,
+   "creatureDifficultyId": 8928,
+   "displays": [
+    {
+     "displayId": 8184,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 9033,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 3005,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 2194,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 2.5,
+   "movementInfoId": 1693,
+   "name": "Burrowing Thundersnout",
+   "sources": 1,
+   "totalProbability": 4.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "8932": {
+   "classification": 0,
+   "creatureDifficultyId": 8932,
+   "displays": [
+    {
+     "displayId": 7470,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 9354,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 9028,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 9029,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Borer Beetle",
+   "sources": 1,
+   "totalProbability": 4.0,
+   "type": 1,
+   "unitClass": 1
+  },
   "8957": {
    "classification": 0,
    "creatureDifficultyId": 8957,
@@ -61441,6 +63304,35 @@
     11172,
     277959
    ],
+   "sources": 2,
+   "totalProbability": 0.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "8960": {
+   "classification": 0,
+   "creatureDifficultyId": 8960,
+   "displays": [
+    {
+     "displayId": 9278,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 1,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1694,
+   "name": "Felpaw Scavenger",
+   "questItems": [
+    11172,
+    277959
+   ],
    "sources": 1,
    "totalProbability": 0.0,
    "type": 1,
@@ -61470,7 +63362,7 @@
     11172,
     277959
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -61647,7 +63539,7 @@
     21987,
     11129
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 4,
    "unitClass": 1
@@ -61773,7 +63665,7 @@
    "hpMultiplier": 4.0,
    "movementInfoId": 1693,
    "name": "Verek",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 0.0,
    "type": 3,
    "unitClass": 1
@@ -62169,7 +64061,7 @@
    "questItems": [
     21982
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -62442,7 +64334,7 @@
    "questItems": [
     13352
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 2
@@ -62469,7 +64361,7 @@
    "questCurrencies": [
     3469
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -62772,7 +64664,7 @@
    "questItems": [
     22138
    ],
-   "sources": 1,
+   "sources": 2,
    "title": "Firebrand Legion",
    "totalProbability": 100.0,
    "type": 7,
@@ -62858,7 +64750,7 @@
    "questItems": [
     22138
    ],
-   "sources": 1,
+   "sources": 2,
    "title": "Firebrand Legion",
    "totalProbability": 100.0,
    "type": 7,
@@ -62944,7 +64836,7 @@
    "questItems": [
     22138
    ],
-   "sources": 1,
+   "sources": 2,
    "title": "Firebrand Legion",
    "totalProbability": 100.0,
    "type": 7,
@@ -63332,7 +65224,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Scarlet Warder",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 2
@@ -63442,7 +65334,7 @@
    "hpMultiplier": 2.0,
    "movementInfoId": 1693,
    "name": "Gadgetzan Bruiser",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 5.0,
    "type": 7,
    "unitClass": 1
@@ -63469,7 +65361,7 @@
    "questItems": [
     5030
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -63508,6 +65400,30 @@
    "hpMultiplier": 2.0,
    "movementInfoId": 1693,
    "name": "Freewind Brave",
+   "sources": 1,
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "9544": {
+   "classification": 0,
+   "creatureDifficultyId": 9544,
+   "displays": [
+    {
+     "displayId": 8665,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.3,
+   "movementInfoId": 1693,
+   "name": "Yuka Screwspigot",
    "sources": 1,
    "totalProbability": 100.0,
    "type": 7,
@@ -63737,7 +65653,7 @@
     16786,
     272018
    ],
-   "sources": 1,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 2,
    "unitClass": 1
@@ -63880,7 +65796,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Lil' Smoky",
-   "sources": 1,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -63909,6 +65825,30 @@
    "type": 12,
    "unitClass": 1
   },
+  "9687": {
+   "classification": 0,
+   "creatureDifficultyId": 9687,
+   "displays": [
+    {
+     "displayId": 4590,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.05,
+   "movementInfoId": 1693,
+   "name": "Windwall Totem",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 11,
+   "unitClass": 1
+  },
   "9689": {
    "classification": 0,
    "creatureDifficultyId": 9689,
@@ -63928,7 +65868,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Windwall Totem III",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -64943,6 +66883,31 @@
    "type": 7,
    "unitClass": 1
   },
+  "9988": {
+   "classification": 0,
+   "creatureDifficultyId": 9988,
+   "displays": [
+    {
+     "displayId": 9261,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Xon'cha",
+   "sources": 1,
+   "title": "Stable Master",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "9989": {
    "classification": 0,
    "creatureDifficultyId": 9989,
@@ -65038,7 +67003,7 @@
    "questItems": [
     11837
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -65112,7 +67077,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Anya Maulray",
-   "sources": 2,
+   "sources": 3,
    "title": "Stable Master",
    "totalProbability": 1.0,
    "type": 7,
@@ -65314,7 +67279,7 @@
    "questItems": [
     9523
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -65645,6 +67610,30 @@
    "type": 2,
    "unitClass": 1
   },
+  "10199": {
+   "classification": 4,
+   "creatureDifficultyId": 10199,
+   "displays": [
+    {
+     "displayId": 9491,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1693,
+   "name": "Grizzle Snowpaw",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 2
+  },
   "10216": {
    "classification": 0,
    "creatureDifficultyId": 10216,
@@ -65846,6 +67835,30 @@
    "sources": 6,
    "totalProbability": 2.0,
    "type": 1,
+   "unitClass": 1
+  },
+  "10260": {
+   "classification": 0,
+   "creatureDifficultyId": 10260,
+   "displays": [
+    {
+     "displayId": 9561,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1693,
+   "name": "Kibler",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
    "unitClass": 1
   },
   "10261": {
@@ -66738,7 +68751,7 @@
    "questItems": [
     13174
    ],
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 3.0,
    "type": 6,
    "unitClass": 1
@@ -66801,7 +68814,7 @@
    "hpMultiplier": 2.0,
    "movementInfoId": 1693,
    "name": "Spectral Citizen",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 4.0,
    "type": 6,
    "unitClass": 1
@@ -67110,7 +69123,7 @@
    "questItems": [
     13174
    ],
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 0.0,
    "type": 6,
    "unitClass": 1
@@ -68102,7 +70115,7 @@
    "hpMultiplier": 0.3,
    "movementInfoId": 1693,
    "name": "Plagued Rat",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 3.0,
    "type": 1,
    "unitClass": 1
@@ -68262,6 +70275,30 @@
    "sources": 1,
    "totalProbability": 0.0,
    "type": 6,
+   "unitClass": 1
+  },
+  "10467": {
+   "classification": 0,
+   "creatureDifficultyId": 10467,
+   "displays": [
+    {
+     "displayId": 4587,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.05,
+   "movementInfoId": 1693,
+   "name": "Mana Tide Totem",
+   "sources": 2,
+   "totalProbability": 1.0,
+   "type": 11,
    "unitClass": 1
   },
   "10468": {
@@ -68556,7 +70593,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Scholomance Necromancer",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 2
@@ -68984,7 +71021,7 @@
    "questItems": [
     13725
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 2
@@ -69502,7 +71539,7 @@
    "questCurrencies": [
     3469
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -69526,7 +71563,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Smolderweb Hatchling",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -70038,7 +72075,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Shahram",
-   "sources": 1,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -70520,7 +72557,7 @@
    "hpMultiplier": 1.15,
    "movementInfoId": 1693,
    "name": "Royal Overseer Bauhaus",
-   "sources": 2,
+   "sources": 3,
    "title": "Undercity Census",
    "totalProbability": 100.0,
    "type": 7,
@@ -70912,7 +72949,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Undead Scarab",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 6,
    "unitClass": 8
@@ -70984,7 +73021,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Harbinger Balthazad",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -71060,7 +73097,7 @@
    "questItems": [
     12925
    ],
-   "sources": 1,
+   "sources": 3,
    "title": "Vengeance",
    "totalProbability": 0.0,
    "type": 1,
@@ -71168,7 +73205,7 @@
    "questCurrencies": [
     3469
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -71327,7 +73364,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Greta Mosshoof",
-   "sources": 4,
+   "sources": 5,
    "title": "Emerald Circle",
    "totalProbability": 1.0,
    "type": 7,
@@ -71648,7 +73685,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1708,
    "name": "Alterac Ram",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -71711,7 +73748,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Fallen Hero",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 4.0,
    "type": 6,
    "unitClass": 1
@@ -71738,7 +73775,7 @@
    "questCurrencies": [
     3469
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -72055,7 +74092,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Caretaker Alen",
-   "sources": 1,
+   "sources": 2,
    "title": "The Argent Dawn",
    "totalProbability": 100.0,
    "type": 7,
@@ -72080,7 +74117,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Duke Nicholas Zverenhoff",
-   "sources": 2,
+   "sources": 3,
    "title": "The Argent Dawn",
    "totalProbability": 100.0,
    "type": 7,
@@ -72244,7 +74281,7 @@
    "hpMultiplier": 1.02,
    "movementInfoId": 1693,
    "name": "Victor Ward",
-   "sources": 2,
+   "sources": 3,
    "title": "Journeyman Tailor",
    "totalProbability": 1.0,
    "type": 7,
@@ -72269,7 +74306,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Rhiannon Davis",
-   "sources": 2,
+   "sources": 3,
    "title": "Expert Tailor",
    "totalProbability": 1.0,
    "type": 7,
@@ -72663,7 +74700,7 @@
    "questItems": [
     13194
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -72780,6 +74817,30 @@
    "title": "The Argent Dawn",
    "totalProbability": 4.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "11101": {
+   "classification": 0,
+   "creatureDifficultyId": 11101,
+   "displays": [
+    {
+     "displayId": 4587,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.05,
+   "movementInfoId": 1693,
+   "name": "Mana Tide Totem III",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 11,
    "unitClass": 1
   },
   "11102": {
@@ -73696,7 +75757,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Summoned Skeleton",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -73783,7 +75844,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Scholomance Handler",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 2
@@ -74202,6 +76263,30 @@
    "type": 6,
    "unitClass": 1
   },
+  "11291": {
+   "classification": 0,
+   "creatureDifficultyId": 11291,
+   "displays": [
+    {
+     "displayId": 4769,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.3,
+   "movementInfoId": 1693,
+   "name": "Unliving Mossflayer",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 6,
+   "unitClass": 1
+  },
   "11296": {
    "classification": 0,
    "creatureDifficultyId": 11296,
@@ -74236,7 +76321,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Darrowshire Poltergeist",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 6,
    "unitClass": 1
@@ -74260,7 +76345,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Ragefire Trogg",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -74284,7 +76369,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Ragefire Shaman",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 2
@@ -74308,9 +76393,33 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Earthborer",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
+   "unitClass": 1
+  },
+  "11321": {
+   "classification": 1,
+   "creatureDifficultyId": 11321,
+   "displays": [
+    {
+     "displayId": 2075,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Molten Elemental",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 4,
    "unitClass": 1
   },
   "11322": {
@@ -74351,7 +76460,7 @@
     14396,
     14395
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 2
@@ -74429,6 +76538,33 @@
    "type": 7,
    "unitClass": 1
   },
+  "11448": {
+   "classification": 1,
+   "creatureDifficultyId": 11448,
+   "displays": [
+    {
+     "displayId": 14423,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 3.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 5.0,
+   "movementInfoId": 1693,
+   "name": "Gordok Warlock",
+   "questItems": [
+    21982
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 8
+  },
   "11451": {
    "classification": 1,
    "creatureDifficultyId": 11451,
@@ -74451,7 +76587,7 @@
    "questItems": [
     18603
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 3,
    "unitClass": 1
@@ -74478,10 +76614,37 @@
    "questItems": [
     18603
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 3,
    "unitClass": 2
+  },
+  "11456": {
+   "classification": 1,
+   "creatureDifficultyId": 11456,
+   "displays": [
+    {
+     "displayId": 2014,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.5,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Wildspawn Shadowstalker",
+   "questItems": [
+    18603
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 3,
+   "unitClass": 1
   },
   "11518": {
    "classification": 1,
@@ -74623,7 +76786,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Necrofiend",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 1
@@ -74701,7 +76864,7 @@
    "hpMultiplier": 0.3,
    "movementInfoId": 1693,
    "name": "Risen Guardian",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 4.0,
    "type": 6,
    "unitClass": 2
@@ -74959,7 +77122,7 @@
    "hpMultiplier": 0.2,
    "movementInfoId": 1693,
    "name": "Servant of Alexi Barov",
-   "sources": 2,
+   "sources": 4,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -74983,7 +77146,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Morloch",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 2
@@ -75153,6 +77316,31 @@
    "type": 7,
    "unitClass": 1
   },
+  "11701": {
+   "classification": 0,
+   "creatureDifficultyId": 11701,
+   "displays": [
+    {
+     "displayId": 11667,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1693,
+   "name": "Mor'vek",
+   "sources": 1,
+   "title": "Ravasaur Trainers",
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "11716": {
    "classification": 0,
    "creatureDifficultyId": 11716,
@@ -75198,6 +77386,33 @@
    "name": "Hive'Ashi Swarmer",
    "questItems": [
     20457
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
+   "unitClass": 1
+  },
+  "11728": {
+   "classification": 1,
+   "creatureDifficultyId": 11728,
+   "displays": [
+    {
+     "displayId": 11085,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Hive'Zora Reaver",
+   "questItems": [
+    20458
    ],
    "sources": 1,
    "totalProbability": 0.0,
@@ -75256,7 +77471,7 @@
     22381,
     20373
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -75285,7 +77500,7 @@
     22381,
     20374
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -75314,7 +77529,7 @@
     22381,
     20375
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -75343,7 +77558,7 @@
     22381,
     20376
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -75372,9 +77587,57 @@
     22381,
     20377
    ],
+   "sources": 2,
+   "totalProbability": 0.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "11740": {
+   "classification": 0,
+   "creatureDifficultyId": 11740,
+   "displays": [
+    {
+     "displayId": 15386,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.2,
+   "movementInfoId": 1693,
+   "name": "Dredge Striker",
    "sources": 1,
    "totalProbability": 0.0,
    "type": 1,
+   "unitClass": 1
+  },
+  "11744": {
+   "classification": 0,
+   "creatureDifficultyId": 11744,
+   "displays": [
+    {
+     "displayId": 8715,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1701,
+   "name": "Dust Stormer",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 4,
    "unitClass": 1
   },
   "11750": {
@@ -75543,6 +77806,30 @@
    "sources": 1,
    "totalProbability": 1.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "11781": {
+   "classification": 1,
+   "creatureDifficultyId": 11781,
+   "displays": [
+    {
+     "displayId": 11711,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.5,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Ambershard Crusher",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 4,
    "unitClass": 1
   },
   "11795": {
@@ -75778,7 +78065,7 @@
    "hpMultiplier": 2.0,
    "movementInfoId": 1693,
    "name": "Moonglade Warden",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 2
@@ -75949,6 +78236,31 @@
    "sources": 1,
    "title": "Weapon Master",
    "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "11868": {
+   "classification": 1,
+   "creatureDifficultyId": 11868,
+   "displays": [
+    {
+     "displayId": 11801,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 7.0,
+   "movementInfoId": 1693,
+   "name": "Sayoc",
+   "sources": 1,
+   "title": "Weapon Master",
+   "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
   },
@@ -76378,7 +78690,7 @@
    "hpMultiplier": 50.0,
    "movementInfoId": 1693,
    "name": "Vanndar Stormpike",
-   "sources": 2,
+   "sources": 3,
    "title": "Stormpike General",
    "totalProbability": 1.0,
    "type": 7,
@@ -77254,6 +79566,34 @@
    "type": 1,
    "unitClass": 1
   },
+  "12207": {
+   "classification": 1,
+   "creatureDifficultyId": 12207,
+   "displays": [
+    {
+     "displayId": 6737,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.5,
+   "family": 25,
+   "flags": [
+    134217736,
+    0,
+    0
+   ],
+   "hpMultiplier": 5.5,
+   "movementInfoId": 1693,
+   "name": "Thessala Hydra",
+   "questItems": [
+    17684
+   ],
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 1,
+   "unitClass": 1
+  },
   "12237": {
    "classification": 2,
    "creatureDifficultyId": 12237,
@@ -77327,7 +79667,7 @@
    "questItems": [
     15767
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 6,
    "unitClass": 1
@@ -77399,7 +79739,7 @@
    "hpMultiplier": 0.75,
    "movementInfoId": 1693,
    "name": "Mechanical Yeti",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
@@ -77625,7 +79965,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Lifelike Toad",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -77652,6 +79992,30 @@
    "sources": 1,
    "totalProbability": 0.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "12426": {
+   "classification": 0,
+   "creatureDifficultyId": 12426,
+   "displays": [
+    {
+     "displayId": 1555,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 2.0,
+   "movementInfoId": 1693,
+   "name": "Masterwork Target Dummy",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 9,
    "unitClass": 1
   },
   "12427": {
@@ -78637,7 +81001,7 @@
    "questItems": [
     17009
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 2
@@ -79396,7 +81760,7 @@
    "hpMultiplier": 10.0,
    "movementInfoId": 1693,
    "name": "Alliance Spirit Guide",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 2.0,
    "type": 7,
    "unitClass": 2
@@ -79425,7 +81789,7 @@
    "hpMultiplier": 10.0,
    "movementInfoId": 1693,
    "name": "Horde Spirit Guide",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 2.0,
    "type": 7,
    "unitClass": 2
@@ -79737,7 +82101,7 @@
    "hpMultiplier": 10.0,
    "movementInfoId": 1693,
    "name": "Smith Regzar",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -80519,7 +82883,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Nardstrum Copperpinch",
-   "sources": 2,
+   "sources": 3,
    "title": "Smokywood Pastures",
    "totalProbability": 100.0,
    "type": 7,
@@ -80544,7 +82908,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Jaycrue Copperpinch",
-   "sources": 2,
+   "sources": 3,
    "title": "Smokywood Pastures",
    "totalProbability": 100.0,
    "type": 7,
@@ -81101,7 +83465,7 @@
     17684,
     17757
    ],
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 2
@@ -82086,7 +84450,7 @@
    "hpMultiplier": 8.0,
    "movementInfoId": 1710,
    "name": "Guard Mol'dar",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -82110,7 +84474,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Field Repair Bot 74A",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 9,
    "unitClass": 1
@@ -82158,7 +84522,7 @@
    "hpMultiplier": 0.4,
    "movementInfoId": 1693,
    "name": "Thornling",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 4,
    "unitClass": 1
@@ -82504,7 +84868,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Seeker Cromwell",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -82528,7 +84892,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Seeker Nahr",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -82552,7 +84916,7 @@
    "hpMultiplier": 3.0,
    "movementInfoId": 1693,
    "name": "Seeker Thompson",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -82773,6 +85137,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "14465": {
+   "classification": 0,
+   "creatureDifficultyId": 14465,
+   "displays": [
+    {
+     "displayId": 14541,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Alliance Battle Standard",
+   "sources": 2,
+   "totalProbability": 0.0,
+   "type": 10,
+   "unitClass": 1
+  },
   "14466": {
    "classification": 0,
    "creatureDifficultyId": 14466,
@@ -82792,9 +85180,33 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Horde Battle Standard",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 10,
+   "unitClass": 1
+  },
+  "14488": {
+   "classification": 4,
+   "creatureDifficultyId": 14488,
+   "displays": [
+    {
+     "displayId": 5782,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.15,
+   "movementInfoId": 1693,
+   "name": "Roloch",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
    "unitClass": 1
   },
   "14496": {
@@ -83333,6 +85745,30 @@
    "type": 10,
    "unitClass": 1
   },
+  "14711": {
+   "classification": 0,
+   "creatureDifficultyId": 14711,
+   "displays": [
+    {
+     "displayId": 10487,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    67108864,
+    0
+   ],
+   "hpMultiplier": 1.5,
+   "movementInfoId": 1693,
+   "name": "Plague Eater",
+   "sources": 1,
+   "totalProbability": 100.0,
+   "type": 6,
+   "unitClass": 1
+  },
   "14720": {
    "classification": 1,
    "creatureDifficultyId": 14720,
@@ -83525,7 +85961,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Ralston Farnsley",
-   "sources": 2,
+   "sources": 3,
    "title": "Horde Cloth Quartermaster",
    "totalProbability": 100.0,
    "type": 7,
@@ -83654,7 +86090,7 @@
    "hpMultiplier": 20.0,
    "movementInfoId": 1693,
    "name": "Dun Baldar South Marshal",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -83771,7 +86207,7 @@
    "hpMultiplier": 20.0,
    "movementInfoId": 1693,
    "name": "Iceblood Marshal",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -83810,7 +86246,7 @@
    "hpMultiplier": 20.0,
    "movementInfoId": 1693,
    "name": "Tower Point Marshal",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -83888,7 +86324,7 @@
    "hpMultiplier": 20.0,
    "movementInfoId": 1693,
    "name": "West Frostwolf Marshal",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -84224,7 +86660,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Sayge",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 2
@@ -84416,7 +86852,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Jubling",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -84455,7 +86891,7 @@
    "hpMultiplier": 0.2,
    "movementInfoId": 1695,
    "name": "Spider",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 4.0,
    "type": 8,
    "unitClass": 1
@@ -84996,6 +87432,31 @@
    "type": 7,
    "unitClass": 1
   },
+  "15177": {
+   "classification": 1,
+   "creatureDifficultyId": 15177,
+   "displays": [
+    {
+     "displayId": 15313,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Cloud Skydancer",
+   "sources": 1,
+   "title": "Hippogryph Master",
+   "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "15178": {
    "classification": 1,
    "creatureDifficultyId": 15178,
@@ -85065,7 +87526,7 @@
    "hpMultiplier": 30.0,
    "movementInfoId": 1693,
    "name": "Commander Mar'alith",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -85131,6 +87592,30 @@
    "sources": 1,
    "totalProbability": 100.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "15185": {
+   "classification": 1,
+   "creatureDifficultyId": 15185,
+   "displays": [
+    {
+     "displayId": 6370,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1708,
+   "name": "Brood of Nozdormu",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 2,
    "unitClass": 1
   },
   "15187": {
@@ -85282,6 +87767,30 @@
    "type": 10,
    "unitClass": 1
   },
+  "15270": {
+   "classification": 0,
+   "creatureDifficultyId": 15270,
+   "displays": [
+    {
+     "displayId": 15371,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.2,
+   "movementInfoId": 1693,
+   "name": "Huum Wildmane",
+   "sources": 1,
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "15282": {
    "classification": 0,
    "creatureDifficultyId": 15282,
@@ -85325,7 +87834,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 1693,
    "name": "Ancient Mana Spring Totem",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -85470,7 +87979,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Disgusting Oozeling",
-   "sources": 3,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -85581,7 +88090,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Auctioneer Stockton",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -85605,7 +88114,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Auctioneer Yarly",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -85677,7 +88186,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Auctioneer Cain",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -85701,7 +88210,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Auctioneer Naxxremis",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -85725,7 +88234,7 @@
    "hpMultiplier": 1.25,
    "movementInfoId": 1693,
    "name": "Auctioneer Tricket",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -85773,9 +88282,105 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Tranquil Mechanical Yeti",
-   "sources": 3,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
+   "unitClass": 1
+  },
+  "15705": {
+   "classification": 0,
+   "creatureDifficultyId": 15705,
+   "displays": [
+    {
+     "displayId": 15663,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1699,
+   "name": "Winter's Little Helper",
+   "sources": 2,
+   "totalProbability": 1.0,
+   "type": 10,
+   "unitClass": 1
+  },
+  "15706": {
+   "classification": 0,
+   "creatureDifficultyId": 15706,
+   "displays": [
+    {
+     "displayId": 15904,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1699,
+   "name": "Winter Reindeer",
+   "sources": 2,
+   "totalProbability": 1.0,
+   "type": 12,
+   "unitClass": 1
+  },
+  "15710": {
+   "classification": 0,
+   "creatureDifficultyId": 15710,
+   "displays": [
+    {
+     "displayId": 15671,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1699,
+   "name": "Tiny Snowman",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 12,
+   "unitClass": 1
+  },
+  "15721": {
+   "classification": 0,
+   "creatureDifficultyId": 15721,
+   "displays": [
+    {
+     "displayId": 15684,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.75,
+   "movementInfoId": 1693,
+   "name": "Mechanical Greench",
+   "sources": 2,
+   "totalProbability": 0.0,
+   "type": 1,
    "unitClass": 1
   },
   "15722": {
@@ -85848,6 +88453,30 @@
    "name": "Wonderform Operator",
    "sources": 5,
    "title": "Smokywood Pastures",
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "15746": {
+   "classification": 0,
+   "creatureDifficultyId": 15746,
+   "displays": [
+    {
+     "displayId": 15698,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.05,
+   "movementInfoId": 1693,
+   "name": "Great-father Winter's Helper",
+   "sources": 1,
    "totalProbability": 100.0,
    "type": 7,
    "unitClass": 1
@@ -86110,7 +88739,7 @@
    "hpMultiplier": 0.2,
    "movementInfoId": 1695,
    "name": "Larva",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 3.0,
    "type": 8,
    "unitClass": 1
@@ -86479,6 +89108,30 @@
    "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "17074": {
+   "classification": 0,
+   "creatureDifficultyId": 17074,
+   "displays": [
+    {
+     "displayId": 11686,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Cenarion Scout",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
    "unitClass": 1
   },
   "17255": {
@@ -87824,7 +90477,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Major Mattingly",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 0.0,
    "type": 10,
    "unitClass": 1
@@ -87973,7 +90626,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Summoned Incubus",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 3,
    "unitClass": 2
@@ -88072,7 +90725,7 @@
    "hpMultiplier": 1.15,
    "movementInfoId": 1693,
    "name": "Owen Thadd",
-   "sources": 2,
+   "sources": 3,
    "title": "Librarian",
    "totalProbability": 1.0,
    "type": 7,
@@ -88466,6 +91119,33 @@
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
+  },
+  "222531": {
+   "classification": 1,
+   "creatureDifficultyId": 272584,
+   "displays": [
+    {
+     "displayId": 119498,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 2.0,
+   "flags": [
+    134217728,
+    67108864,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "movementInfoId": 1693,
+   "name": "Ragged Traveler",
+   "questItems": [
+    11468
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 8
   },
   "222580": {
    "classification": 0,
@@ -88993,7 +91673,7 @@
     18624,
     235645
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 3,
    "unitClass": 1
@@ -89749,7 +92429,7 @@
    ],
    "hpMultiplier": 3.0,
    "name": "Legashi Subjugator",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 3,
    "unitClass": 8
@@ -89856,6 +92536,30 @@
    "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
+   "unitClass": 1
+  },
+  "248199": {
+   "classification": 0,
+   "creatureDifficultyId": 327734,
+   "displays": [
+    {
+     "displayId": 139627,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "name": "Beneris",
+   "sources": 1,
+   "title": "Enchanter",
+   "totalProbability": 1.0,
+   "type": 7,
    "unitClass": 1
   },
   "248200": {
@@ -90438,7 +93142,7 @@
     273642,
     272973
    ],
-   "sources": 4,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 6,
    "unitClass": 2
@@ -90573,6 +93277,30 @@
    "sources": 2,
    "totalProbability": 1.0,
    "type": 6,
+   "unitClass": 1
+  },
+  "249363": {
+   "classification": 0,
+   "creatureDifficultyId": 328944,
+   "displays": [
+    {
+     "displayId": 136971,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1693,
+   "name": "Yala Windwatcher",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
    "unitClass": 1
   },
   "249474": {
@@ -90880,7 +93608,7 @@
    "hpMultiplier": 0.2,
    "movementInfoId": 1695,
    "name": "Wilted Lashling",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -91096,7 +93824,7 @@
    "hpMultiplier": 55.2,
    "movementInfoId": 1694,
    "name": "Ala'ro",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -91457,7 +94185,7 @@
     268540,
     268580
    ],
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 0.0,
    "type": 6,
    "unitClass": 1
@@ -91486,6 +94214,119 @@
    "type": 6,
    "unitClass": 2
   },
+  "250868": {
+   "classification": 0,
+   "creatureDifficultyId": 330478,
+   "displays": [
+    {
+     "displayId": 136536,
+     "probability": 1.0,
+     "scale": 0.6
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 319,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1694,
+   "name": "Vuldren",
+   "sources": 2,
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "250873": {
+   "classification": 0,
+   "creatureDifficultyId": 330483,
+   "displays": [
+    {
+     "displayId": 136536,
+     "probability": 0.3,
+     "scale": 0.6
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 319,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1694,
+   "name": "Juvenile Vuldren",
+   "sources": 1,
+   "totalProbability": 0.3,
+   "type": 1,
+   "unitClass": 1
+  },
+  "250926": {
+   "classification": 0,
+   "creatureDifficultyId": 330536,
+   "displays": [
+    {
+     "displayId": 136607,
+     "probability": 1.0,
+     "scale": 0.7
+    },
+    {
+     "displayId": 136608,
+     "probability": 0.5,
+     "scale": 0.8
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 4,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1694,
+   "name": "Scrawny Ursera",
+   "questItems": [
+    251918
+   ],
+   "sources": 1,
+   "totalProbability": 1.5,
+   "type": 1,
+   "unitClass": 1
+  },
+  "250937": {
+   "classification": 0,
+   "creatureDifficultyId": 330547,
+   "displays": [
+    {
+     "displayId": 136605,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 136604,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 4,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1694,
+   "name": "Ursera Scavenger",
+   "sources": 1,
+   "totalProbability": 2.0,
+   "type": 1,
+   "unitClass": 1
+  },
   "251001": {
    "classification": 0,
    "creatureDifficultyId": 330617,
@@ -91512,6 +94353,700 @@
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
+  },
+  "251115": {
+   "classification": 0,
+   "creatureDifficultyId": 331523,
+   "displays": [
+    {
+     "displayId": 136606,
+     "probability": 1.0,
+     "scale": 1.3
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 4,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1694,
+   "name": "Urs'anah",
+   "questItems": [
+    252665
+   ],
+   "sources": 1,
+   "title": "The Den Mother",
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "251143": {
+   "classification": 0,
+   "creatureDifficultyId": 331947,
+   "displays": [
+    {
+     "displayId": 137907,
+     "probability": 0.0,
+     "scale": 0.7
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Roiling Winds",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
+   "unitClass": 1
+  },
+  "251145": {
+   "classification": 0,
+   "creatureDifficultyId": 331949,
+   "displays": [
+    {
+     "displayId": 136836,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 136837,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Al'Aketh Brute",
+   "questItems": [
+    251924
+   ],
+   "sources": 1,
+   "totalProbability": 2.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251160": {
+   "classification": 0,
+   "creatureDifficultyId": 331964,
+   "displays": [
+    {
+     "displayId": 137690,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 137691,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 143529,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 143530,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 143531,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Al'Aketh Convert",
+   "questItems": [
+    251924
+   ],
+   "sources": 1,
+   "totalProbability": 5.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251169": {
+   "classification": 0,
+   "creatureDifficultyId": 331973,
+   "displays": [
+    {
+     "displayId": 139279,
+     "probability": 0.0,
+     "scale": 0.3
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Pesky Cirrusfly",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 1,
+   "unitClass": 8
+  },
+  "251245": {
+   "classification": 0,
+   "creatureDifficultyId": 332051,
+   "displays": [
+    {
+     "displayId": 143625,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 143626,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 2,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1694,
+   "name": "Prideclaw",
+   "questItems": [
+    252670
+   ],
+   "sources": 2,
+   "totalProbability": 2.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "251306": {
+   "classification": 0,
+   "creatureDifficultyId": 332113,
+   "displays": [
+    {
+     "displayId": 136941,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.2,
+   "movementInfoId": 1695,
+   "name": "Hoarder",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 8,
+   "unitClass": 1
+  },
+  "251361": {
+   "classification": 0,
+   "creatureDifficultyId": 332168,
+   "displays": [
+    {
+     "displayId": 136966,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Rorian the Dayseeker",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251362": {
+   "classification": 0,
+   "creatureDifficultyId": 332169,
+   "displays": [
+    {
+     "displayId": 136968,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Ailee Farheart",
+   "sources": 1,
+   "title": "Rangers of Thendal Grove",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251363": {
+   "classification": 0,
+   "creatureDifficultyId": 332170,
+   "displays": [
+    {
+     "displayId": 137697,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Dalia the Collector",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251364": {
+   "classification": 0,
+   "creatureDifficultyId": 332171,
+   "displays": [
+    {
+     "displayId": 136969,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Destin Thriceforged",
+   "sources": 1,
+   "title": "Weapon Merchant",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251365": {
+   "classification": 0,
+   "creatureDifficultyId": 332172,
+   "displays": [
+    {
+     "displayId": 138156,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Jolee Brightmeadows",
+   "sources": 1,
+   "title": "Cloth & Leather Armor",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251366": {
+   "classification": 0,
+   "creatureDifficultyId": 332173,
+   "displays": [
+    {
+     "displayId": 137339,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Aetheen of the Gales",
+   "sources": 1,
+   "title": "Elder of Zephras Isle",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251368": {
+   "classification": 0,
+   "creatureDifficultyId": 332175,
+   "displays": [
+    {
+     "displayId": 136967,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Elatrell Featherlight",
+   "sources": 1,
+   "title": "Rangers of Thendal Grove",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251371": {
+   "classification": 0,
+   "creatureDifficultyId": 332178,
+   "displays": [
+    {
+     "displayId": 136972,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Falorne Fallwind",
+   "sources": 1,
+   "title": "High Order",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251373": {
+   "classification": 0,
+   "creatureDifficultyId": 332180,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 136974,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Xyton Silverwind",
+   "sources": 1,
+   "title": "Druid Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251374": {
+   "classification": 0,
+   "creatureDifficultyId": 332181,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 136975,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Windshaper Boro",
+   "sources": 1,
+   "title": "Shaman Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251376": {
+   "classification": 0,
+   "creatureDifficultyId": 332183,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 136976,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Tai'ree Farsight",
+   "sources": 1,
+   "title": "Hunter Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251379": {
+   "classification": 0,
+   "creatureDifficultyId": 332186,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 136977,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Dorii Brightwhisper",
+   "sources": 1,
+   "title": "Mage Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251389": {
+   "classification": 0,
+   "creatureDifficultyId": 332196,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 136981,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Akeri Duskblade",
+   "sources": 1,
+   "title": "Rogue Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251404": {
+   "classification": 0,
+   "creatureDifficultyId": 332211,
+   "displays": [
+    {
+     "displayId": 136996,
+     "probability": 0.0,
+     "scale": 1.5
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.7,
+   "movementInfoId": 1693,
+   "name": "Cirrusfly Queen",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "251428": {
+   "classification": 0,
+   "creatureDifficultyId": 332236,
+   "displays": [
+    {
+     "displayId": 136941,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.2,
+   "movementInfoId": 1695,
+   "name": "Hoarder",
+   "sources": 2,
+   "totalProbability": 1.0,
+   "type": 8,
+   "unitClass": 1
+  },
+  "251437": {
+   "classification": 0,
+   "creatureDifficultyId": 332245,
+   "displays": [
+    {
+     "displayId": 137015,
+     "probability": 0.0,
+     "scale": 2.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    1207959552,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.35,
+   "movementInfoId": 1693,
+   "name": "Fireflies",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 8,
+   "unitClass": 1
+  },
+  "251448": {
+   "classification": 0,
+   "creatureDifficultyId": 332256,
+   "displays": [
+    {
+     "displayId": 136838,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 136839,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Al'Aketh Neophyte",
+   "questItems": [
+    251924
+   ],
+   "sources": 1,
+   "totalProbability": 2.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251451": {
+   "classification": 0,
+   "creatureDifficultyId": 332259,
+   "displays": [
+    {
+     "displayId": 137019,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Al'Aketh Ambusher",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251487": {
+   "classification": 0,
+   "creatureDifficultyId": 332295,
+   "displays": [
+    {
+     "displayId": 139694,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Ventaari Brightwish",
+   "sources": 1,
+   "title": "Windshapers",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
   },
   "251488": {
    "classification": 1,
@@ -91586,6 +95121,163 @@
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
+  },
+  "251523": {
+   "classification": 0,
+   "creatureDifficultyId": 332331,
+   "displays": [
+    {
+     "displayId": 138153,
+     "probability": 1.0,
+     "scale": 1.2
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Constable Aonda",
+   "sources": 1,
+   "title": "Peacekeeper",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251537": {
+   "classification": 0,
+   "creatureDifficultyId": 332345,
+   "displays": [
+    {
+     "displayId": 136970,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Uualia Suncrest",
+   "sources": 1,
+   "title": "General Goods",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251559": {
+   "classification": 0,
+   "creatureDifficultyId": 332367,
+   "displays": [
+    {
+     "displayId": 136941,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 147397,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.2,
+   "movementInfoId": 1695,
+   "name": "Hoarder",
+   "sources": 2,
+   "totalProbability": 2.0,
+   "type": 8,
+   "unitClass": 1
+  },
+  "251617": {
+   "classification": 0,
+   "creatureDifficultyId": 332435,
+   "displays": [
+    {
+     "displayId": 137141,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.2,
+   "movementInfoId": 1695,
+   "name": "Peeps",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 8,
+   "unitClass": 1
+  },
+  "251661": {
+   "classification": 0,
+   "creatureDifficultyId": 332479,
+   "displays": [
+    {
+     "displayId": 144243,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 144240,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 12,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Galestrider",
+   "sources": 2,
+   "totalProbability": 2.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "251662": {
+   "classification": 0,
+   "creatureDifficultyId": 332480,
+   "displays": [
+    {
+     "displayId": 137158,
+     "probability": 0.0,
+     "scale": 0.75
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Living Lightning",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
+   "unitClass": 8
   },
   "251782": {
    "classification": 0,
@@ -91730,6 +95422,155 @@
    "type": 3,
    "unitClass": 2
   },
+  "251902": {
+   "classification": 0,
+   "creatureDifficultyId": 332726,
+   "displays": [
+    {
+     "displayId": 138155,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Illaya Amberwind",
+   "sources": 2,
+   "title": "Elder Windshaper",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251903": {
+   "classification": 0,
+   "creatureDifficultyId": 332727,
+   "displays": [
+    {
+     "displayId": 138154,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Rathiril Sunlance",
+   "sources": 1,
+   "title": "Elder of the High Order",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251904": {
+   "classification": 0,
+   "creatureDifficultyId": 332728,
+   "displays": [
+    {
+     "displayId": 138143,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Sania Silverstream",
+   "sources": 1,
+   "title": "Al'Aketh Missionary",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251905": {
+   "classification": 0,
+   "creatureDifficultyId": 332729,
+   "displays": [
+    {
+     "displayId": 137343,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Zerril Softbreeze",
+   "sources": 2,
+   "title": "Cook",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251906": {
+   "classification": 0,
+   "creatureDifficultyId": 332730,
+   "displays": [
+    {
+     "displayId": 138107,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Teeri Wellwind",
+   "sources": 2,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251913": {
+   "classification": 0,
+   "creatureDifficultyId": 332737,
+   "displays": [
+    {
+     "displayId": 144935,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Aedi Thriceforged",
+   "sources": 1,
+   "title": "Blacksmith",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
   "251953": {
    "classification": 0,
    "creatureDifficultyId": 332777,
@@ -91803,6 +95644,84 @@
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 8
+  },
+  "251964": {
+   "classification": 0,
+   "creatureDifficultyId": 332788,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 138170,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Blademaster Ren",
+   "sources": 1,
+   "title": "Warrior Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "251965": {
+   "classification": 0,
+   "creatureDifficultyId": 332789,
+   "displays": [
+    {
+     "displayId": 139401,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Fevrath Skyhammer",
+   "sources": 1,
+   "title": "Armorer & Shieldcrafter",
+   "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "251966": {
+   "classification": 0,
+   "creatureDifficultyId": 332790,
+   "displays": [
+    {
+     "displayId": 138588,
+     "probability": 1.0,
+     "scale": 1.2
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Commander Cyclas",
+   "questItems": [
+    252661
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
   },
   "251979": {
    "classification": 0,
@@ -91878,6 +95797,56 @@
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 8
+  },
+  "251991": {
+   "classification": 0,
+   "creatureDifficultyId": 332821,
+   "displays": [
+    {
+     "displayId": 136970,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Taleen Shimmerthread",
+   "sources": 1,
+   "title": "Tailor",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "251993": {
+   "classification": 0,
+   "creatureDifficultyId": 332823,
+   "displays": [
+    {
+     "displayId": 137059,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Indari Sunseam",
+   "sources": 2,
+   "title": "Leatherworker",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
   },
   "251997": {
    "classification": 0,
@@ -92050,6 +96019,38 @@
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 8
+  },
+  "252068": {
+   "classification": 0,
+   "creatureDifficultyId": 332896,
+   "displays": [
+    {
+     "displayId": 143553,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 143554,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.1,
+   "movementInfoId": 1695,
+   "name": "Al'Aketh Stormcaller",
+   "questItems": [
+    252760
+   ],
+   "sources": 1,
+   "totalProbability": 2.0,
+   "type": 7,
+   "unitClass": 2
   },
   "252082": {
    "classification": 0,
@@ -92301,6 +96302,31 @@
    "type": 10,
    "unitClass": 1
   },
+  "252095": {
+   "classification": 0,
+   "creatureDifficultyId": 332923,
+   "displays": [
+    {
+     "displayId": 137338,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Hanaa Nightwind",
+   "sources": 1,
+   "title": "Rangers of Thendal Grove",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
   "252096": {
    "classification": 0,
    "creatureDifficultyId": 332924,
@@ -92498,6 +96524,31 @@
    "totalProbability": 1.0,
    "type": 8,
    "unitClass": 1
+  },
+  "252172": {
+   "classification": 0,
+   "creatureDifficultyId": 333000,
+   "displays": [
+    {
+     "displayId": 138150,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Danarii Bellowveil",
+   "sources": 1,
+   "title": "Advisor",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
   },
   "252356": {
    "classification": 0,
@@ -93055,6 +97106,65 @@
    "type": 1,
    "unitClass": 1
   },
+  "253474": {
+   "classification": 0,
+   "creatureDifficultyId": 334359,
+   "displays": [
+    {
+     "displayId": 137824,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 137821,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 137822,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 137823,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 137817,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 137818,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 137819,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 137820,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Peacekeeper",
+   "sources": 1,
+   "totalProbability": 8.0,
+   "type": 7,
+   "unitClass": 2
+  },
   "253527": {
    "classification": 1,
    "creatureDifficultyId": 334412,
@@ -93077,6 +97187,33 @@
    "title": "Nomadic Bristleback Chief",
    "totalProbability": 1.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "253529": {
+   "classification": 0,
+   "creatureDifficultyId": 334414,
+   "displays": [
+    {
+     "displayId": 3035,
+     "probability": 1.0,
+     "scale": 0.7
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 5,
+   "flags": [
+    1,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "name": "Bristleback Snortsnout",
+   "proxyCreatureIds": [
+    253852
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
    "unitClass": 1
   },
   "253745": {
@@ -93150,6 +97287,267 @@
    "type": 7,
    "unitClass": 1
   },
+  "254081": {
+   "classification": 0,
+   "creatureDifficultyId": 334965,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 137997,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Naeluna Swiftmend",
+   "sources": 1,
+   "title": "Druid Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "254082": {
+   "classification": 0,
+   "creatureDifficultyId": 334966,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 137998,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Aarnor Galestrike",
+   "sources": 2,
+   "title": "Shaman Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "254084": {
+   "classification": 0,
+   "creatureDifficultyId": 334968,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 137999,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Elayaa Easewind",
+   "sources": 1,
+   "title": "Hunter Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "254086": {
+   "classification": 0,
+   "creatureDifficultyId": 334970,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 138001,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Shenaan Spellwind",
+   "sources": 1,
+   "title": "Mage Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "254087": {
+   "classification": 0,
+   "creatureDifficultyId": 334971,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 138002,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Miriaan Mistblade",
+   "sources": 2,
+   "title": "Rogue Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 4
+  },
+  "254088": {
+   "classification": 0,
+   "creatureDifficultyId": 334972,
+   "cursor": "trainer",
+   "displays": [
+    {
+     "displayId": 138003,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Corsan Earthrazer",
+   "sources": 1,
+   "title": "Warrior Trainer",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "254089": {
+   "classification": 0,
+   "creatureDifficultyId": 334973,
+   "cursor": "innkeeper",
+   "displays": [
+    {
+     "displayId": 138005,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Coriella Calmbreeze",
+   "sources": 2,
+   "title": "Innkeeper",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "254100": {
+   "classification": 0,
+   "creatureDifficultyId": 334984,
+   "displays": [
+    {
+     "displayId": 138006,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138007,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138008,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138009,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138010,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138011,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138012,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138014,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138013,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138015,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138016,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 138017,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Zephras Citizen",
+   "sources": 2,
+   "totalProbability": 12.0,
+   "type": 7,
+   "unitClass": 2
+  },
   "254108": {
    "classification": 0,
    "creatureDifficultyId": 334992,
@@ -93217,7 +97615,7 @@
    "hpMultiplier": 52.8,
    "movementInfoId": 1694,
    "name": "Huntress Aelandra",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 2
@@ -93241,8 +97639,58 @@
    "hpMultiplier": 52.8,
    "movementInfoId": 1694,
    "name": "Huntress Sylandris",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "254358": {
+   "classification": 0,
+   "creatureDifficultyId": 335263,
+   "displays": [
+    {
+     "displayId": 138144,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Veena Vericloud",
+   "sources": 1,
+   "title": "General Goods",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "254360": {
+   "classification": 0,
+   "creatureDifficultyId": 335265,
+   "displays": [
+    {
+     "displayId": 138145,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Belandiel Farflight",
+   "sources": 1,
+   "title": "Trade Supplies",
+   "totalProbability": 1.0,
    "type": 7,
    "unitClass": 2
   },
@@ -93289,7 +97737,7 @@
    "hpMultiplier": 130.0,
    "movementInfoId": 1694,
    "name": "Kathris",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 6,
    "unitClass": 1
@@ -93336,7 +97784,7 @@
    ],
    "hpMultiplier": 15.0,
    "name": "Pearl of Elune",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 10,
    "unitClass": 1
@@ -93375,6 +97823,44 @@
    "type": 7,
    "unitClass": 8
   },
+  "254588": {
+   "classification": 0,
+   "creatureDifficultyId": 335494,
+   "displays": [
+    {
+     "displayId": 998,
+     "probability": 95.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 139449,
+     "probability": 80.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 1939,
+     "probability": 10.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 8,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Windsong Crawler",
+   "questItems": [
+    257941
+   ],
+   "sources": 1,
+   "totalProbability": 185.0,
+   "type": 1,
+   "unitClass": 1
+  },
   "254915": {
    "classification": 0,
    "creatureDifficultyId": 335821,
@@ -93398,6 +97884,31 @@
    "title": "Druid of the Talon",
    "totalProbability": 1.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "255002": {
+   "classification": 0,
+   "creatureDifficultyId": 335909,
+   "displays": [
+    {
+     "displayId": 136536,
+     "probability": 1.0,
+     "scale": 0.4
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.25,
+   "movementInfoId": 1694,
+   "name": "Ryff",
+   "sources": 1,
+   "title": "Tai'ree Farsight's Companion",
+   "totalProbability": 1.0,
+   "type": 1,
    "unitClass": 1
   },
   "255151": {
@@ -93445,6 +97956,30 @@
    "sources": 1,
    "totalProbability": 1.0,
    "type": 6,
+   "unitClass": 1
+  },
+  "255267": {
+   "classification": 1,
+   "creatureDifficultyId": 336182,
+   "displays": [
+    {
+     "displayId": 6195,
+     "probability": 1.0,
+     "scale": 0.75
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 25,
+   "flags": [
+    1,
+    0,
+    0
+   ],
+   "hpMultiplier": 2.5,
+   "name": "Slavering Hound",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
    "unitClass": 1
   },
   "255272": {
@@ -93909,6 +98444,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "255892": {
+   "classification": 1,
+   "creatureDifficultyId": 338929,
+   "displays": [
+    {
+     "displayId": 501,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    0,
+    0,
+    0
+   ],
+   "hpMultiplier": 4.0,
+   "name": "Bonegnaw",
+   "sources": 1,
+   "title": "Terror of the Hills",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "255894": {
    "classification": 0,
    "creatureDifficultyId": 338931,
@@ -94092,6 +98651,55 @@
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
+  },
+  "255979": {
+   "classification": 0,
+   "creatureDifficultyId": 339019,
+   "displays": [
+    {
+     "displayId": 139403,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 139404,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 139405,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 139409,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 139411,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 139412,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Thendal Grove Ranger",
+   "sources": 1,
+   "totalProbability": 6.0,
+   "type": 7,
+   "unitClass": 2
   },
   "256222": {
    "classification": 0,
@@ -94512,7 +99120,7 @@
    "hpMultiplier": 650.0,
    "movementInfoId": 1694,
    "name": "Kathris",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 1
@@ -94535,7 +99143,7 @@
    ],
    "hpMultiplier": 36.125,
    "name": "Hydra",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 2
@@ -94559,7 +99167,7 @@
    "hpMultiplier": 20.23,
    "movementInfoId": 1693,
    "name": "Ancient Protector",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 5,
    "unitClass": 1
@@ -94778,7 +99386,7 @@
    "hpMultiplier": 13.005,
    "movementInfoId": 1693,
    "name": "Elder Nightsaber",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -95364,7 +99972,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1693,
    "name": "Twilight Corrupter",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 3.5,
    "type": 7,
    "unitClass": 8
@@ -95553,7 +100161,7 @@
     251641,
     257228
    ],
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -95715,6 +100323,57 @@
    "type": 7,
    "unitClass": 1
   },
+  "256930": {
+   "classification": 0,
+   "creatureDifficultyId": 339995,
+   "displays": [
+    {
+     "displayId": 137267,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.2,
+   "movementInfoId": 1695,
+   "name": "Captured Bandit",
+   "questItems": [
+    257945
+   ],
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "256935": {
+   "classification": 0,
+   "creatureDifficultyId": 340000,
+   "displays": [
+    {
+     "displayId": 139880,
+     "probability": 1.0,
+     "scale": 1.2
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.4,
+   "movementInfoId": 1695,
+   "name": "Malduko Cloudcrush",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
   "256952": {
    "classification": 0,
    "creatureDifficultyId": 340017,
@@ -95808,6 +100467,131 @@
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
+  },
+  "257018": {
+   "classification": 0,
+   "creatureDifficultyId": 340085,
+   "displays": [
+    {
+     "displayId": 140076,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Naleeia Tattermend",
+   "sources": 1,
+   "title": "Medic",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "257019": {
+   "classification": 0,
+   "creatureDifficultyId": 340086,
+   "displays": [
+    {
+     "displayId": 140077,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Nyassa Swiftdraught",
+   "sources": 2,
+   "title": "Alchemist",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "257020": {
+   "classification": 0,
+   "creatureDifficultyId": 340087,
+   "displays": [
+    {
+     "displayId": 140076,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Nasalanna Windsinger",
+   "sources": 2,
+   "title": "Enchanter",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "257022": {
+   "classification": 0,
+   "creatureDifficultyId": 340089,
+   "displays": [
+    {
+     "displayId": 140079,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Messana Crestwind",
+   "sources": 2,
+   "title": "Miner",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "257024": {
+   "classification": 0,
+   "creatureDifficultyId": 340091,
+   "displays": [
+    {
+     "displayId": 140078,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Mendalass Tattermend",
+   "sources": 2,
+   "title": "Skinner",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
   },
   "257055": {
    "classification": 0,
@@ -96078,6 +100862,31 @@
    "type": 7,
    "unitClass": 1
   },
+  "257421": {
+   "classification": 0,
+   "creatureDifficultyId": 340489,
+   "displays": [
+    {
+     "displayId": 144937,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Tephri Thriceforged",
+   "sources": 2,
+   "title": "Weapon Merchant",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
   "257429": {
    "classification": 0,
    "creatureDifficultyId": 340501,
@@ -96177,6 +100986,56 @@
    "totalProbability": 1.0,
    "type": 4,
    "unitClass": 1
+  },
+  "257551": {
+   "classification": 0,
+   "creatureDifficultyId": 340625,
+   "displays": [
+    {
+     "displayId": 139409,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Valreaa Valewind",
+   "sources": 1,
+   "title": "Rangers of Thendal Grove",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "257554": {
+   "classification": 0,
+   "creatureDifficultyId": 340628,
+   "displays": [
+    {
+     "displayId": 143583,
+     "probability": 1.0,
+     "scale": 1.2
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Halaan Hawk-Eye",
+   "sources": 1,
+   "title": "Rangers of Thendal Grove",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
   },
   "257558": {
    "classification": 0,
@@ -96293,7 +101152,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Tanis Alderwood",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 0.0,
    "type": 7,
    "unitClass": 8
@@ -96492,6 +101351,38 @@
    "type": 7,
    "unitClass": 1
   },
+  "258042": {
+   "classification": 1,
+   "creatureDifficultyId": 341136,
+   "displays": [
+    {
+     "displayId": 140001,
+     "probability": 1.0,
+     "scale": 1.0
+    },
+    {
+     "displayId": 139999,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    0,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.0,
+   "name": "Twilight Grunt",
+   "questItems": [
+    267091,
+    267234
+   ],
+   "sources": 1,
+   "totalProbability": 2.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "258043": {
    "classification": 0,
    "creatureDifficultyId": 341137,
@@ -96639,7 +101530,7 @@
    "hpMultiplier": 1.05,
    "movementInfoId": 1693,
    "name": "Angela Ward",
-   "sources": 2,
+   "sources": 3,
    "title": "Tailoring Recipes",
    "totalProbability": 1.0,
    "type": 7,
@@ -97640,7 +102531,7 @@
    "hpMultiplier": 112.0,
    "movementInfoId": 1735,
    "name": "Chillhowl",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -97758,7 +102649,7 @@
    ],
    "hpMultiplier": 122.4,
    "name": "Darlissa",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 3,
    "unitClass": 1
@@ -98630,7 +103521,7 @@
    ],
    "hpMultiplier": 1.5,
    "name": "Deathless Sorcerer",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 6.0,
    "type": 6,
    "unitClass": 2
@@ -98732,7 +103623,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Campfire Marker",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 10,
    "unitClass": 8
@@ -99058,8 +103949,35 @@
    ],
    "hpMultiplier": 1.4,
    "name": "Brashann Grimdark",
-   "sources": 1,
+   "sources": 2,
    "title": "Master of Vessels",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "260443": {
+   "classification": 0,
+   "creatureDifficultyId": 343650,
+   "displays": [
+    {
+     "displayId": 142442,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    0,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.4,
+   "name": "Dazka Shadowsleep",
+   "questItems": [
+    273292
+   ],
+   "sources": 1,
+   "title": "Leader of Alchemical Creations",
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 2
@@ -99755,7 +104673,7 @@
    "hpMultiplier": 1.15,
    "movementInfoId": 1693,
    "name": "Summit Hippogryph",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -99779,7 +104697,7 @@
    "hpMultiplier": 1.15,
    "movementInfoId": 1693,
    "name": "Summit Hippogryph",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -99910,8 +104828,33 @@
     271100,
     284845
    ],
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "260804": {
+   "classification": 1,
+   "creatureDifficultyId": 344011,
+   "displays": [
+    {
+     "displayId": 545,
+     "probability": 0.0,
+     "scale": 2.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "family": 3,
+   "flags": [
+    134217729,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.125,
+   "movementInfoId": 1693,
+   "name": "Highland Lurker",
+   "sources": 1,
+   "totalProbability": 0.0,
    "type": 1,
    "unitClass": 1
   },
@@ -99940,6 +104883,30 @@
    "totalProbability": 0.0,
    "type": 4,
    "unitClass": 1
+  },
+  "260823": {
+   "classification": 4,
+   "creatureDifficultyId": 344030,
+   "displays": [
+    {
+     "displayId": 142674,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    0,
+    67108864,
+    0
+   ],
+   "hpMultiplier": 1.55,
+   "name": "Overseer Myoleth",
+   "sources": 1,
+   "title": "Cult of the Ashen Reign",
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 8
   },
   "260825": {
    "classification": 0,
@@ -100856,7 +105823,7 @@
    "hpMultiplier": 21.675,
    "movementInfoId": 1694,
    "name": "Underdusk Frenzy",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 3.0,
    "type": 1,
    "unitClass": 1
@@ -100885,9 +105852,32 @@
    "hpMultiplier": 36.125,
    "movementInfoId": 1694,
    "name": "Ancient Crocolisk",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 2.0,
    "type": 1,
+   "unitClass": 1
+  },
+  "262713": {
+   "classification": 0,
+   "creatureDifficultyId": 346015,
+   "displays": [
+    {
+     "displayId": 143353,
+     "probability": 1.0,
+     "scale": 0.6
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    1073741896,
+    6,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "name": "Orcish Tradeskill Signpost",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 11,
    "unitClass": 1
   },
   "262716": {
@@ -100911,6 +105901,29 @@
    "sources": 1,
    "totalProbability": 1.0,
    "type": 7,
+   "unitClass": 1
+  },
+  "262722": {
+   "classification": 0,
+   "creatureDifficultyId": 346024,
+   "displays": [
+    {
+     "displayId": 143359,
+     "probability": 1.0,
+     "scale": 0.6
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    1073741896,
+    6,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "name": "Enchanting",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 11,
    "unitClass": 1
   },
   "262731": {
@@ -100960,6 +105973,31 @@
    ],
    "sources": 1,
    "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 2
+  },
+  "263113": {
+   "classification": 0,
+   "creatureDifficultyId": 346419,
+   "displays": [
+    {
+     "displayId": 143516,
+     "probability": 1.0,
+     "scale": 0.95
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1695,
+   "name": "Myriaal Mistwake",
+   "sources": 1,
+   "title": "Rangers of Thendal Grove",
+   "totalProbability": 1.0,
    "type": 7,
    "unitClass": 2
   },
@@ -101184,7 +106222,7 @@
     271793,
     268632
    ],
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -101418,7 +106456,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Camp Tent",
-   "sources": 3,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 10,
    "unitClass": 1
@@ -101668,6 +106706,31 @@
    "sources": 1,
    "title": "Darkspear Islands Battlemaster",
    "totalProbability": 100.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "263664": {
+   "classification": 0,
+   "creatureDifficultyId": 346978,
+   "displays": [
+    {
+     "displayId": 143798,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.02,
+   "movementInfoId": 1693,
+   "name": "Raan Wildwind",
+   "sources": 2,
+   "title": "Adventurer",
+   "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
   },
@@ -102299,6 +107362,30 @@
    "type": 8,
    "unitClass": 1
   },
+  "264306": {
+   "classification": 1,
+   "creatureDifficultyId": 347644,
+   "displays": [
+    {
+     "displayId": 144098,
+     "probability": 1.0,
+     "scale": 0.6
+    }
+   ],
+   "energyMultiplier": 2.0,
+   "flags": [
+    0,
+    0,
+    0
+   ],
+   "hpMultiplier": 3.3,
+   "movementInfoId": 1693,
+   "name": "Awakened Fel Ash Slime",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 10,
+   "unitClass": 2
+  },
   "264331": {
    "classification": 0,
    "creatureDifficultyId": 347671,
@@ -102570,7 +107657,7 @@
    "hpMultiplier": 0.05,
    "movementInfoId": 2169,
    "name": "Hawk",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -102642,7 +107729,7 @@
    "hpMultiplier": 14.45,
    "movementInfoId": 1693,
    "name": "Seeping Wretch",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 4,
    "unitClass": 2
@@ -102713,7 +107800,7 @@
    "hpMultiplier": 260.0,
    "movementInfoId": 1694,
    "name": "Foglurker",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -102917,7 +108004,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Umbral Void",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 10,
    "unitClass": 1
@@ -102940,7 +108027,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Anara Chillwind",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 10,
    "unitClass": 1
@@ -103347,7 +108434,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Wild Chicken",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -103421,7 +108508,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Rat Familiar",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -104371,6 +109458,102 @@
    "type": 2,
    "unitClass": 1
   },
+  "267299": {
+   "classification": 0,
+   "creatureDifficultyId": 350925,
+   "displays": [
+    {
+     "displayId": 2328,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1698,
+   "name": "Brown Riding Wolf",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "267300": {
+   "classification": 0,
+   "creatureDifficultyId": 350926,
+   "displays": [
+    {
+     "displayId": 2327,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1698,
+   "name": "Dire Riding Wolf",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "267301": {
+   "classification": 0,
+   "creatureDifficultyId": 350927,
+   "displays": [
+    {
+     "displayId": 247,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1698,
+   "name": "Timber Riding Wolf",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "267302": {
+   "classification": 0,
+   "creatureDifficultyId": 350928,
+   "displays": [
+    {
+     "displayId": 207,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1698,
+   "name": "Black Riding Wolf",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
   "267309": {
    "classification": 0,
    "creatureDifficultyId": 350936,
@@ -104798,6 +109981,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "267599": {
+   "classification": 0,
+   "creatureDifficultyId": 351186,
+   "displays": [
+    {
+     "displayId": 145131,
+     "probability": 0.0,
+     "scale": 0.4
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    1207959552,
+    0,
+    0
+   ],
+   "hpMultiplier": 100.35,
+   "movementInfoId": 1693,
+   "name": "Energizing Vortex",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 4,
+   "unitClass": 1
+  },
   "267629": {
    "classification": 0,
    "creatureDifficultyId": 351216,
@@ -104983,7 +110190,7 @@
    "hpMultiplier": 0.2,
    "movementInfoId": 1693,
    "name": "Bitter Baitling",
-   "sources": 3,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -105848,6 +111055,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "268677": {
+   "classification": 0,
+   "creatureDifficultyId": 352326,
+   "displays": [
+    {
+     "displayId": 7550,
+     "probability": 1.0,
+     "scale": 0.7
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.1455,
+   "movementInfoId": 1693,
+   "name": "Skeleton",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 6,
+   "unitClass": 1
+  },
   "268682": {
    "classification": 0,
    "creatureDifficultyId": 352331,
@@ -106035,7 +111266,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Frog Familiar",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -106309,7 +111540,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Excitable Slime",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 8,
    "unitClass": 1
@@ -106560,6 +111791,30 @@
    "type": 7,
    "unitClass": 1
   },
+  "269795": {
+   "classification": 0,
+   "creatureDifficultyId": 353463,
+   "displays": [
+    {
+     "displayId": 11686,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    0,
+    0,
+    0
+   ],
+   "hpMultiplier": 2.0,
+   "movementInfoId": 1693,
+   "name": "Deception",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 9,
+   "unitClass": 1
+  },
   "269862": {
    "classification": 0,
    "creatureDifficultyId": 353536,
@@ -106579,7 +111834,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Onyxia Whelpling",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 2,
    "unitClass": 8
@@ -106978,7 +112233,7 @@
    "hpMultiplier": 4.0,
    "movementInfoId": 1693,
    "name": "Druid of the Talon",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -107002,7 +112257,7 @@
    "hpMultiplier": 1.9,
    "movementInfoId": 1694,
    "name": "Blackthorne Sentinel",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 50.0,
    "type": 7,
    "unitClass": 1
@@ -107041,7 +112296,7 @@
    "hpMultiplier": 4.0,
    "movementInfoId": 1693,
    "name": "Druid of the Talon",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 4.0,
    "type": 1,
    "unitClass": 1
@@ -107065,9 +112320,33 @@
    "hpMultiplier": 6.0,
    "movementInfoId": 1693,
    "name": "Druid of the Claw",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 1,
+   "unitClass": 1
+  },
+  "270807": {
+   "classification": 0,
+   "creatureDifficultyId": 354501,
+   "displays": [
+    {
+     "displayId": 7571,
+     "probability": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    67108864,
+    0
+   ],
+   "hpMultiplier": 0.35,
+   "movementInfoId": 1693,
+   "name": "Hexed Larva",
+   "sources": 1,
+   "totalProbability": 0.0,
+   "type": 10,
    "unitClass": 1
   },
   "270844": {
@@ -108028,9 +113307,32 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Weevil K. Neevil",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 12,
+   "unitClass": 1
+  },
+  "271638": {
+   "classification": 0,
+   "creatureDifficultyId": 355362,
+   "displays": [
+    {
+     "displayId": 146718,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217792,
+    1094,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "name": "Here!",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 11,
    "unitClass": 1
   },
   "271642": {
@@ -108051,7 +113353,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Missed You",
-   "sources": 1,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -108097,7 +113399,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Unsafe Area",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -108120,7 +113422,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Need Special Item",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -108143,7 +113445,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Secret Nearby",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -108166,7 +113468,7 @@
    ],
    "hpMultiplier": 1.0,
    "name": "Death Trap",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 11,
    "unitClass": 1
@@ -108286,7 +113588,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Pachimari",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -108337,7 +113639,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Plagued Cockroach",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -108361,7 +113663,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Undercity Cockroach",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -108433,7 +113735,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1695,
    "name": "Shen'dorei Windwell",
-   "sources": 4,
+   "sources": 5,
    "totalProbability": 1.0,
    "type": 10,
    "unitClass": 2
@@ -108457,7 +113759,31 @@
    "hpMultiplier": 0.2,
    "movementInfoId": 1695,
    "name": "Brown Prairie Dog",
-   "sources": 2,
+   "sources": 3,
+   "totalProbability": 1.0,
+   "type": 12,
+   "unitClass": 1
+  },
+  "271979": {
+   "classification": 0,
+   "creatureDifficultyId": 355704,
+   "displays": [
+    {
+     "displayId": 146884,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.2,
+   "movementInfoId": 1695,
+   "name": "Brown Ground Squirrel",
+   "sources": 1,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -108481,7 +113807,7 @@
    "hpMultiplier": 0.2,
    "movementInfoId": 1695,
    "name": "Red Ground Squirrel",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -108534,6 +113860,30 @@
    "type": 12,
    "unitClass": 1
   },
+  "272020": {
+   "classification": 0,
+   "creatureDifficultyId": 355745,
+   "displays": [
+    {
+     "displayId": 15381,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 0.0822,
+   "flags": [
+    0,
+    0,
+    0
+   ],
+   "hpMultiplier": 0.1638,
+   "movementInfoId": 100,
+   "name": "Steam Tonk",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 9,
+   "unitClass": 2
+  },
   "272054": {
    "classification": 0,
    "creatureDifficultyId": 355783,
@@ -108553,7 +113903,7 @@
    "hpMultiplier": 1.35,
    "movementInfoId": 1693,
    "name": "Avatar of Saeyleenan",
-   "sources": 3,
+   "sources": 4,
    "title": "Great Windborne Cat Spirit",
    "totalProbability": 0.0,
    "type": 1,
@@ -108723,7 +114073,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Panda Cub",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -108900,7 +114250,7 @@
    "hpMultiplier": 1.02,
    "movementInfoId": 1693,
    "name": "Glix Xizzix",
-   "sources": 2,
+   "sources": 3,
    "title": "Visionary, Entrepreneur, Barber",
    "totalProbability": 100.0,
    "type": 7,
@@ -109188,6 +114538,30 @@
    "type": 7,
    "unitClass": 8
   },
+  "273264": {
+   "classification": 0,
+   "creatureDifficultyId": 357049,
+   "displays": [
+    {
+     "displayId": 147351,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    0,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Talisara Valewind",
+   "sources": 2,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
   "273286": {
    "classification": 0,
    "creatureDifficultyId": 357071,
@@ -109255,9 +114629,81 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Baby Crocolisk",
-   "sources": 4,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
+   "unitClass": 1
+  },
+  "273458": {
+   "classification": 0,
+   "creatureDifficultyId": 357246,
+   "displays": [
+    {
+     "displayId": 147403,
+     "probability": 100.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Wisp",
+   "sources": 2,
+   "totalProbability": 100.0,
+   "type": 8,
+   "unitClass": 1
+  },
+  "273459": {
+   "classification": 0,
+   "creatureDifficultyId": 357247,
+   "displays": [
+    {
+     "displayId": 145213,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Haal",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
+  },
+  "273460": {
+   "classification": 0,
+   "creatureDifficultyId": 357248,
+   "displays": [
+    {
+     "displayId": 144517,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Meeri",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 7,
    "unitClass": 1
   },
   "273461": {
@@ -109351,7 +114797,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1695,
    "name": "Shen'dorei Wisp",
-   "sources": 5,
+   "sources": 6,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -109375,7 +114821,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Condor Hatchling",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -109517,7 +114963,7 @@
    "hpMultiplier": 1.3,
    "movementInfoId": 1693,
    "name": "Black Dragon Whelp",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 2,
    "unitClass": 8
@@ -109612,7 +115058,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Minfernal",
-   "sources": 1,
+   "sources": 2,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -109781,7 +115227,7 @@
    "hpMultiplier": 4.0,
    "movementInfoId": 1693,
    "name": "Marsh Skulker",
-   "sources": 3,
+   "sources": 4,
    "totalProbability": 1.0,
    "type": 1,
    "unitClass": 1
@@ -110061,7 +115507,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Barrelmaker Ishtar",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 8
@@ -110085,7 +115531,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Bub",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 8,
    "unitClass": 1
@@ -110109,7 +115555,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Nyx",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 8,
    "unitClass": 1
@@ -110133,7 +115579,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Poe",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 8,
    "unitClass": 1
@@ -110451,7 +115897,7 @@
    "hpMultiplier": 1.0,
    "movementInfoId": 1699,
    "name": "Minimule",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 12,
    "unitClass": 1
@@ -112537,7 +117983,7 @@
    "hpMultiplier": 1.1,
    "movementInfoId": 1693,
    "name": "Malus",
-   "sources": 2,
+   "sources": 3,
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 1
@@ -112614,6 +118060,30 @@
    "type": 7,
    "unitClass": 8
   },
+  "276805": {
+   "classification": 0,
+   "creatureDifficultyId": 360725,
+   "displays": [
+    {
+     "displayId": 14574,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1698,
+   "name": "Swift Gray Wolf",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
   "276806": {
    "classification": 1,
    "creatureDifficultyId": 360726,
@@ -112665,6 +118135,54 @@
    "sources": 2,
    "totalProbability": 1.0,
    "type": 3,
+   "unitClass": 1
+  },
+  "276832": {
+   "classification": 0,
+   "creatureDifficultyId": 360752,
+   "displays": [
+    {
+     "displayId": 14575,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1698,
+   "name": "Swift Timber Wolf",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
+   "unitClass": 1
+  },
+  "276833": {
+   "classification": 0,
+   "creatureDifficultyId": 360753,
+   "displays": [
+    {
+     "displayId": 14573,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    134217728,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1698,
+   "name": "Swift Brown Wolf",
+   "sources": 1,
+   "totalProbability": 1.0,
+   "type": 1,
    "unitClass": 1
   },
   "276888": {
@@ -113001,6 +118519,30 @@
    "totalProbability": 1.0,
    "type": 7,
    "unitClass": 8
+  },
+  "277410": {
+   "classification": 0,
+   "creatureDifficultyId": 361485,
+   "displays": [
+    {
+     "displayId": 148887,
+     "probability": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "energyMultiplier": 1.0,
+   "flags": [
+    0,
+    0,
+    0
+   ],
+   "hpMultiplier": 1.0,
+   "movementInfoId": 1693,
+   "name": "Cereza Galeforce",
+   "sources": 2,
+   "totalProbability": 1.0,
+   "type": 7,
+   "unitClass": 1
   },
   "277490": {
    "classification": 0,
@@ -113684,12 +119226,12 @@
  },
  "meta": {
   "attribution": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
-  "cacheFiles": 59,
+  "cacheFiles": 83,
   "cachesLeftOut": 0,
   "clientBuild": "1.60.1.71619",
   "collectedOn": {
    "first": "2026-12-23",
-   "last": "2026-12-25"
+   "last": "2026-12-26"
   },
   "dataset": "creature_details",
   "license": "CC BY 4.0",
