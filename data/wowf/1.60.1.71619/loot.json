@@ -2677,6 +2677,106 @@
    "sources": 1,
    "unknown": 0
   },
+  "npc:8527|group": {
+   "deaths": 1,
+   "empty": 0,
+   "levels": {
+    "58": 1
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8529": {
+   "deaths": 3,
+   "empty": 0,
+   "levels": {
+    "59": 1,
+    "60": 2
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8532": {
+   "deaths": 2,
+   "empty": 0,
+   "levels": {
+    "59": 2
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8539": {
+   "deaths": 1,
+   "empty": 0,
+   "levels": {
+    "57": 1
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8542": {
+   "deaths": 1,
+   "empty": 0,
+   "levels": {
+    "59": 1
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8545": {
+   "deaths": 3,
+   "empty": 0,
+   "levels": {
+    "60": 3
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8550": {
+   "deaths": 1,
+   "empty": 0,
+   "levels": {
+    "60": 1
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8558": {
+   "deaths": 1,
+   "empty": 0,
+   "levels": {
+    "59": 1
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8600": {
+   "deaths": 1,
+   "empty": 0,
+   "levels": {
+    "55": 1
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8602": {
+   "deaths": 1,
+   "empty": 0,
+   "levels": {
+    "58": 1
+   },
+   "sources": 1,
+   "unknown": 0
+  },
+  "npc:8602|group": {
+   "deaths": 1,
+   "empty": 0,
+   "levels": {
+    "56": 1
+   },
+   "sources": 1,
+   "unknown": 0
+  },
   "npc:92|quest": {
    "deaths": 10,
    "empty": 0,
@@ -2701,7 +2801,7 @@
   "clientBuild": "1.60.1.71619",
   "collectedOn": {
    "first": "2026-12-23",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "dataset": "loot",
   "license": "CC BY 4.0",
@@ -2713,17 +2813,22 @@
   "encounter:1887|threshold:2": {
    "items": {
     "251398": {
-     "chance": 1.0,
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "274430": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "274485": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Obsidian Sentinel"
    },
@@ -2886,6 +2991,26 @@
    "kills": 1,
    "names": {
     "enUS": "Amnennar the Coldbringer"
+   },
+   "sources": 1,
+   "unconfirmed": 0
+  },
+  "encounter:2800|threshold:2": {
+   "items": {
+    "12843": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    },
+    "13399": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "kills": 1,
+   "names": {
+    "enUS": "Stonespine"
    },
    "sources": 1,
    "unconfirmed": 0
@@ -3339,166 +3464,226 @@
    "items": {
     "12843": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "13539": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "16704": {
-     "chance": 1.0,
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "18729": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "273124": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "273131": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Baroness Anastari"
    },
-   "sources": 1,
+   "sources": 2,
    "unconfirmed": 0
   },
   "encounter:480|threshold:2": {
    "items": {
     "12843": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "13530": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "18738": {
-     "chance": 1.0,
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "18739": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Nerub'enkan"
    },
-   "sources": 1,
+   "sources": 2,
    "unconfirmed": 0
   },
   "encounter:481|threshold:2": {
    "items": {
     "12843": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     },
     "13528": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "18734": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "18737": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Maleki the Pallid"
    },
-   "sources": 1,
+   "sources": 2,
    "unconfirmed": 0
   },
   "encounter:482|threshold:2": {
    "items": {
     "12843": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "18725": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
-    "18725": {
-     "chance": 1.0,
+    "18727": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Magistrate Barthilas"
    },
-   "sources": 1,
+   "sources": 2,
    "unconfirmed": 0
   },
   "encounter:483|threshold:2": {
    "items": {
-    "12735": {
-     "chance": 1.0,
+    "10274": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
+    "12735": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
     "12843": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "13375": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "15325": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "18723": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Ramstein the Gorger"
    },
-   "sources": 1,
+   "sources": 2,
    "unconfirmed": 0
   },
   "encounter:484|threshold:2": {
    "items": {
     "12843": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "13349": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
-    "13349": {
-     "chance": 1.0,
+    "13361": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "16694": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "16732": {
-     "chance": 1.0,
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "19282": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "22408": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "22410": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Baron Rivendare"
    },
-   "sources": 1,
+   "sources": 2,
    "unconfirmed": 0
   },
   "encounter:547|threshold:2": {
    "items": {
     "9387": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Revelosh"
    },
@@ -3522,13 +3707,18 @@
   },
   "encounter:551|threshold:2": {
    "items": {
+    "9411": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
     "274431": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Ancient Stone Keeper"
    },
@@ -3538,12 +3728,17 @@
   "encounter:552|threshold:2": {
    "items": {
     "9412": {
-     "chance": 1.0,
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "11311": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Galgann Firehammer"
    },
@@ -3554,16 +3749,16 @@
    "items": {
     "9414": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     },
     "254042": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Grimlok"
    },
@@ -3572,23 +3767,28 @@
   },
   "encounter:554|threshold:2": {
    "items": {
-    "11118": {
-     "chance": 1.0,
+    "9418": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
-    "252918": {
+    "11118": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "252918": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "274432": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "kills": 1,
+   "kills": 2,
    "names": {
     "enUS": "Archaedas"
    },
@@ -3621,6 +3821,66 @@
    "copperWindows": 1,
    "items": {
     "3827": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
+  "item:21191": {
+   "items": {
+    "21254": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 5
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
+  "item:21270": {
+   "items": {
+    "21235": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 5
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
+  "item:21310": {
+   "items": {
+    "21308": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
+  "item:21327": {
+   "items": {
+    "21213": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 5
+    },
+    "21325": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
+  "item:21363": {
+   "items": {
+    "21328": {
      "chance": 1.0,
      "drops": 1,
      "quantity": 1
@@ -3666,6 +3926,69 @@
    },
    "sources": 1,
    "windows": 1
+  },
+  "item:271994": {
+   "items": {
+    "11176": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 5
+    },
+    "272016": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
+  "item:286210": {
+   "items": {
+    "286203": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
+  "item:293714": {
+   "items": {
+    "7080": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 1
+    },
+    "8836": {
+     "chance": 0.4,
+     "drops": 2,
+     "quantity": 12
+    },
+    "10620": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 6
+    },
+    "12363": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 1
+    },
+    "13466": {
+     "chance": 0.4,
+     "drops": 2,
+     "quantity": 10
+    },
+    "14344": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 2
+    }
+   },
+   "sources": 1,
+   "windows": 5
   },
   "item:5966": {
    "items": {
@@ -3894,31 +4217,31 @@
    "windows": 8
   },
   "npc:10382|group": {
-   "coins": 3,
+   "coins": 4,
    "items": {
     "10310": {
-     "chance": 0.25,
+     "chance": 0.1667,
      "drops": 1,
      "quantity": 1
     },
     "12841": {
-     "chance": 0.5,
-     "drops": 2,
-     "quantity": 2
+     "chance": 0.6667,
+     "drops": 4,
+     "quantity": 4
     },
     "13446": {
-     "chance": 0.25,
+     "chance": 0.1667,
      "drops": 1,
      "quantity": 1
     },
     "14047": {
-     "chance": 0.25,
+     "chance": 0.1667,
      "drops": 1,
      "quantity": 4
     }
    },
    "sources": 2,
-   "windows": 4
+   "windows": 6
   },
   "npc:10384|group": {
    "coins": 1,
@@ -3933,51 +4256,51 @@
    "windows": 1
   },
   "npc:10390|group": {
-   "coins": 14,
+   "coins": 15,
    "items": {
     "7972": {
-     "chance": 0.1875,
+     "chance": 0.1765,
      "drops": 3,
      "quantity": 3
     },
     "12840": {
-     "chance": 0.1875,
+     "chance": 0.1765,
      "drops": 3,
      "quantity": 3
     },
     "13444": {
-     "chance": 0.0625,
+     "chance": 0.0588,
      "drops": 1,
      "quantity": 1
     },
     "13446": {
-     "chance": 0.0625,
+     "chance": 0.0588,
      "drops": 1,
      "quantity": 1
     },
     "13823": {
-     "chance": 0.0625,
+     "chance": 0.0588,
      "drops": 1,
      "quantity": 1
     },
     "14047": {
-     "chance": 0.375,
-     "drops": 6,
-     "quantity": 10
+     "chance": 0.4118,
+     "drops": 7,
+     "quantity": 13
     },
     "15217": {
-     "chance": 0.125,
+     "chance": 0.1176,
      "drops": 2,
      "quantity": 2
     },
     "17683": {
-     "chance": 0.0625,
+     "chance": 0.0588,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 3,
-   "windows": 16
+   "windows": 17
   },
   "npc:10391|group": {
    "coins": 11,
@@ -4012,120 +4335,249 @@
    "windows": 16
   },
   "npc:10394|group": {
-   "coins": 1,
+   "coins": 2,
    "items": {
     "12841": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     },
     "14047": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 4
     }
    },
-   "sources": 1,
-   "windows": 1
+   "sources": 2,
+   "windows": 2
   },
   "npc:10398|group": {
-   "coins": 1,
+   "coins": 5,
    "items": {
-    "14047": {
-     "chance": 1.0,
+    "10216": {
+     "chance": 0.1667,
      "drops": 1,
+     "quantity": 1
+    },
+    "10310": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12841": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "14047": {
+     "chance": 0.3333,
+     "drops": 2,
+     "quantity": 5
+    },
+    "14498": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "248699": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "274964": {
+     "chance": 0.3333,
+     "drops": 2,
      "quantity": 2
     }
    },
-   "sources": 1,
-   "windows": 1
+   "sources": 2,
+   "windows": 6
   },
   "npc:10399|group": {
+   "coins": 3,
+   "items": {
+    "10255": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12841": {
+     "chance": 0.3333,
+     "drops": 2,
+     "quantity": 2
+    },
+    "14047": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 4
+    },
+    "14508": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "249524": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 2,
+   "windows": 6
+  },
+  "npc:10400|group": {
    "coins": 2,
    "items": {
+    "12841": {
+     "chance": 0.25,
+     "drops": 1,
+     "quantity": 1
+    },
+    "14047": {
+     "chance": 0.75,
+     "drops": 3,
+     "quantity": 11
+    },
+    "15765": {
+     "chance": 0.25,
+     "drops": 1,
+     "quantity": 1
+    },
+    "274964": {
+     "chance": 0.25,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 2,
+   "windows": 4
+  },
+  "npc:10405|group": {
+   "coins": 3,
+   "items": {
+    "6530": {
+     "chance": 0.25,
+     "drops": 1,
+     "quantity": 1
+    },
+    "7910": {
+     "chance": 0.5,
+     "drops": 2,
+     "quantity": 2
+    },
+    "7972": {
+     "chance": 0.25,
+     "drops": 1,
+     "quantity": 1
+    },
     "12841": {
      "chance": 0.5,
      "drops": 2,
      "quantity": 2
     },
-    "14047": {
+    "15264": {
      "chance": 0.25,
-     "drops": 1,
-     "quantity": 4
-    },
-    "14508": {
-     "chance": 0.25,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "sources": 1,
-   "windows": 4
-  },
-  "npc:10400|group": {
-   "coins": 1,
-   "items": {
-    "14047": {
-     "chance": 1.0,
-     "drops": 2,
-     "quantity": 7
-    }
-   },
-   "sources": 1,
-   "windows": 2
-  },
-  "npc:10405|group": {
-   "coins": 3,
-   "items": {
-    "7910": {
-     "chance": 0.6667,
-     "drops": 2,
-     "quantity": 2
-    },
-    "7972": {
-     "chance": 0.3333,
-     "drops": 1,
-     "quantity": 1
-    },
-    "12841": {
-     "chance": 0.3333,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 3,
-   "windows": 3
+   "windows": 4
   },
   "npc:10406|group": {
-   "coins": 1,
+   "coins": 3,
    "items": {
-    "12841": {
-     "chance": 1.0,
+    "6530": {
+     "chance": 0.25,
      "drops": 1,
      "quantity": 1
     },
-    "14047": {
+    "12841": {
      "chance": 1.0,
+     "drops": 4,
+     "quantity": 4
+    },
+    "14047": {
+     "chance": 0.25,
      "drops": 1,
      "quantity": 2
     }
    },
-   "sources": 1,
-   "windows": 1
+   "sources": 2,
+   "windows": 4
   },
   "npc:10407|group": {
-   "coins": 3,
-   "sources": 1,
-   "windows": 3
+   "coins": 4,
+   "items": {
+    "6530": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 1
+    },
+    "10305": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12808": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 2,
+   "windows": 5
   },
   "npc:10408|group": {
    "items": {
     "4554": {
-     "chance": 0.6667,
+     "chance": 0.4,
      "drops": 2,
      "quantity": 2
     },
     "8288": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 1
+    },
+    "10277": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12841": {
+     "chance": 0.4,
+     "drops": 2,
+     "quantity": 2
+    }
+   },
+   "sources": 2,
+   "windows": 5
+  },
+  "npc:10409|group": {
+   "items": {
+    "4554": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12841": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    }
+   },
+   "sources": 2,
+   "windows": 2
+  },
+  "npc:10412|group": {
+   "items": {
+    "4585": {
+     "chance": 0.3333,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12057": {
      "chance": 0.3333,
      "drops": 1,
      "quantity": 1
@@ -4136,30 +4588,8 @@
      "quantity": 1
     }
    },
-   "sources": 1,
+   "sources": 2,
    "windows": 3
-  },
-  "npc:10409|group": {
-   "items": {
-    "12841": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "sources": 1,
-   "windows": 1
-  },
-  "npc:10412|group": {
-   "items": {
-    "12057": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "sources": 1,
-   "windows": 1
   },
   "npc:10414|group": {
    "coins": 1,
@@ -4167,31 +4597,41 @@
    "windows": 1
   },
   "npc:10417|group": {
-   "coins": 4,
+   "coins": 7,
    "items": {
+    "3969": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
+    },
     "8766": {
-     "chance": 0.25,
+     "chance": 0.125,
      "drops": 1,
      "quantity": 1
     },
     "12735": {
-     "chance": 0.5,
-     "drops": 2,
-     "quantity": 2
+     "chance": 0.375,
+     "drops": 3,
+     "quantity": 3
+    },
+    "12841": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
     },
     "14047": {
      "chance": 0.25,
-     "drops": 1,
-     "quantity": 2
+     "drops": 2,
+     "quantity": 5
     },
     "16736": {
-     "chance": 0.25,
+     "chance": 0.125,
      "drops": 1,
      "quantity": 1
     }
    },
-   "sources": 1,
-   "windows": 4
+   "sources": 2,
+   "windows": 8
   },
   "npc:10418|group": {
    "coins": 9,
@@ -4413,187 +4853,280 @@
    "currencies": {
     "3469": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     }
    },
    "items": {
     "12382": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     },
     "12843": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     },
     "18725": {
-     "chance": 1.0,
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "18727": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "sources": 1,
-   "windows": 1
+   "sources": 2,
+   "windows": 2
   },
   "npc:10436|group": {
-   "coins": 1,
+   "coins": 2,
    "currencies": {
     "3469": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "items": {
-    "12843": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    },
-    "16704": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    },
-    "273124": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    },
-    "273131": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 3
-    }
-   },
-   "sources": 1,
-   "windows": 1
-  },
-  "npc:10437|group": {
-   "currencies": {
-    "3469": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "items": {
-    "12843": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    },
-    "18738": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "sources": 1,
-   "windows": 1
-  },
-  "npc:10438|group": {
-   "coins": 1,
-   "currencies": {
-    "3469": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "items": {
-    "12843": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    },
-    "13528": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    },
-    "18737": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "sources": 1,
-   "windows": 1
-  },
-  "npc:10439|group": {
-   "coins": 1,
-   "currencies": {
-    "3469": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "items": {
-    "12735": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    },
-    "12843": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    },
-    "15325": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    },
-    "18723": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
-    }
-   },
-   "sources": 1,
-   "windows": 1
-  },
-  "npc:10440|group": {
-   "currencies": {
-    "3469": {
-     "chance": 1.0,
-     "drops": 1,
+     "drops": 2,
      "quantity": 2
     }
    },
    "items": {
     "12843": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "13539": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
-    "13349": {
-     "chance": 1.0,
+    "16704": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
-    "14047": {
-     "chance": 1.0,
-     "drops": 1,
-     "quantity": 4
-    },
-    "16732": {
-     "chance": 1.0,
+    "18729": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
-    "22410": {
+    "273124": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "273131": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 5
+    }
+   },
+   "sources": 2,
+   "windows": 2
+  },
+  "npc:10437|group": {
+   "currencies": {
+    "3469": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    }
+   },
+   "items": {
+    "4585": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12843": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "13530": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "18738": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "18739": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
-   "sources": 1,
-   "windows": 1
+   "sources": 2,
+   "windows": 2
+  },
+  "npc:10438|group": {
+   "coins": 2,
+   "currencies": {
+    "3469": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    }
+   },
+   "items": {
+    "3992": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12843": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "13528": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "18734": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "18737": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "274964": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 2
+    }
+   },
+   "sources": 2,
+   "windows": 2
+  },
+  "npc:10439|group": {
+   "coins": 2,
+   "currencies": {
+    "3469": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    }
+   },
+   "items": {
+    "10274": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12735": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "12843": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "13375": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "15325": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "18723": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "274964": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 2,
+   "windows": 2
+  },
+  "npc:10440|group": {
+   "coins": 1,
+   "currencies": {
+    "3469": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 4
+    }
+   },
+   "items": {
+    "12843": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "13251": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1,
+     "quest": true
+    },
+    "13349": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "13361": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "14047": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 4
+    },
+    "16694": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "16732": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "19282": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "22408": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "22410": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "272024": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1,
+     "quest": true
+    }
+   },
+   "sources": 2,
+   "windows": 2
   },
   "npc:10442|group": {
    "coins": 5,
@@ -4606,43 +5139,68 @@
    "windows": 1
   },
   "npc:10463|group": {
-   "coins": 1,
+   "coins": 2,
    "items": {
     "10365": {
-     "chance": 0.5,
+     "chance": 0.3333,
      "drops": 1,
      "quantity": 1
     },
     "12841": {
-     "chance": 0.5,
+     "chance": 0.3333,
+     "drops": 1,
+     "quantity": 1
+    },
+    "13444": {
+     "chance": 0.3333,
      "drops": 1,
      "quantity": 1
     }
    },
-   "sources": 1,
-   "windows": 2
+   "sources": 2,
+   "windows": 3
   },
   "npc:10464|group": {
-   "coins": 1,
+   "coins": 3,
    "items": {
     "7910": {
-     "chance": 0.5,
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "8948": {
+     "chance": 0.1667,
      "drops": 1,
      "quantity": 1
     },
     "10391": {
-     "chance": 0.5,
+     "chance": 0.1667,
      "drops": 1,
      "quantity": 1
     },
-    "248695": {
-     "chance": 0.5,
+    "12841": {
+     "chance": 0.1667,
      "drops": 1,
      "quantity": 1
+    },
+    "14047": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 2
+    },
+    "248695": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "274964": {
+     "chance": 0.3333,
+     "drops": 2,
+     "quantity": 2
     }
    },
-   "sources": 1,
-   "windows": 2
+   "sources": 2,
+   "windows": 6
   },
   "npc:10469|group": {
    "coins": 1,
@@ -5138,6 +5696,22 @@
    },
    "sources": 2,
    "windows": 2
+  },
+  "npc:10809|group": {
+   "items": {
+    "12843": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    },
+    "13399": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 1
   },
   "npc:10811|group": {
    "coins": 2,
@@ -12345,59 +12919,114 @@
    "sources": 2,
    "windows": 5
   },
+  "npc:4847|group": {
+   "coins": 1,
+   "items": {
+    "4306": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 3
+    },
+    "4636": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "8009": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1,
+     "quest": true
+    }
+   },
+   "sources": 1,
+   "windows": 2
+  },
+  "npc:4848|group": {
+   "coins": 1,
+   "items": {
+    "4021": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
   "npc:4849|group": {
    "coins": 1,
    "sources": 1,
    "windows": 1
   },
   "npc:4850|group": {
-   "coins": 2,
+   "coins": 4,
    "items": {
     "3813": {
-     "chance": 0.3333,
+     "chance": 0.2,
      "drops": 1,
      "quantity": 1
     },
+    "4306": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 2
+    },
     "4338": {
-     "chance": 0.3333,
+     "chance": 0.2,
      "drops": 1,
      "quantity": 1
     },
     "9866": {
-     "chance": 0.3333,
+     "chance": 0.2,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 1,
-   "windows": 3
+   "windows": 5
   },
   "npc:4851|group": {
-   "coins": 4,
+   "coins": 9,
    "items": {
     "1990": {
-     "chance": 0.1111,
+     "chance": 0.0625,
      "drops": 1,
      "quantity": 1
     },
     "3805": {
-     "chance": 0.1111,
+     "chance": 0.0625,
+     "drops": 1,
+     "quantity": 1
+    },
+    "3864": {
+     "chance": 0.0625,
      "drops": 1,
      "quantity": 1
     },
     "4306": {
-     "chance": 0.2222,
-     "drops": 2,
-     "quantity": 4
+     "chance": 0.1875,
+     "drops": 3,
+     "quantity": 6
     },
     "7666": {
-     "chance": 0.4444,
+     "chance": 0.25,
      "drops": 4,
      "quantity": 4,
      "quest": 2198
     },
+    "9872": {
+     "chance": 0.0625,
+     "drops": 1,
+     "quantity": 1
+    },
+    "15322": {
+     "chance": 0.0625,
+     "drops": 1,
+     "quantity": 1
+    },
     "248710": {
-     "chance": 0.1111,
+     "chance": 0.0625,
      "drops": 1,
      "quantity": 1
     }
@@ -12421,46 +13050,44 @@
     }
    ],
    "sources": 1,
-   "windows": 9
+   "windows": 16
   },
   "npc:4852|group": {
-   "coins": 7,
+   "coins": 10,
    "items": {
     "1708": {
-     "chance": 0.125,
+     "chance": 0.0833,
      "drops": 1,
      "quantity": 1
     },
     "4306": {
-     "chance": 0.5,
-     "drops": 4,
-     "quantity": 15
+     "chance": 0.5833,
+     "drops": 7,
+     "quantity": 22
+    },
+    "7433": {
+     "chance": 0.0833,
+     "drops": 1,
+     "quantity": 1
     },
     "7462": {
-     "chance": 0.125,
+     "chance": 0.0833,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 1,
-   "windows": 8
+   "windows": 12
   },
   "npc:4853|group": {
    "coins": 2,
    "items": {
-    "4338": {
-     "chance": 0.5,
+    "3187": {
+     "chance": 0.3333,
      "drops": 1,
      "quantity": 1
-    }
-   },
-   "sources": 1,
-   "windows": 2
-  },
-  "npc:4855|group": {
-   "coins": 3,
-   "items": {
-    "3943": {
+    },
+    "4338": {
      "chance": 0.3333,
      "drops": 1,
      "quantity": 1
@@ -12468,6 +13095,45 @@
    },
    "sources": 1,
    "windows": 3
+  },
+  "npc:4854|group": {
+   "items": {
+    "7670": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1,
+     "quest": true
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
+  "npc:4855|group": {
+   "coins": 7,
+   "items": {
+    "3914": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
+    },
+    "3943": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
+    },
+    "4419": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
+    },
+    "7522": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 8
   },
   "npc:4856|group": {
    "coins": 1,
@@ -12492,102 +13158,127 @@
    "windows": 1
   },
   "npc:4857|group": {
-   "coins": 1,
+   "coins": 2,
    "items": {
     "4554": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     },
     "7912": {
-     "chance": 1.0,
+     "chance": 0.5,
      "drops": 1,
      "quantity": 2
     }
    },
    "sources": 1,
-   "windows": 1
+   "windows": 2
   },
   "npc:4860|group": {
-   "coins": 1,
+   "coins": 4,
    "items": {
+    "3939": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 1
+    },
     "4552": {
-     "chance": 0.5,
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 1
+    },
+    "4554": {
+     "chance": 0.2,
      "drops": 1,
      "quantity": 1
     },
     "9961": {
-     "chance": 0.5,
+     "chance": 0.2,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 1,
-   "windows": 2
+   "windows": 5
   },
   "npc:4861|group": {
    "items": {
     "11391": {
-     "chance": 0.5,
+     "chance": 0.25,
      "drops": 1,
      "quantity": 1
     },
     "11392": {
-     "chance": 0.5,
-     "drops": 1,
-     "quantity": 1
+     "chance": 0.75,
+     "drops": 3,
+     "quantity": 3
     },
     "11393": {
      "chance": 0.5,
+     "drops": 2,
+     "quantity": 2
+    },
+    "11394": {
+     "chance": 0.25,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 1,
-   "windows": 2
+   "windows": 4
   },
   "npc:4861|spell:10768|group": {
    "items": {
+    "4234": {
+     "chance": 0.25,
+     "drops": 1,
+     "quantity": 2
+    },
     "4235": {
-     "chance": 0.5,
+     "chance": 0.25,
      "drops": 1,
      "quantity": 1
     },
     "4304": {
      "chance": 0.5,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     }
    },
    "sources": 1,
-   "windows": 2
+   "windows": 4
   },
   "npc:4863|group": {
    "items": {
     "1701": {
-     "chance": 1.0,
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "1702": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     },
     "4093": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 1
+     "drops": 2,
+     "quantity": 2
     }
    },
    "sources": 1,
-   "windows": 1
+   "windows": 2
   },
   "npc:4863|spell:10768|group": {
    "items": {
     "4234": {
      "chance": 1.0,
-     "drops": 1,
-     "quantity": 2
+     "drops": 2,
+     "quantity": 3
     }
    },
    "sources": 1,
-   "windows": 1
+   "windows": 2
   },
   "npc:4872": {
    "coins": 1,
@@ -12660,6 +13351,56 @@
    "items": {
     "9387": {
      "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    }
+   },
+   "sources": 1,
+   "windows": 2
+  },
+  "npc:7011|group": {
+   "coins": 8,
+   "items": {
+    "3936": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
+    },
+    "4306": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
+    },
+    "4338": {
+     "chance": 0.375,
+     "drops": 3,
+     "quantity": 5
+    },
+    "213547": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 8
+  },
+  "npc:7012|group": {
+   "coins": 1,
+   "items": {
+    "4737": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 2
+  },
+  "npc:7022|group": {
+   "items": {
+    "248709": {
+     "chance": 1.0,
      "drops": 1,
      "quantity": 1
     }
@@ -12667,36 +13408,20 @@
    "sources": 1,
    "windows": 1
   },
-  "npc:7011|group": {
-   "coins": 4,
+  "npc:7022|spell:10768|group": {
    "items": {
-    "3936": {
-     "chance": 0.25,
+    "4234": {
+     "chance": 1.0,
      "drops": 1,
-     "quantity": 1
-    },
-    "4306": {
-     "chance": 0.25,
-     "drops": 1,
-     "quantity": 1
-    },
-    "4338": {
-     "chance": 0.75,
-     "drops": 3,
-     "quantity": 5
-    },
-    "213547": {
-     "chance": 0.25,
-     "drops": 1,
-     "quantity": 1
+     "quantity": 2
     }
    },
    "sources": 1,
-   "windows": 4
+   "windows": 1
   },
-  "npc:7022|group": {
+  "npc:7023|group": {
    "items": {
-    "248709": {
+    "274430": {
      "chance": 1.0,
      "drops": 1,
      "quantity": 1
@@ -12718,9 +13443,59 @@
    "sources": 1,
    "windows": 1
   },
+  "npc:7076|group": {
+   "coins": 1,
+   "items": {
+    "4306": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 2
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
   "npc:7078|group": {
    "items": {
+    "9890": {
+     "chance": 0.3333,
+     "drops": 1,
+     "quantity": 1
+    },
     "19937": {
+     "chance": 0.6667,
+     "drops": 2,
+     "quantity": 2
+    }
+   },
+   "sources": 1,
+   "windows": 3
+  },
+  "npc:7078|spell:10768|group": {
+   "items": {
+    "2319": {
+     "chance": 0.375,
+     "drops": 3,
+     "quantity": 3
+    },
+    "4232": {
+     "chance": 0.125,
+     "drops": 1,
+     "quantity": 1
+    },
+    "4234": {
+     "chance": 0.5,
+     "drops": 4,
+     "quantity": 4
+    }
+   },
+   "sources": 1,
+   "windows": 8
+  },
+  "npc:7091|group": {
+   "coins": 1,
+   "items": {
+    "4601": {
      "chance": 1.0,
      "drops": 1,
      "quantity": 1
@@ -12729,48 +13504,90 @@
    "sources": 1,
    "windows": 1
   },
-  "npc:7078|spell:10768|group": {
+  "npc:7175|group": {
+   "coins": 5,
    "items": {
-    "2319": {
-     "chance": 0.5,
+    "3779": {
+     "chance": 0.2,
      "drops": 1,
      "quantity": 1
     },
-    "4232": {
-     "chance": 0.5,
+    "4306": {
+     "chance": 0.2,
+     "drops": 1,
+     "quantity": 3
+    }
+   },
+   "sources": 1,
+   "windows": 5
+  },
+  "npc:7290|group": {
+   "coins": 2,
+   "items": {
+    "7486": {
+     "chance": 0.3333,
+     "drops": 1,
+     "quantity": 1
+    },
+    "8052": {
+     "chance": 0.3333,
+     "drops": 1,
+     "quantity": 1,
+     "quest": true
+    }
+   },
+   "sources": 1,
+   "windows": 3
+  },
+  "npc:7291|group": {
+   "items": {
+    "11311": {
+     "chance": 1.0,
      "drops": 1,
      "quantity": 1
     }
    },
-   "sources": 1,
-   "windows": 2
-  },
-  "npc:7175|group": {
-   "coins": 2,
-   "sources": 1,
-   "windows": 2
-  },
-  "npc:7290|group": {
-   "coins": 1,
    "sources": 1,
    "windows": 1
   },
   "npc:7320|group": {
-   "coins": 2,
-   "sources": 1,
-   "windows": 2
-  },
-  "npc:7321|group": {
-   "coins": 1,
+   "coins": 5,
    "items": {
-    "4062": {
-     "chance": 0.5,
+    "4021": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "4338": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 3
+    },
+    "4599": {
+     "chance": 0.1667,
+     "drops": 1,
+     "quantity": 1
+    },
+    "5216": {
+     "chance": 0.1667,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 1,
-   "windows": 2
+   "windows": 6
+  },
+  "npc:7321|group": {
+   "coins": 2,
+   "items": {
+    "4062": {
+     "chance": 0.3333,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "sources": 1,
+   "windows": 3
   },
   "npc:7327|group": {
    "coins": 1,
@@ -12975,37 +13792,52 @@
    "windows": 1
   },
   "npc:7396|group": {
-   "coins": 3,
+   "coins": 8,
    "items": {
     "4007": {
-     "chance": 0.3333,
+     "chance": 0.125,
      "drops": 1,
      "quantity": 1
     },
     "4306": {
-     "chance": 0.3333,
+     "chance": 0.125,
      "drops": 1,
      "quantity": 1
     },
     "4338": {
-     "chance": 0.3333,
+     "chance": 0.25,
+     "drops": 2,
+     "quantity": 3
+    },
+    "8135": {
+     "chance": 0.125,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 1,
-   "windows": 3
+   "windows": 8
   },
   "npc:7405|group": {
    "items": {
+    "12037": {
+     "chance": 0.5,
+     "drops": 2,
+     "quantity": 2
+    },
     "19936": {
-     "chance": 1.0,
+     "chance": 0.25,
+     "drops": 1,
+     "quantity": 1
+    },
+    "248710": {
+     "chance": 0.25,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 1,
-   "windows": 1
+   "windows": 4
   },
   "npc:7405|spell:10768|group": {
    "items": {
@@ -14542,6 +15374,248 @@
    "sources": 1,
    "windows": 3
   },
+  "npc:8527|spell:10248": {
+   "coins": 1,
+   "copper": 813,
+   "copperWindows": 1,
+   "items": {
+    "14047": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 2
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5833,
+     "mapY": 0.3096,
+     "uiMap": 1423,
+     "worldX": 2804.1,
+     "worldY": -4765.6
+    }
+   ],
+   "sources": 1,
+   "windows": 1
+  },
+  "npc:8529": {
+   "coins": 3,
+   "copper": 1229,
+   "copperWindows": 3,
+   "items": {
+    "14047": {
+     "chance": 0.6667,
+     "drops": 2,
+     "quantity": 6
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.2915,
+     "mapY": 0.4998,
+     "uiMap": 1423,
+     "worldX": 2258.9,
+     "worldY": -3510.4
+    },
+    {
+     "instance": 0,
+     "mapX": 0.3149,
+     "mapY": 0.4502,
+     "uiMap": 1423,
+     "worldX": 2401.1,
+     "worldY": -3610.9
+    },
+    {
+     "instance": 0,
+     "mapX": 0.3183,
+     "mapY": 0.4436,
+     "uiMap": 1423,
+     "worldX": 2420,
+     "worldY": -3625.7
+    }
+   ],
+   "sources": 1,
+   "windows": 3
+  },
+  "npc:8532": {
+   "coins": 2,
+   "copper": 1157,
+   "copperWindows": 2,
+   "items": {
+    "12841": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.2862,
+     "mapY": 0.5106,
+     "uiMap": 1423,
+     "worldX": 2228,
+     "worldY": -3487.7
+    },
+    {
+     "instance": 0,
+     "mapX": 0.311,
+     "mapY": 0.4661,
+     "uiMap": 1423,
+     "worldX": 2355.4,
+     "worldY": -3594
+    }
+   ],
+   "sources": 1,
+   "windows": 2
+  },
+  "npc:8539": {
+   "coins": 2,
+   "copper": 1074,
+   "copperWindows": 2,
+   "items": {
+    "14047": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 2
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.283,
+     "mapY": 0.5296,
+     "uiMap": 1423,
+     "worldX": 2173.4,
+     "worldY": -3473.7
+    },
+    {
+     "instance": 0,
+     "mapX": 0.3345,
+     "mapY": 0.4191,
+     "uiMap": 1423,
+     "worldX": 2490.3,
+     "worldY": -3695.3
+    }
+   ],
+   "sources": 1,
+   "windows": 2
+  },
+  "npc:8542": {
+   "coins": 1,
+   "copper": 476,
+   "copperWindows": 1,
+   "items": {
+    "3993": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3462,
+     "mapY": 0.4002,
+     "uiMap": 1423,
+     "worldX": 2544.4,
+     "worldY": -3745.5
+    }
+   ],
+   "sources": 1,
+   "windows": 1
+  },
+  "npc:8545": {
+   "coins": 3,
+   "copper": 989,
+   "copperWindows": 3,
+   "items": {
+    "12841": {
+     "chance": 0.6667,
+     "drops": 2,
+     "quantity": 2
+    },
+    "14047": {
+     "chance": 0.6667,
+     "drops": 2,
+     "quantity": 4
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.283,
+     "mapY": 0.5296,
+     "uiMap": 1423,
+     "worldX": 2173.4,
+     "worldY": -3473.7
+    },
+    {
+     "instance": 0,
+     "mapX": 0.3013,
+     "mapY": 0.4842,
+     "uiMap": 1423,
+     "worldX": 2303.6,
+     "worldY": -3552.3
+    },
+    {
+     "instance": 0,
+     "mapX": 0.316,
+     "mapY": 0.4627,
+     "uiMap": 1423,
+     "worldX": 2365.3,
+     "worldY": -3615.8
+    }
+   ],
+   "sources": 1,
+   "windows": 3
+  },
+  "npc:8550": {
+   "coins": 1,
+   "copper": 396,
+   "copperWindows": 1,
+   "items": {
+    "8766": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3461,
+     "mapY": 0.4005,
+     "uiMap": 1423,
+     "worldX": 2543.5,
+     "worldY": -3745.3
+    }
+   ],
+   "sources": 1,
+   "windows": 1
+  },
+  "npc:8558": {
+   "items": {
+    "1074": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3343,
+     "mapY": 0.4199,
+     "uiMap": 1423,
+     "worldX": 2488.1,
+     "worldY": -3694.5
+    }
+   ],
+   "sources": 1,
+   "windows": 2
+  },
   "npc:8567|group": {
    "items": {
     "10772": {
@@ -14550,6 +15624,58 @@
      "quantity": 1
     }
    },
+   "sources": 1,
+   "windows": 1
+  },
+  "npc:8600": {
+   "items": {
+    "11395": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    },
+    "12223": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3358,
+     "mapY": 0.5591,
+     "uiMap": 1423,
+     "worldX": 2088.9,
+     "worldY": -3701
+    }
+   ],
+   "sources": 1,
+   "windows": 1
+  },
+  "npc:8602|group": {
+   "items": {
+    "11395": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    },
+    "11404": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5996,
+     "mapY": 0.1991,
+     "uiMap": 1423,
+     "worldX": 3120.8,
+     "worldY": -4835.8
+    }
+   ],
    "sources": 1,
    "windows": 1
   },
@@ -15053,6 +16179,18 @@
    "sources": 2,
    "windows": 4
   },
+  "object:113757|spell:22810|group": {
+   "items": {
+    "7669": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1,
+     "quest": true
+    }
+   },
+   "sources": 1,
+   "windows": 1
+  },
   "object:124389|spell:22810": {
    "items": {
     "8027": {
@@ -15072,6 +16210,18 @@
      "worldY": -2963.8
     }
    ],
+   "sources": 1,
+   "windows": 1
+  },
+  "object:125477|spell:6477|group": {
+   "items": {
+    "7671": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 1,
+     "quest": true
+    }
+   },
    "sources": 1,
    "windows": 1
   },
@@ -15156,13 +16306,28 @@
   "object:141979|spell:22810|group": {
    "items": {
     "4046": {
-     "chance": 1.0,
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "6415": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "7471": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "10089": {
+     "chance": 0.5,
      "drops": 1,
      "quantity": 1
     }
    },
    "sources": 1,
-   "windows": 1
+   "windows": 2
   },
   "object:142141|spell:11993": {
    "items": {
@@ -15299,16 +16464,45 @@
    "items": {
     "10620": {
      "chance": 1.0,
-     "drops": 19,
-     "quantity": 19
+     "drops": 23,
+     "quantity": 23
+    },
+    "12361": {
+     "chance": 0.0435,
+     "drops": 1,
+     "quantity": 1
     },
     "12365": {
-     "chance": 0.3684,
-     "drops": 7,
-     "quantity": 13
+     "chance": 0.3913,
+     "drops": 9,
+     "quantity": 17
     }
    },
    "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3108,
+     "mapY": 0.4664,
+     "uiMap": 1423,
+     "worldX": 2354.5,
+     "worldY": -3593.1
+    },
+    {
+     "instance": 0,
+     "mapX": 0.3459,
+     "mapY": 0.3871,
+     "uiMap": 1423,
+     "worldX": 2582.1,
+     "worldY": -3744.3
+    },
+    {
+     "instance": 0,
+     "mapX": 0.583,
+     "mapY": 0.3096,
+     "uiMap": 1423,
+     "worldX": 2804.1,
+     "worldY": -4764.4
+    },
     {
      "instance": 1,
      "mapX": 0.6761,
@@ -15367,17 +16561,17 @@
     }
    ],
    "sources": 1,
-   "windows": 19
+   "windows": 23
   },
   "object:175404|spell:10248|group": {
    "items": {
     "10620": {
      "chance": 1.0,
-     "drops": 2,
-     "quantity": 2
+     "drops": 3,
+     "quantity": 3
     },
     "12365": {
-     "chance": 1.0,
+     "chance": 0.6667,
      "drops": 2,
      "quantity": 5
     }
@@ -15390,10 +16584,18 @@
      "uiMap": 1423,
      "worldX": 3030.9,
      "worldY": -4576.9
+    },
+    {
+     "instance": 0,
+     "mapX": 0.5995,
+     "mapY": 0.1993,
+     "uiMap": 1423,
+     "worldX": 3120.3,
+     "worldY": -4835.5
     }
    ],
    "sources": 1,
-   "windows": 2
+   "windows": 3
   },
   "object:176224|spell:3365|group": {
    "items": {
@@ -15630,6 +16832,40 @@
    "sources": 2,
    "windows": 2
   },
+  "object:2040|spell:10248": {
+   "items": {
+    "3858": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    },
+    "7912": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 3
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3218,
+     "mapY": 0.6259,
+     "uiMap": 1423,
+     "worldX": 1897.5,
+     "worldY": -3640.5
+    },
+    {
+     "instance": 0,
+     "mapX": 0.2047,
+     "mapY": 0.6236,
+     "uiMap": 1423,
+     "worldX": 1904,
+     "worldY": -3136.9
+    }
+   ],
+   "sources": 1,
+   "windows": 2
+  },
   "object:2743|spell:22810": {
    "items": {
     "4610": {
@@ -15698,6 +16934,40 @@
    "sources": 1,
    "windows": 1
   },
+  "object:324|spell:10248": {
+   "items": {
+    "9262": {
+     "chance": 0.5,
+     "drops": 1,
+     "quantity": 1
+    },
+    "10620": {
+     "chance": 1.0,
+     "drops": 2,
+     "quantity": 2
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3231,
+     "mapY": 0.5534,
+     "uiMap": 1423,
+     "worldX": 2105.1,
+     "worldY": -3646.2
+    },
+    {
+     "instance": 0,
+     "mapX": 0.4488,
+     "mapY": 0.4944,
+     "uiMap": 1423,
+     "worldX": 2274.3,
+     "worldY": -4187.1
+    }
+   ],
+   "sources": 1,
+   "windows": 2
+  },
   "object:324|spell:10248|group": {
    "items": {
     "10620": {
@@ -15718,6 +16988,17 @@
    ],
    "sources": 1,
    "windows": 3
+  },
+  "object:3707|spell:22810|group": {
+   "items": {
+    "8364": {
+     "chance": 1.0,
+     "drops": 1,
+     "quantity": 2
+    }
+   },
+   "sources": 1,
+   "windows": 1
   },
   "object:566786|spell:11993": {
    "items": {

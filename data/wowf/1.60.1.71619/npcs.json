@@ -815,7 +815,7 @@
     }
    ],
    "sources": 1,
-   "times": 6
+   "times": 19
   },
   "181236": {
    "name": "Mailbox",
@@ -1610,6 +1610,18 @@
   }
  },
  "hidden": {
+  "2200": {
+   "sources": 1,
+   "takes": {
+    "70": 1
+   }
+  },
+  "2201": {
+   "offers": {
+    "70": 1
+   },
+   "sources": 1
+  },
   "2240": {
    "offers": {
     "70": 1
@@ -1622,7 +1634,7 @@
    },
    "sources": 1,
    "takes": {
-    "70": 2
+    "70": 4
    }
   },
   "2284": {
@@ -1709,7 +1721,7 @@
   "clientBuild": "1.60.1.71619",
   "collectedOn": {
    "first": "2026-12-23",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "dataset": "npcs",
   "license": "CC BY 4.0",
@@ -1753,7 +1765,7 @@
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "levels": [
     55
    ],
@@ -1784,19 +1796,23 @@
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 24
+   "windows": 26
   },
   "376": {
    "interactions": [
     "Gossip",
     "Trainer"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     60
    ],
    "name": "High Priestess Laurena",
    "options": {
+    "93706": {
+     "icon": 132053,
+     "name": "Purchase a Dual Talent Specialization."
+    },
     "97309": {
      "icon": 132053,
      "name": "I wish to unlearn my class or legacy talents."
@@ -1813,16 +1829,16 @@
    "positions": [
     {
      "instance": 0,
-     "mapX": 0.494,
-     "mapY": 0.4468,
+     "mapX": 0.4948,
+     "mapY": 0.4476,
      "uiMap": 1453,
-     "worldX": -8513.4,
-     "worldY": 864.5
+     "worldX": -8514.3,
+     "worldY": 863.1
     }
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 2
+   "windows": 13
   },
   "715": {
    "interactions": [
@@ -2322,7 +2338,7 @@
     "Banker",
     "Gossip"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-27",
    "levels": [
     45
    ],
@@ -2345,7 +2361,7 @@
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 12
+   "windows": 14
   },
   "2458": {
    "interactions": [
@@ -2938,11 +2954,19 @@
      "uiMap": 1454,
      "worldX": 1776.4,
      "worldY": -4321.9
+    },
+    {
+     "instance": 1,
+     "mapX": 0.5986,
+     "mapY": 0.4992,
+     "uiMap": 1454,
+     "worldX": 1807,
+     "worldY": -4520.2
     }
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 1
+   "windows": 3
   },
   "3309": {
    "interactions": [
@@ -2979,7 +3003,7 @@
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-27",
    "levels": [
     55
    ],
@@ -3002,14 +3026,14 @@
    ],
    "side": "Horde",
    "sources": 2,
-   "windows": 14
+   "windows": 17
   },
   "3320": {
    "interactions": [
     "Banker",
     "Gossip"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "levels": [
     45
    ],
@@ -3023,22 +3047,22 @@
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.4914,
-     "mapY": 0.6987,
+     "mapX": 0.491,
+     "mapY": 0.6997,
      "uiMap": 1454,
-     "worldX": 1620.3,
-     "worldY": -4369.8
+     "worldX": 1619.4,
+     "worldY": -4369.2
     }
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 2
+   "windows": 4
   },
   "3322": {
    "interactions": [
     "Merchant"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-27",
    "levels": [
     30
    ],
@@ -3046,16 +3070,24 @@
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.5229,
-     "mapY": 0.6258,
+     "mapX": 0.522,
+     "mapY": 0.6269,
      "uiMap": 1454,
-     "worldX": 1688.5,
-     "worldY": -4414
+     "worldX": 1687.5,
+     "worldY": -4412.8
+    },
+    {
+     "instance": 1,
+     "mapX": 0.5232,
+     "mapY": 0.6216,
+     "uiMap": 1454,
+     "worldX": 1692.4,
+     "worldY": -4414.4
     }
    ],
    "side": "Horde",
    "sources": 3,
-   "windows": 13
+   "windows": 19
   },
   "3838": {
    "interactions": [
@@ -3111,11 +3143,19 @@
      "uiMap": 1454,
      "worldX": 1986.5,
      "worldY": -4793.4
+    },
+    {
+     "instance": 1,
+     "mapX": 0.7943,
+     "mapY": 0.302,
+     "uiMap": 1454,
+     "worldX": 1991.4,
+     "worldY": -4794.7
     }
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 2
+   "windows": 9
   },
   "3980": {
    "interactions": [
@@ -3274,7 +3314,7 @@
    "interactions": [
     "CharacterBanker"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "levels": [
     45
    ],
@@ -3290,15 +3330,15 @@
     }
    ],
    "side": "Horde",
-   "sources": 1,
-   "windows": 1
+   "sources": 2,
+   "windows": 2
   },
   "4551": {
    "interactions": [
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-27",
    "levels": [
     55
    ],
@@ -3321,14 +3361,14 @@
    ],
    "side": "Horde",
    "sources": 2,
-   "windows": 15
+   "windows": 17
   },
   "4556": {
    "interactions": [
     "Gossip",
     "Merchant"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     30
    ],
@@ -3350,8 +3390,54 @@
     }
    ],
    "side": "Horde",
+   "sources": 2,
+   "windows": 7
+  },
+  "4557": {
+   "interactions": [
+    "Merchant"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    30
+   ],
+   "name": "Louis Warren",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.6146,
+     "mapY": 0.413,
+     "uiMap": 1458,
+     "worldX": 1613.6,
+     "worldY": 283.5
+    }
+   ],
+   "side": "Horde",
    "sources": 1,
-   "windows": 5
+   "windows": 1
+  },
+  "4558": {
+   "interactions": [
+    "Merchant"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    30
+   ],
+   "name": "Lauren Newcomb",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.6417,
+     "mapY": 0.3795,
+     "uiMap": 1458,
+     "worldX": 1635,
+     "worldY": 257.5
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
   },
   "4559": {
    "interactions": [
@@ -3375,6 +3461,98 @@
    "side": "Horde",
    "sources": 1,
    "windows": 1
+  },
+  "4561": {
+   "interactions": [
+    "Merchant"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    30
+   ],
+   "name": "Daniel Bartlett",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.643,
+     "mapY": 0.3768,
+     "uiMap": 1458,
+     "worldX": 1636.7,
+     "worldY": 256.3
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
+  },
+  "4600": {
+   "interactions": [
+    "Merchant"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    30
+   ],
+   "name": "Geoffrey Hartwell",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5847,
+     "mapY": 0.3249,
+     "uiMap": 1458,
+     "worldX": 1670,
+     "worldY": 312.2
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
+  },
+  "4601": {
+   "interactions": [
+    "Merchant"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    30
+   ],
+   "name": "Francis Eliot",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5852,
+     "mapY": 0.3236,
+     "uiMap": 1458,
+     "worldX": 1670.8,
+     "worldY": 311.8
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
+  },
+  "4602": {
+   "interactions": [
+    "Merchant"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    30
+   ],
+   "name": "Benijah Fenner",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5847,
+     "mapY": 0.3249,
+     "uiMap": 1458,
+     "worldX": 1670,
+     "worldY": 312.2
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 2
   },
   "4610": {
    "interactions": [
@@ -3456,7 +3634,7 @@
    "interactions": [
     "Merchant"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "levels": [
     30
    ],
@@ -3472,8 +3650,8 @@
     }
    ],
    "side": "Horde",
-   "sources": 1,
-   "windows": 1
+   "sources": 2,
+   "windows": 2
   },
   "4792": {
    "interactions": [
@@ -3935,7 +4113,7 @@
     "Gossip",
     "Trainer"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "levels": [
     40
    ],
@@ -3957,11 +4135,57 @@
    "positions": [
     {
      "instance": 0,
+     "mapX": 0.5167,
+     "mapY": 0.4645,
+     "uiMap": 1453,
+     "worldX": -8533.9,
+     "worldY": 825.2
+    },
+    {
+     "instance": 0,
      "mapX": 0.5074,
      "mapY": 0.4485,
      "uiMap": 1453,
      "worldX": -8515.3,
      "worldY": 841.3
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "windows": 4
+  },
+  "5489": {
+   "interactions": [
+    "Gossip",
+    "Trainer"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    50
+   ],
+   "name": "Brother Joshua",
+   "options": {
+    "97311": {
+     "icon": 132053,
+     "name": "I wish to unlearn my class or legacy talents."
+    },
+    "97312": {
+     "icon": 132058,
+     "name": "I seek more training in the priestly ways."
+    },
+    "131703": {
+     "icon": 132053,
+     "name": "Learn about Dual Talent Specialization."
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.4956,
+     "mapY": 0.4523,
+     "uiMap": 1453,
+     "worldX": -8519.8,
+     "worldY": 861.7
     }
    ],
    "side": "Alliance",
@@ -4149,7 +4373,7 @@
     "Gossip",
     "Merchant"
    ],
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "levels": [
     30
    ],
@@ -4188,7 +4412,7 @@
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 20
+   "windows": 22
   },
   "6741": {
    "interactions": [
@@ -4566,7 +4790,7 @@
    "interactions": [
     "Auctioneer"
    ],
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "levels": [
     50
    ],
@@ -4583,7 +4807,7 @@
    ],
    "side": "Alliance",
    "sources": 1,
-   "windows": 22
+   "windows": 27
   },
   "8672": {
    "interactions": [
@@ -4612,7 +4836,7 @@
    "interactions": [
     "Auctioneer"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-27",
    "levels": [
     50
    ],
@@ -4629,7 +4853,7 @@
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 2
+   "windows": 3
   },
   "8674": {
    "interactions": [
@@ -4704,7 +4928,7 @@
    "interactions": [
     "Auctioneer"
    ],
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "levels": [
     50
    ],
@@ -4721,7 +4945,7 @@
    ],
    "side": "Horde",
    "sources": 3,
-   "windows": 31
+   "windows": 34
   },
   "9179": {
    "interactions": [
@@ -4928,6 +5152,28 @@
      "uiMap": 1423,
      "worldX": 2254.3,
      "worldY": -5340.9
+    }
+   ],
+   "sources": 1,
+   "windows": 1
+  },
+  "11064": {
+   "interactions": [
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-27",
+   "levels": [
+    56
+   ],
+   "name": "Darrowshire Spirit",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.2865,
+     "mapY": 0.5106,
+     "uiMap": 1423,
+     "worldX": 2228,
+     "worldY": -3488.7
     }
    ],
    "sources": 1,
@@ -5162,6 +5408,40 @@
    ],
    "sources": 1,
    "windows": 1
+  },
+  "11870": {
+   "interactions": [
+    "Gossip",
+    "Trainer"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    50
+   ],
+   "name": "Archibald",
+   "options": {
+    "96876": {
+     "icon": 132053,
+     "name": "What can other weapon masters teach?"
+    },
+    "96877": {
+     "icon": 132058,
+     "name": "I'd like some weapon training"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.5717,
+     "mapY": 0.3283,
+     "uiMap": 1458,
+     "worldX": 1667.8,
+     "worldY": 324.7
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 3
   },
   "12023": {
    "interactions": [
@@ -5407,6 +5687,36 @@
    "sources": 1,
    "windows": 1
   },
+  "13445": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    30
+   ],
+   "name": "Great-father Winter",
+   "offers": {
+    "6962": {
+     "level": 60,
+     "title": "Treats for Great-father Winter"
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.5253,
+     "mapY": 0.6939,
+     "uiMap": 1454,
+     "worldX": 1624.8,
+     "worldY": -4417.4
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
+  },
   "13840": {
    "interactions": [
     "Gossip",
@@ -5501,6 +5811,35 @@
    "sources": 1,
    "windows": 2
   },
+  "15006": {
+   "interactions": [
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    61
+   ],
+   "name": "Deze Snowbane",
+   "options": {
+    "97593": {
+     "icon": 132051,
+     "name": "I would like to go to the battleground."
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.7967,
+     "mapY": 0.2944,
+     "uiMap": 1454,
+     "worldX": 1998.5,
+     "worldY": -4798
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
+  },
   "15105": {
    "interactions": [
     "BattleMaster",
@@ -5520,11 +5859,11 @@
    "positions": [
     {
      "instance": 1,
-     "mapX": 0.5067,
-     "mapY": 0.6568,
+     "mapX": 0.5052,
+     "mapY": 0.6601,
      "uiMap": 1454,
-     "worldX": 1659.5,
-     "worldY": -4391.3
+     "worldX": 1656.4,
+     "worldY": -4389.2
     },
     {
      "instance": 1,
@@ -5536,23 +5875,23 @@
     },
     {
      "instance": 1,
-     "mapX": 0.7336,
-     "mapY": 0.3574,
+     "mapX": 0.733,
+     "mapY": 0.3582,
      "uiMap": 1454,
-     "worldX": 1939.6,
-     "worldY": -4709.5
+     "worldX": 1938.8,
+     "worldY": -4708.8
     }
    ],
    "side": "Horde",
    "sources": 1,
-   "windows": 8
+   "windows": 22
   },
   "15350": {
    "interactions": [
     "Gossip",
     "QuestGiver"
    ],
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-26",
    "levels": [
     60
    ],
@@ -5569,6 +5908,11 @@
      "title": "Invaders of Alterac Valley"
     },
     "8430": {
+     "infoId": 41,
+     "level": 60,
+     "title": "Battle of Warsong Gulch"
+    },
+    "8435": {
      "infoId": 41,
      "level": 60,
      "title": "Battle of Warsong Gulch"
@@ -5607,9 +5951,16 @@
    "takes": {
     "8387": {
      "title": "Invaders of Alterac Valley"
+    },
+    "8430": {
+     "level": 60,
+     "title": "Battle of Warsong Gulch"
+    },
+    "8435": {
+     "title": "Battle of Warsong Gulch"
     }
    },
-   "windows": 19
+   "windows": 25
   },
   "15351": {
    "interactions": [
@@ -5675,6 +6026,29 @@
    "sources": 1,
    "windows": 17
   },
+  "15684": {
+   "interactions": [
+    "Auctioneer"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    50
+   ],
+   "name": "Auctioneer Tricket",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.6064,
+     "mapY": 0.4129,
+     "uiMap": 1458,
+     "worldX": 1613.6,
+     "worldY": 291.4
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 1
+  },
   "16033": {
    "interactions": [
     "Gossip",
@@ -5732,7 +6106,7 @@
     "Gossip",
     "TaxiNode"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-27",
    "levels": [
     55
    ],
@@ -5753,8 +6127,8 @@
      "worldY": -3770
     }
    ],
-   "sources": 1,
-   "windows": 4
+   "sources": 2,
+   "windows": 6
   },
   "20735": {
    "interactions": [
@@ -5824,6 +6198,42 @@
     }
    },
    "windows": 0
+  },
+  "227853": {
+   "interactions": [
+    "Gossip",
+    "Merchant",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-27",
+   "levels": [
+    60
+   ],
+   "name": "Pix Xizzix",
+   "options": {
+    "125269": {
+     "icon": 132060,
+     "name": "What can I purchase?"
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.2849,
+     "mapY": 0.7585,
+     "uiMap": 1434,
+     "worldX": -14395.3,
+     "worldY": 403.1
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "96087": {
+     "level": 60,
+     "title": "In Demand - Plague Records"
+    }
+   },
+   "windows": 3
   },
   "230317": {
    "interactions": [
@@ -6689,6 +7099,36 @@
    },
    "windows": 0
   },
+  "263645": {
+   "interactions": [
+    "BattleMaster",
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    61
+   ],
+   "name": "Gruga Bloodblade",
+   "options": {
+    "140439": {
+     "icon": 132051,
+     "name": "I would like to go to the battleground."
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.7964,
+     "mapY": 0.3084,
+     "uiMap": 1454,
+     "worldX": 1985.4,
+     "worldY": -4797.6
+    }
+   ],
+   "side": "Horde",
+   "sources": 1,
+   "windows": 3
+  },
   "264473": {
    "interactions": [
     "Gossip"
@@ -6828,6 +7268,40 @@
    },
    "windows": 0
   },
+  "270581": {
+   "interactions": [
+    "Gossip",
+    "Transmogrifier"
+   ],
+   "lastSeen": "2026-12-27",
+   "levels": [
+    55
+   ],
+   "name": "Fyrenz Vishonar",
+   "options": {
+    "141521": {
+     "icon": 4675720,
+     "name": "I'd like to disable transmogrification."
+    },
+    "141522": {
+     "icon": 4675665,
+     "name": "I'd like to change the appearance of my equipment."
+    }
+   },
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.4793,
+     "mapY": 0.8467,
+     "uiMap": 1453,
+     "worldX": -8976.6,
+     "worldY": 890.2
+    }
+   ],
+   "side": "Alliance",
+   "sources": 1,
+   "windows": 4
+  },
   "270582": {
    "interactions": [
     "Gossip",
@@ -6894,6 +7368,28 @@
     }
    },
    "windows": 0
+  },
+  "272526": {
+   "interactions": [
+    "Gossip"
+   ],
+   "lastSeen": "2026-12-26",
+   "levels": [
+    55
+   ],
+   "name": "Glix Xizzix",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.7015,
+     "mapY": 0.4707,
+     "uiMap": 1458,
+     "worldX": 1576.6,
+     "worldY": 200.2
+    }
+   ],
+   "sources": 1,
+   "windows": 1
   }
  },
  "objects": {
@@ -7201,7 +7697,7 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "name": "Mailbox",
    "positions": [
     {
@@ -7222,7 +7718,167 @@
     }
    ],
    "sources": 1,
+   "windows": 5
+  },
+  "180743": {
+   "interactions": [
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "name": "Carefully Wrapped Present",
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.5223,
+     "mapY": 0.6881,
+     "uiMap": 1454,
+     "worldX": 1630.2,
+     "worldY": -4413.2
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "8744": {
+     "title": "A Carefully Wrapped Present"
+    }
+   },
+   "windows": 0
+  },
+  "180746": {
+   "interactions": [
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "name": "Gently Shaken Gift",
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.5191,
+     "mapY": 0.693,
+     "uiMap": 1454,
+     "worldX": 1625.7,
+     "worldY": -4408.8
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "8767": {
+     "title": "A Gently Shaken Gift"
+    }
+   },
+   "windows": 0
+  },
+  "180747": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "name": "Gaily Wrapped Present",
+   "offers": {
+    "8768": {
+     "level": 0,
+     "title": "A Gaily Wrapped Present"
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.522,
+     "mapY": 0.6977,
+     "uiMap": 1454,
+     "worldX": 1621.2,
+     "worldY": -4412.7
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "8768": {
+     "title": "A Gaily Wrapped Present"
+    }
+   },
+   "windows": 1
+  },
+  "180748": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "name": "Ticking Present",
+   "offers": {
+    "8769": {
+     "level": 0,
+     "title": "A Ticking Present"
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.521,
+     "mapY": 0.6886,
+     "uiMap": 1454,
+     "worldX": 1629.8,
+     "worldY": -4411.3
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "8769": {
+     "title": "A Ticking Present"
+    }
+   },
    "windows": 2
+  },
+  "180793": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "name": "Festive Gift",
+   "offers": {
+    "8803": {
+     "level": 0,
+     "title": "A Festive Gift"
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.5223,
+     "mapY": 0.6881,
+     "uiMap": 1454,
+     "worldX": 1630.2,
+     "worldY": -4413.2
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "8803": {
+     "title": "A Festive Gift"
+    }
+   },
+   "windows": 1
+  },
+  "181236": {
+   "interactions": [
+    "MailInfo"
+   ],
+   "lastSeen": "2026-12-27",
+   "name": "Mailbox",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.7111,
+     "mapY": 0.4898,
+     "uiMap": 1423,
+     "worldX": 2287.6,
+     "worldY": -5315.3
+    }
+   ],
+   "sources": 1,
+   "windows": 1
   },
   "417072": {
    "interactions": [
@@ -7318,6 +7974,25 @@
    "sources": 1,
    "windows": 7
   },
+  "644439": {
+   "interactions": [
+    "MailInfo"
+   ],
+   "lastSeen": "2026-12-26",
+   "name": "Mailbox",
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.6184,
+     "mapY": 0.3685,
+     "uiMap": 1458,
+     "worldX": 1642.1,
+     "worldY": 279.9
+    }
+   ],
+   "sources": 1,
+   "windows": 1
+  },
   "644440": {
    "interactions": [
     "MailInfo"
@@ -7349,7 +8024,7 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "name": "Mailbox",
    "positions": [
     {
@@ -7361,8 +8036,8 @@
      "worldY": 236.9
     }
    ],
-   "sources": 1,
-   "windows": 2
+   "sources": 2,
+   "windows": 3
   },
   "644488": {
    "interactions": [
@@ -7484,7 +8159,7 @@
     }
    ],
    "sources": 3,
-   "windows": 24
+   "windows": 25
   },
   "658970": {
    "interactions": [
@@ -7524,11 +8199,42 @@
    "sources": 1,
    "windows": 1
   },
+  "694801": {
+   "interactions": [
+    "Gossip",
+    "QuestGiver"
+   ],
+   "lastSeen": "2026-12-26",
+   "name": "Winter Veil Gift",
+   "offers": {
+    "99145": {
+     "level": 0,
+     "title": "A Winter Veil Gift"
+    }
+   },
+   "positions": [
+    {
+     "instance": 1,
+     "mapX": 0.524,
+     "mapY": 0.697,
+     "uiMap": 1454,
+     "worldX": 1621.9,
+     "worldY": -4415.5
+    }
+   ],
+   "sources": 1,
+   "takes": {
+    "99145": {
+     "title": "A Winter Veil Gift"
+    }
+   },
+   "windows": 1
+  },
   "696264": {
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "name": "Mailbox",
    "positions": [
     {
@@ -7541,7 +8247,7 @@
     }
    ],
    "sources": 1,
-   "windows": 11
+   "windows": 14
   },
   "696265": {
    "interactions": [
@@ -7566,7 +8272,7 @@
    "interactions": [
     "MailInfo"
    ],
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "name": "Mailbox",
    "positions": [
     {
@@ -7587,7 +8293,7 @@
     }
    ],
    "sources": 1,
-   "windows": 4
+   "windows": 6
   }
  }
 }
