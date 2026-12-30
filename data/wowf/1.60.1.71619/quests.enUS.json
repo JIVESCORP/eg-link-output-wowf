@@ -1,12 +1,12 @@
 {
  "meta": {
   "attribution": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
-  "cacheFiles": 192,
+  "cacheFiles": 240,
   "cachesLeftOut": 0,
   "clientBuild": "1.60.1.71619",
   "collectedOn": {
    "first": "2026-12-23",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "dataset": "quests",
   "license": "CC BY 4.0",
@@ -729,7 +729,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Blackrock Menace",
    "zoneAreaId": 44
   },
@@ -943,7 +943,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "A Lesson to Learn"
   },
   "27": {
@@ -1256,7 +1256,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Further Concerns",
    "zoneAreaId": 12
   },
@@ -1456,7 +1456,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Discover Rolf's Fate",
    "zoneAreaId": 12
   },
@@ -1617,7 +1617,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Sweet Amber",
    "zoneAreaId": 40
   },
@@ -2726,7 +2726,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 8685,
    "title": "Ripple Delivery",
    "zoneAreaId": 1637
@@ -4689,7 +4689,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 3,
    "title": "<NYI> <TXT> Stormwind Commendation",
    "zoneAreaId": 1519
   },
@@ -4712,7 +4712,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 1358,
    "title": "Captain Sander's Hidden Treasure",
    "zoneAreaId": 40
@@ -8525,7 +8525,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Hunt Completed",
    "zoneAreaId": 331
   },
@@ -8558,7 +8558,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 1083,
    "title": "Looking Further",
    "zoneAreaId": 44
@@ -8655,7 +8655,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 1637,
    "title": "Translate Abercrombie's Note",
    "zoneAreaId": 10
@@ -8688,7 +8688,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 1656,
    "title": "Translation to Ello",
    "zoneAreaId": 10
@@ -12104,7 +12104,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Stranglethorn Fever",
    "zoneAreaId": 33
   },
@@ -12493,7 +12493,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 2837,
    "title": "A Letter Undelivered",
    "zoneAreaId": 85
@@ -12634,7 +12634,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Fields of Grief",
    "zoneAreaId": 85
   },
@@ -12787,7 +12787,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "A New Plague",
    "zoneAreaId": 85
   },
@@ -13012,8 +13012,59 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Proof of Demise",
+   "zoneAreaId": 85
+  },
+  "375": {
+   "description": "It's so cold, now.  The Plague of Undeath crawls through my veins like an icy serpent.  The Mindless State will be upon me soon.  But no doomed destiny will prevent me from serving our Dark Lady.  When the call arose I sewed body bags for the fallen soldiers of Sylvanas's mighty army.$b$bNow my hands shake from the chill.  If you would bring me five Duskbat Pelts and some Coarse Thread I could sew myself a blanket.  Help me, $n, so that I can continue to serve the cause.",
+   "flags": 8,
+   "level": 8,
+   "minLevel": 7,
+   "objectives": [
+    {
+     "amount": 5,
+     "id": 381270,
+     "objectId": 2876,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 1,
+     "id": 381271,
+     "objectId": 2320,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "Bring five Duskbat Pelts and some Coarse Thread to Gretchen Dedmar in Brill.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 3833
+     },
+     {
+      "count": 1,
+      "itemId": 5939
+     }
+    ],
+    "money": 225,
+    "reputation": [
+     {
+      "factionId": 68,
+      "tier": 5
+     }
+    ],
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "The Chill of Death",
    "zoneAreaId": 85
   },
   "376": {
@@ -13887,7 +13938,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "WANTED: Maggot Eye",
    "zoneAreaId": 85
   },
@@ -14041,7 +14092,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 3017,
    "title": "The Prodigal Lich",
    "zoneAreaId": 85
@@ -14883,7 +14934,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "At War With The Scarlet Crusade",
    "zoneAreaId": 85
   },
@@ -14906,7 +14957,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Lost Deathstalkers",
    "zoneAreaId": 130
   },
@@ -15738,7 +15789,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "A Recipe For Death",
    "zoneAreaId": 130
   },
@@ -16671,7 +16722,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Ambermill Investigations",
    "zoneAreaId": 130
   },
@@ -17238,7 +17289,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 3,
    "title": "Time To Strike",
    "zoneAreaId": 267
   },
@@ -17380,7 +17431,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "The Rescue",
    "zoneAreaId": 267
   },
@@ -17504,7 +17555,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Elixir of Pain",
    "zoneAreaId": 267
   },
@@ -17536,7 +17587,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 2.0
    },
-   "sources": 3,
+   "sources": 4,
    "startItemId": 3497,
    "title": "Elixir of Pain",
    "zoneAreaId": 267
@@ -17814,7 +17865,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Elixir of Agony",
    "zoneAreaId": 267
   },
@@ -18054,7 +18105,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 3508,
    "title": "Elixir of Agony",
    "zoneAreaId": 267
@@ -18525,7 +18576,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Battle of Hillsbrad",
    "zoneAreaId": 267
   },
@@ -18785,7 +18836,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Infiltration",
    "zoneAreaId": 267
   },
@@ -19240,7 +19291,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Dalaran Patrols",
    "zoneAreaId": 36
   },
@@ -19325,7 +19376,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 4,
    "title": "Humbert's Sword",
    "zoneAreaId": 267
   },
@@ -19340,7 +19391,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "<NYI> <TXT> Bloodstone Pendant"
   },
   "549": {
@@ -19386,7 +19437,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "WANTED: Syndicate Personnel",
    "zoneAreaId": 267
   },
@@ -19506,7 +19557,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Helcular's Revenge",
    "zoneAreaId": 267
   },
@@ -21753,7 +21804,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 4027,
    "title": "The Curse of the Tides",
    "zoneAreaId": 33
@@ -21984,6 +22035,38 @@
    "title": "Facing Negolash",
    "zoneAreaId": 33
   },
+  "619": {
+   "flags": 8,
+   "level": 52,
+   "minLevel": 1,
+   "objectives": [
+    {
+     "amount": 10,
+     "id": 380472,
+     "objectId": 4457,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 5,
+     "id": 380473,
+     "objectId": 4595,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "questType": 0,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "Enticing Negolash",
+   "zoneAreaId": 33
+  },
   "620": {
    "description": "This fine sash has the letters \"HS\" embroidered along its hem.",
    "flags": 0,
@@ -22193,7 +22276,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Cortello's Riddle",
    "zoneAreaId": 33
   },
@@ -23036,7 +23119,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Breaking the Keystone",
    "zoneAreaId": 45
   },
@@ -24406,7 +24489,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "A King's Tribute",
    "zoneAreaId": 1537
   },
@@ -27842,7 +27925,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Thwarting Kolkar Aggression",
    "zoneAreaId": 14
   },
@@ -28460,7 +28543,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Ak'Zeloth",
    "zoneAreaId": 14
   },
@@ -29530,7 +29613,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Scholomance",
    "zoneAreaId": 28
   },
@@ -29888,7 +29971,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 5021,
    "title": "Revenge of Gann",
    "zoneAreaId": 17
@@ -30195,7 +30278,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Ignition",
    "zoneAreaId": 17
   },
@@ -30460,7 +30543,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Root Samples"
   },
   "867": {
@@ -31396,7 +31479,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 5080,
    "title": "The Missing Shipment",
    "zoneAreaId": 17
@@ -31500,7 +31583,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 5080,
    "title": "The Missing Shipment",
    "zoneAreaId": 17
@@ -31725,7 +31808,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Free From the Hold",
    "zoneAreaId": 17
   },
@@ -31983,7 +32066,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 4,
    "title": "The Angry Scytheclaws",
    "zoneAreaId": 17
   },
@@ -33643,7 +33726,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Bashal'Aran",
    "zoneAreaId": 148
   },
@@ -33911,7 +33994,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Skeletal Fragments",
    "zoneAreaId": 28
   },
@@ -34843,7 +34926,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "The New Frontier",
    "zoneAreaId": 1638
   },
@@ -35294,7 +35377,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 2.675
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Arugal Must Die",
    "zoneAreaId": 209
   },
@@ -36025,7 +36108,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Velinde Starsong",
    "zoneAreaId": 331
   },
@@ -36956,7 +37039,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Goblin Invaders",
    "zoneAreaId": 406
   },
@@ -37466,7 +37549,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Retrieval for Mauren",
    "zoneAreaId": 406
   },
@@ -37648,7 +37731,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Enraged Spirits",
    "zoneAreaId": 406
   },
@@ -37772,7 +37855,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 6,
    "title": "Cenarius' Legacy",
    "zoneAreaId": 406
   },
@@ -37799,7 +37882,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Ordanus",
    "zoneAreaId": 406
   },
@@ -38147,7 +38230,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 2.675
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Deathstalkers in Shadowfang",
    "zoneAreaId": 209
   },
@@ -38939,7 +39022,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Hive in the Tower",
    "zoneAreaId": 1377
   },
@@ -39545,7 +39628,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 5850,
    "title": "The Swarm Grows",
    "zoneAreaId": 1637
@@ -39684,7 +39767,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Test of Faith",
    "zoneAreaId": 400
   },
@@ -39819,7 +39902,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "A New Ore Sample",
    "zoneAreaId": 17
   },
@@ -39899,7 +39982,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "<NYI> <TXT> pestlezugg needs items",
    "zoneAreaId": 440
   },
@@ -40827,7 +40910,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 5865,
    "title": "Safety First",
    "zoneAreaId": 400
@@ -41357,7 +41440,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Deadmire",
    "zoneAreaId": 15
   },
@@ -42851,7 +42934,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 2.675
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Unfinished Gordok Business",
    "zoneAreaId": 2557
   },
@@ -43202,7 +43285,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "The Kolkar of Desolace",
    "zoneAreaId": 405
   },
@@ -43379,7 +43462,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Magram Alliance",
    "zoneAreaId": 405
   },
@@ -44047,7 +44130,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 6196,
    "title": "Noboru the Cudgel",
    "zoneAreaId": 8
@@ -44875,7 +44958,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Alliance Relations",
    "zoneAreaId": 1637
   },
@@ -45529,6 +45612,27 @@
    "title": "<UNUSED>",
    "zoneAreaId": 405
   },
+  "1464": {
+   "categoryId": 82,
+   "flags": 8,
+   "level": 13,
+   "minLevel": 10,
+   "objectivesText": "Speak to Telf Joolam for another Fire Sapta.",
+   "questType": 0,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 6636
+     }
+    ],
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "Fire Sapta"
+  },
   "1465": {
    "description": "As you continue your search of the wagon you find not only a pendant, but also footprints leading off towards the south. In the distance you can see smoke rising from a large fort. The smoke is from a kept fire, not the burning of buildings, and your instincts tell you that the Malems, if still alive, were taken that direction.$B$BYou think Vahlarriel at Nijel's Point should not only see the pendant you've found, but also know about the signs of life to the south.",
    "flags": 0,
@@ -45920,7 +46024,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 1.95
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Into The Temple of Atal'Hakkar",
    "zoneAreaId": 1417
   },
@@ -46646,7 +46750,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 7464,
    "title": "The Binding"
   },
@@ -46992,7 +47096,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Call of Earth"
   },
   "1520": {
@@ -48925,7 +49029,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Yorus Barleybrew"
   },
   "1699": {
@@ -49350,7 +49454,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "startItemId": 6929,
    "title": "Cyclonian"
   },
@@ -49444,7 +49548,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Islander"
   },
   "1719": {
@@ -49971,7 +50075,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 6,
    "title": "Components for the Enchanted Gold Bloodrobe"
   },
   "1798": {
@@ -49988,7 +50092,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Seeking Strahad"
   },
   "1799": {
@@ -50372,7 +50476,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Speak with Ruga"
   },
   "1824": {
@@ -50745,7 +50849,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Therzok"
   },
   "1860": {
@@ -50958,7 +51062,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Speak with Un'thuwa"
   },
   "1884": {
@@ -51353,7 +51457,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Speak with Deino"
   },
   "1944": {
@@ -51750,7 +51854,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Report to Anastasia"
   },
   "1960": {
@@ -52879,7 +52983,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Simple Subterfugin'"
   },
   "2239": {
@@ -54190,7 +54294,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Mission: Possible But Not Probable"
   },
   "2479": {
@@ -55234,7 +55338,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Missing Orders",
    "zoneAreaId": 8
   },
@@ -59640,7 +59744,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 6064,
    "title": "Seeing What Happens",
    "zoneAreaId": 1638
@@ -60288,7 +60392,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Call of Water"
   },
   "2987": {
@@ -60558,7 +60662,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Return to the Hinterlands",
    "zoneAreaId": 47
   },
@@ -60679,7 +60783,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Lines of Communication",
    "zoneAreaId": 1497
   },
@@ -62888,7 +62992,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Jorn Skyseer",
    "zoneAreaId": 17
   },
@@ -64946,7 +65050,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 10622,
    "title": "Horde Presence",
    "zoneAreaId": 17
@@ -65015,6 +65119,34 @@
    },
    "sources": 5,
    "title": "Stealing Knowledge",
+   "zoneAreaId": 16
+  },
+  "3518": {
+   "description": "The first tablet goes to a tauren ... one called Magatha Grimtotem. She is among the elders in Thunder Bluff, and is one of the proponents of the alliance between the tauren and the Forsaken. She, more than anyone among the elders, feels the tauren and their ways can help the Forsaken find a path back to being human.$B$BBring her the Tablet of Beth'Amara. The tablet may be the link she needs in finding a way to help the Forsaken... or so she claims.",
+   "flags": 0,
+   "level": 52,
+   "minLevel": 45,
+   "nextQuestId": 3562,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 382464,
+     "objectId": 10538,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "Bring the Tablet of Beth'Amara to Magatha Grimtotem in Thunder Bluff.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 3,
+    "xpMultiplier": 1.0
+   },
+   "sources": 2,
+   "startItemId": 10538,
+   "title": "Delivery to Magatha Grimtotem",
    "zoneAreaId": 16
   },
   "3519": {
@@ -65497,7 +65629,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 3,
    "startItemId": 10678,
    "title": "Magatha's Payment to Jediga",
    "zoneAreaId": 16
@@ -65525,7 +65657,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 10680,
    "title": "Jes'rimon's Payment to Jediga",
    "zoneAreaId": 16
@@ -65864,7 +65996,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "startItemId": 10834,
    "title": "Azsharite",
    "zoneAreaId": 16
@@ -66002,7 +66134,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Uniting the Shattered Amulet",
    "zoneAreaId": 4
   },
@@ -66732,7 +66864,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Hilary's Necklace",
    "zoneAreaId": 44
   },
@@ -66765,7 +66897,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Un'Goro Soil",
    "zoneAreaId": 1638
   },
@@ -66811,7 +66943,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Assisting Arch Druid Staghelm",
    "zoneAreaId": 1657
   },
@@ -67082,7 +67214,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "startItemId": 11020,
    "title": "Morrowgrain Research",
    "zoneAreaId": 1638
@@ -67272,7 +67404,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 4,
    "title": "Dark Iron Legacy",
    "zoneAreaId": 1584
   },
@@ -67798,7 +67930,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Expedition Salvation",
    "zoneAreaId": 490
   },
@@ -67889,7 +68021,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 11116,
    "title": "Williden's Journal",
    "zoneAreaId": 490
@@ -68672,7 +68804,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 11522,
    "title": "It's Dangerous to Go Alone",
    "zoneAreaId": 490
@@ -68750,7 +68882,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.85
    },
-   "sources": 3,
+   "sources": 4,
    "title": "What Is Going On?",
    "zoneAreaId": 1584
   },
@@ -70133,7 +70265,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Muigin and Larion",
    "zoneAreaId": 490
   },
@@ -70161,7 +70293,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 11316,
    "title": "A Visit to Gregan",
    "zoneAreaId": 490
@@ -70321,7 +70453,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Marvon's Workshop",
    "zoneAreaId": 490
   },
@@ -70806,7 +70938,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Chasing A-Me 01",
    "zoneAreaId": 490
   },
@@ -71006,7 +71138,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.8
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 11446,
    "title": "A Crumpled Up Note",
    "zoneAreaId": 1584
@@ -71418,7 +71550,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "The Fare of Lar'korwi",
    "zoneAreaId": 490
   },
@@ -71446,7 +71578,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "The Scent of Lar'korwi",
    "zoneAreaId": 490
   },
@@ -71482,7 +71614,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 11568,
    "title": "The Bait for Lar'korwi",
    "zoneAreaId": 490
@@ -71785,7 +71917,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "The Mighty U'cha",
    "zoneAreaId": 490
   },
@@ -73287,7 +73419,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Volcanic Activity",
    "zoneAreaId": 490
   },
@@ -73335,7 +73467,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Shizzle's Flyer",
    "zoneAreaId": 490
   },
@@ -73368,7 +73500,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Super Sticky",
    "zoneAreaId": 440
   },
@@ -75308,7 +75440,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Wind Rider",
    "zoneAreaId": 400
   },
@@ -75620,7 +75752,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "The Ancient Egg",
    "zoneAreaId": 47
   },
@@ -75656,7 +75788,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.95
    },
-   "sources": 4,
+   "sources": 5,
    "title": "The Final Tablets",
    "zoneAreaId": 1583
   },
@@ -76085,7 +76217,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Alien Egg",
    "zoneAreaId": 400
   },
@@ -76134,7 +76266,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Pacify the Centaur",
    "zoneAreaId": 400
   },
@@ -76173,7 +76305,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Strange Sources",
    "zoneAreaId": 618
   },
@@ -76224,7 +76356,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.95
    },
-   "sources": 5,
+   "sources": 6,
    "title": "En-Ay-Es-Tee-Why",
    "zoneAreaId": 1583
   },
@@ -76783,7 +76915,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Eitrigg's Wisdom",
    "zoneAreaId": 1637
   },
@@ -76853,7 +76985,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 12647,
    "title": "Shard of a Felhound"
   },
@@ -77420,7 +77552,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "The Wildlife Suffers Too",
    "zoneAreaId": 28
   },
@@ -77491,7 +77623,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 12663,
    "title": "Glyphed Oaken Branch",
    "zoneAreaId": 28
@@ -78521,7 +78653,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "The Lost Tablets of Mosh'aru",
    "zoneAreaId": 139
   },
@@ -78853,7 +78985,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Falling to Corruption",
    "zoneAreaId": 618
   },
@@ -78922,7 +79054,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Toxic Horrors",
    "zoneAreaId": 618
   },
@@ -79210,7 +79342,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "A Call to Arms: The Plaguelands!",
    "zoneAreaId": 28
   },
@@ -79240,7 +79372,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "startItemId": 12807,
    "title": "Scarlet Diversions",
    "zoneAreaId": 28
@@ -79570,7 +79702,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 12842,
    "title": "The Final Piece",
    "zoneAreaId": 618
@@ -79831,7 +79963,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Little Pamela",
    "zoneAreaId": 139
   },
@@ -80105,7 +80237,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "WANTED: Arnak Grimtotem",
    "zoneAreaId": 400
   },
@@ -80315,7 +80447,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "A Strange Historian",
    "zoneAreaId": 139
   },
@@ -81080,7 +81212,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "<NYI> <TXT> The True Summoner",
    "zoneAreaId": 361
   },
@@ -81281,7 +81413,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 2.1
    },
-   "sources": 5,
+   "sources": 6,
    "title": "The Great Ezra Grimm",
    "zoneAreaId": 2017
   },
@@ -81616,7 +81748,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 13188,
    "title": "Target: Writhing Haunt",
    "zoneAreaId": 28
@@ -82902,7 +83034,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 5,
    "title": "Lord Maxwell Tyrosus",
    "zoneAreaId": 139
   },
@@ -83638,7 +83770,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 14523,
    "title": "Hand of Iruxos",
    "zoneAreaId": 405
@@ -84415,7 +84547,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Gordo's Task",
    "zoneAreaId": 85
   },
@@ -84449,7 +84581,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Doom Weed",
    "zoneAreaId": 85
   },
@@ -84553,7 +84685,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Mantles of the Dawn",
    "zoneAreaId": 28
   },
@@ -85159,7 +85291,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.95
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 13761,
    "title": "Leonid Barthalomew",
    "zoneAreaId": 46
@@ -86102,7 +86234,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "In Favor of the Light"
   },
   "5627": {
@@ -87691,7 +87823,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 14544,
    "title": "Hidden Enemies",
    "zoneAreaId": 1637
@@ -87899,7 +88031,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 14542,
    "title": "Hemet Nesingwary",
    "zoneAreaId": 400
@@ -88069,7 +88201,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Araj's Scarab",
    "zoneAreaId": 28
   },
@@ -88331,7 +88463,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Of Lost Honor",
    "zoneAreaId": 139
   },
@@ -88839,7 +88971,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Salve via Skinning",
    "zoneAreaId": 361
   },
@@ -88903,7 +89035,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Coldtooth Supplies",
    "zoneAreaId": 2597
   },
@@ -88939,7 +89071,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "startItemId": 15042,
    "title": "A Plague Upon Thee",
    "zoneAreaId": 85
@@ -89012,7 +89144,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 15044,
    "title": "A Plague Upon Thee",
    "zoneAreaId": 28
@@ -89455,7 +89587,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 15208,
    "title": "Body and Heart"
   },
@@ -89546,7 +89678,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Unfinished Business",
    "zoneAreaId": 28
   },
@@ -89721,7 +89853,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Unfinished Business",
    "zoneAreaId": 28
   },
@@ -89862,7 +89994,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 15788,
    "title": "The Everlook Report",
    "zoneAreaId": 618
@@ -90824,7 +90956,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Lessons Anew"
   },
   "6122": {
@@ -92216,7 +92348,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Bloodfury Bloodline",
    "zoneAreaId": 406
   },
@@ -92622,7 +92754,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 16282,
    "title": "Ride to Thunder Bluff",
    "zoneAreaId": 17
@@ -94231,7 +94363,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 4,
    "title": "The Champion of the Horde",
    "zoneAreaId": 1637
   },
@@ -94570,7 +94702,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Trouble in Winterspring!",
    "zoneAreaId": 618
   },
@@ -94683,7 +94815,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 5,
    "title": "Nat Pagle, Angler Extreme"
   },
   "6608": {
@@ -94699,7 +94831,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "You Too Good."
   },
   "6609": {
@@ -94940,7 +95072,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Alliance Trauma"
   },
   "6626": {
@@ -95236,7 +95368,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Hunter's Path",
    "zoneAreaId": 1537
   },
@@ -95508,6 +95640,73 @@
    "sources": 3,
    "title": "Uncovering Past Secrets",
    "zoneAreaId": 493
+  },
+  "6862": {
+   "description": "I'm as anxious as you are to try out my portable shredder unit, $r, but before I can make the kit, I'm going to need materials - lots of materials!$B$BTo be exact, I'm going to need a mountain of thorium, mithril, and iron. I will also need one steamsaw per unit. You'll have to get those at the lumber mill.$B$BWhen I was nosing around in here (before my capture) I noticed a pile of steamsaws at the Frostwolf lumber camp.",
+   "flags": 72,
+   "level": 60,
+   "minLevel": 51,
+   "objectives": [
+    {
+     "amount": 30,
+     "id": 383440,
+     "objectId": 12359,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 50,
+     "id": 383441,
+     "objectId": 3860,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 75,
+     "id": 383442,
+     "objectId": 3575,
+     "storageIndex": 2,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 1,
+     "id": 383443,
+     "objectId": 17411,
+     "storageIndex": 3,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "Master Engineer Zinfizzlex wants you to bring him the following:$B$B*30 Thorium Bars.$B$B*50 Mithril Bars.$B$B*75 Iron bars.$B$B*1 Steamsaw.\r\n",
+   "questInfoId": 41,
+   "questType": 2,
+   "raceMask": "55155555b1354c4d",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 17410
+     }
+    ],
+    "reputation": [
+     {
+      "factionId": 730,
+      "tier": 2
+     },
+     {
+      "factionId": 47,
+      "tier": 1
+     }
+    ],
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "Zinfizzlex's Portable Shredder Unit",
+   "zoneAreaId": 2597
   },
   "6881": {
    "flags": 72,
@@ -95970,7 +96169,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Irondeep Supplies",
    "zoneAreaId": 2597
   },
@@ -96751,7 +96950,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.95
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Shadowshard Fragments",
    "zoneAreaId": 2100
   },
@@ -96885,7 +97084,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "The Graveyards of Alterac",
    "zoneAreaId": 2597
   },
@@ -97056,7 +97255,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Speak with our Quartermaster",
    "zoneAreaId": 2597
   },
@@ -97565,7 +97764,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Earned Reverence",
    "zoneAreaId": 2597
   },
@@ -98223,7 +98422,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Soothing Turtle Bisque"
   },
   "7341": {
@@ -98833,7 +99032,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 2.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Libram of Focus",
    "zoneAreaId": 2557
   },
@@ -98896,7 +99095,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 2.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Libram of Protection",
    "zoneAreaId": 2557
   },
@@ -99919,7 +100118,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 18601,
    "title": "Suppression"
   },
@@ -101087,7 +101286,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Imperial Plate Bracer"
   },
   "7656": {
@@ -102258,7 +102457,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Vanquish the Invaders!",
    "zoneAreaId": 3277
   },
@@ -103643,7 +103842,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Arena Grandmaster"
   },
   "7839": {
@@ -104102,7 +104301,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "WANTED: Vile Priestess Hexx and Her Minions",
    "zoneAreaId": 47
   },
@@ -105532,7 +105731,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "startItemId": 19338,
    "title": "The Darkmoon Faire",
    "zoneAreaId": 1637
@@ -106782,7 +106981,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Paragons of Power: The Madcap's Mantle",
    "zoneAreaId": 19
   },
@@ -106828,7 +107027,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Paragons of Power: The Madcap's Tunic",
    "zoneAreaId": 19
   },
@@ -107330,7 +107529,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "The Battle for Arathi Basin!",
    "zoneAreaId": 3358
   },
@@ -107398,7 +107597,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Take Five Bases",
    "zoneAreaId": 3358
   },
@@ -108184,7 +108383,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "The Hand of Rastakhan",
    "zoneAreaId": 440
   },
@@ -108536,7 +108735,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.95
    },
-   "sources": 4,
+   "sources": 5,
    "title": "The Green Drake"
   },
   "8233": {
@@ -108627,7 +108826,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Encoded Fragments"
   },
   "8236": {
@@ -108898,7 +109097,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.95
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Destroy Morphaz"
   },
   "8254": {
@@ -108971,7 +109170,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Ichor of Undeath"
   },
   "8257": {
@@ -109711,7 +109910,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Securing the Supply Lines",
    "zoneAreaId": 1377
   },
@@ -110677,7 +110876,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "startItemId": 20464,
    "title": "The Calling",
    "zoneAreaId": 1377
@@ -113498,7 +113697,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Battle of Warsong Gulch",
    "zoneAreaId": 3277
   },
@@ -113618,7 +113817,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Conquering Arathi Basin",
    "zoneAreaId": 3358
   },
@@ -114060,7 +114259,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Winterfall Activity",
    "zoneAreaId": 1769
   },
@@ -114222,7 +114421,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "startItemId": 20741,
    "title": "Deadwood Ritual Totem",
    "zoneAreaId": 361
@@ -114273,7 +114472,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "startItemId": 20742,
    "title": "Winterfall Ritual Totem",
    "zoneAreaId": 618
@@ -114654,7 +114853,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Alliance Needs Medium Leather!"
   },
   "8515": {
@@ -115123,7 +115322,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "The Captain's Chest",
    "zoneAreaId": 33
   },
@@ -115364,7 +115563,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Horde Needs Heavy Leather!"
   },
   "8590": {
@@ -115710,7 +115909,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Morndeep the Elder"
   },
   "8635": {
@@ -115927,7 +116126,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Hammershout the Elder"
   },
   "8647": {
@@ -116113,7 +116312,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 4,
    "title": "Graveborn the Elder"
   },
   "8653": {
@@ -117218,7 +117417,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "A Carefully Wrapped Present"
   },
   "8746": {
@@ -117374,7 +117573,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "A Gently Shaken Gift"
   },
   "8768": {
@@ -117740,8 +117939,75 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Winter's Presents"
+  },
+  "8856": {
+   "description": "With the arrival of fresh recruits to Cenarion Hold comes the problem of keeping them alive in the desert.  Dehydration as well as numerous poisonous creatures present a serious threat to inexperienced volunteers.  Gather the supplies necessary for a desert survival kit and bring them to Calandrath in Cenarion Hold.",
+   "flags": 256,
+   "level": 0,
+   "minLevel": 0,
+   "objectives": [
+    {
+     "amount": 4,
+     "id": 384661,
+     "objectId": 7079,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 4,
+     "id": 384662,
+     "objectId": 19440,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 4,
+     "id": 384663,
+     "objectId": 20452,
+     "storageIndex": 2,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 1,
+     "id": 384664,
+     "objectId": 20807,
+     "storageIndex": 3,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "Bring 4 Globes of Water, 4 Powerful Anti-Venom and 4 Baked Salmon to Calandrath at the inn in Cenarion Hold in Silithus.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 20800
+     },
+     {
+      "count": 1,
+      "itemId": 20805
+     }
+    ],
+    "reputation": [
+     {
+      "factionId": 609,
+      "tier": 3
+     }
+    ],
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 20807,
+   "title": "Desert Survival Kits",
+   "zoneAreaId": 1377
   },
   "8857": {
    "description": "I'm looking for battle hardened adventurers willing and able to get a fresh husk sample from the fallen Colossus of Ashi to Oglethorpe in Booty Bay. No, no, I wouldn't want you to go anywhere near that thing's corpse. Just take one of my samples and make it snappy. These things are no good to him rotten!",
@@ -119389,7 +119655,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "The Ectoplasmic Distiller",
    "zoneAreaId": 440
   },
@@ -120191,7 +120457,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 2.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Just Compensation",
    "zoneAreaId": 1637
   },
@@ -120446,7 +120712,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Anthion's Strange Request",
    "zoneAreaId": 139
   },
@@ -121419,7 +121685,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 2.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 22051,
    "title": "The Left Piece of Lord Valthalak's Amulet",
    "zoneAreaId": 2017
@@ -121495,7 +121761,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "startItemId": 21984,
    "title": "I See Alcaz Island In Your Future...",
    "zoneAreaId": 2079
@@ -121853,7 +122119,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 2.0
    },
-   "sources": 1,
+   "sources": 3,
    "startItemId": 22050,
    "title": "The Right Piece of Lord Valthalak's Amulet",
    "zoneAreaId": 2557
@@ -121965,7 +122231,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 2.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 22052,
    "title": "The Right Piece of Lord Valthalak's Amulet",
    "zoneAreaId": 2057
@@ -122110,7 +122376,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Back to the Beginning",
    "zoneAreaId": 1637
   },
@@ -122867,7 +123133,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 2.0
    },
-   "sources": 4,
+   "sources": 5,
    "startItemId": 21986,
    "title": "The Challenge",
    "zoneAreaId": 1584
@@ -124126,6 +124392,108 @@
    "sources": 3,
    "startItemId": 22595,
    "title": "Light's Hope Chapel"
+  },
+  "9184": {
+   "description": "The bearer of this writ is entitled to payment in the form of an insignia of their choice upon completion of the contracted work order.$B$BWork Order LW-971:$B$B10 Wicked Leather Headbands.$B$BAll filled orders should be delivered to Packmaster Stonebruiser at Light's Hope Chapel in the Eastern Plaguelands.$B$BContract is null and void if tampered with or damaged.$B$B-Dispatch Commander Metz, The Argent Dawn",
+   "flags": 64,
+   "level": 60,
+   "minLevel": 55,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 384001,
+     "objectId": 22605,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 10,
+     "id": 384002,
+     "objectId": 15086,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "Deliver 10 Wicked Leather Headbands and the Craftsman's Writ - Wicked Leather Headband - to Packmaster Stonebruiser at Light's Hope Chapel in the Eastern Plaguelands.\r\n",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 22524
+     },
+     {
+      "count": 1,
+      "itemId": 22523
+     }
+    ],
+    "reputation": [
+     {
+      "factionId": 529,
+      "tier": 3
+     }
+    ],
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 22605,
+   "title": "Craftsman's Writ - Wicked Leather Headband",
+   "zoneAreaId": 139
+  },
+  "9191": {
+   "description": "The bearer of this writ is entitled to payment in the form of an insignia of their choice upon completion of the contracted work order.$B$BWork Order TR-9999:$B$B8 Runecloth Bags.$B$BAll filled orders should be delivered to Packmaster Stonebruiser at Light's Hope Chapel in the Eastern Plaguelands.$B$BContract is null and void if tampered with or damaged.$B$B-Dispatch Commander Metz, The Argent Dawn",
+   "flags": 64,
+   "level": 60,
+   "minLevel": 55,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 384715,
+     "objectId": 22611,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 8,
+     "id": 384716,
+     "objectId": 14046,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "Deliver 8 Runecloth Bags and the Craftsman's Writ - Runecloth Bag - to Packmaster Stonebruiser at Light's Hope Chapel in the Eastern Plaguelands.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 22524
+     },
+     {
+      "count": 1,
+      "itemId": 22523
+     }
+    ],
+    "reputation": [
+     {
+      "factionId": 529,
+      "tier": 3
+     }
+    ],
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "startItemId": 22611,
+   "title": "Craftsman's Writ - Runecloth Bag",
+   "zoneAreaId": 139
   },
   "9233": {
    "description": "Wilhelm,$B$BIf you are reading this, I have perished - finally. I want you to know that my dying thoughts revolved around you and your ineptitude when it comes to tradeskills. Unfortunately, the bearer of this handbook is in even worse shape than you in regards to crafting.$B$BAbout the book: These are the rest of my recipes. Make the bearer of this book whatever they request. I'm sure you will charge a hefty fee for your services because you are, after all, a bastard.$B$BIn Disdain,$B$BOmarion",
@@ -125479,7 +125847,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Festival of Fire"
   },
   "9388": {
@@ -129392,7 +129760,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Duskwood Mission III: Defeat Dragonkin",
    "zoneAreaId": 10
   },
@@ -129596,7 +129964,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Duskwood Mission X: Nightmare Moss",
    "zoneAreaId": 10
   },
@@ -129698,7 +130066,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 2.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Duskwood Mission XIII: Defeat Ylanthrius",
    "zoneAreaId": 10
   },
@@ -129919,7 +130287,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Mysterious Merchant"
   },
   "81765": {
@@ -133083,7 +133451,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Legacy of Valor"
   },
   "84135": {
@@ -133132,7 +133500,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Frosty Favors",
    "zoneAreaId": 2317
   },
@@ -133780,7 +134148,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "An Earnest Proposition",
    "zoneAreaId": 1637
   },
@@ -133829,7 +134197,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "An Earnest Proposition",
    "zoneAreaId": 1637
   },
@@ -133886,7 +134254,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "An Earnest Proposition",
    "zoneAreaId": 1637
   },
@@ -136244,7 +136612,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Saving the Best for Last",
    "zoneAreaId": 1637
   },
@@ -136645,7 +137013,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 2.1
    },
-   "sources": 2,
+   "sources": 3,
    "title": "A Wee Bit O' Necromancy"
   },
   "84332": {
@@ -136699,7 +137067,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 227911,
    "title": "End of the Dark Horde",
    "zoneAreaId": 1519
@@ -138857,7 +139225,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Spark of Freedom",
    "zoneAreaId": 11
   },
@@ -138884,7 +139252,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Uncanny Crystal",
    "zoneAreaId": 490
   },
@@ -139223,7 +139591,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Making Contact",
    "zoneAreaId": 16
   },
@@ -139606,6 +139974,29 @@
    "sources": 2,
    "title": "Winter Frontier Fishery",
    "zoneAreaId": 16
+  },
+  "89340": {
+   "description": "To the Esteemed Head Chef of New Avalon: Carrie Hearthfire,\r\n\r\nI trust this letter finds you in good spirits! Your departure from Hearthglen has left a hole in our hearts, and in our stomachs. Not a day passes by without a complaint of the morning gruel, yearning for the next delightful meal.\r\n\r\nTo that end we are planning a banquet; one which we intend to serve only the finest dishes in Lordaeron: yours.\r\n\r\nAn escorted caravan will arrive in a fortnight. You and your meals ought best be prepared.",
+   "flags": 36700160,
+   "itemDrops": [
+    {
+     "count": 1,
+     "itemId": 239092
+    }
+   ],
+   "level": 60,
+   "minLevel": 60,
+   "objectivesText": "Finish the delivery.",
+   "questInfoId": 1,
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "Preposterously Prosed Postage",
+   "zoneAreaId": 16335
   },
   "89470": {
    "description": "<With Saria's true intentions revealed, and a bag of powerful artifacts in hand, perhaps now would be a good time give Commander Truesong her report.>",
@@ -140237,7 +140628,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Home on the Range",
    "zoneAreaId": 16
   },
@@ -140926,7 +141317,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Meet the Elders",
    "zoneAreaId": 616
   },
@@ -141862,7 +142253,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Flags of Our Forebears",
    "zoneAreaId": 616
   },
@@ -142062,6 +142453,44 @@
    "title": "Spear of the Skylord",
    "zoneAreaId": 616
   },
+  "91901": {
+   "flags": 3145984,
+   "flagsEx": 1,
+   "level": 60,
+   "minLevel": 1,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 463653,
+     "objectId": 248767,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "questType": 0,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "reputation": [
+     {
+      "factionId": 2586,
+      "tier": 0
+     },
+     {
+      "factionId": 2587,
+      "tier": 0
+     }
+    ],
+    "spellId": 1334675,
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "A Sealed Crate",
+   "treasurePickerIds": [
+    4520
+   ]
+  },
   "91920": {
    "description": "I wouldn't dare to question the effectiveness of Apothecary Renferrel's formulae, however I would be lying if I said that the potion made any noticeable difference.\r\n\r\nAlong the shore of Lake Lordamere are a swarm of murlocs, and of note, murlocs have eyes. I suspect the apothecary's willingness to try new things is suppressed by his recent obsession with hearts. Bring him a few.\r\n\r\nIf my choice is to inevitably die a second death or have Renferrel kill me for questioning his methods, I choose the latter.",
    "flags": 8,
@@ -142208,7 +142637,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Premiere Parts",
    "zoneAreaId": 616
   },
@@ -142245,7 +142674,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "startItemId": 250725,
    "timeLimitSeconds": 7200,
    "title": "Crate Expectations",
@@ -142829,7 +143258,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "startItemId": 274795,
    "title": "Praise",
    "zoneAreaId": 616
@@ -143057,7 +143486,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Taking to New Heights",
    "zoneAreaId": 616
   },
@@ -143128,7 +143557,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Stolen Life",
    "zoneAreaId": 616
   },
@@ -143207,7 +143636,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Drum Up Trouble",
    "zoneAreaId": 616
   },
@@ -143335,7 +143764,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Beneath Nordrassil",
    "zoneAreaId": 16
   },
@@ -144030,7 +144459,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Infestation Investigation",
    "zoneAreaId": 16593
   },
@@ -145170,7 +145599,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Twisted Tools",
    "zoneAreaId": 616
   },
@@ -145460,7 +145889,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 253152,
    "title": "To Valanaar",
    "zoneAreaId": 16593
@@ -145538,7 +145967,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 5,
    "startItemId": 274411,
    "title": "Final Death",
    "zoneAreaId": 616
@@ -146547,7 +146976,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "WANTED: Bruuz",
    "zoneAreaId": 17
   },
@@ -147013,7 +147442,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 254552,
    "title": "Detonation at a Distance",
    "zoneAreaId": 40
@@ -147203,7 +147632,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Mysterious Mysticism",
    "zoneAreaId": 405
   },
@@ -148682,7 +149111,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "startItemId": 248975,
    "title": "The Dying Ancients",
    "zoneAreaId": 616
@@ -150735,7 +151164,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Blackthorne Blackout",
    "zoneAreaId": 616
   },
@@ -150923,7 +151352,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Phantasmal Problems",
    "zoneAreaId": 16651
   },
@@ -152122,7 +152551,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Blood for Blood",
    "zoneAreaId": 16593
   },
@@ -152274,7 +152703,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "The Pact",
    "zoneAreaId": 616
   },
@@ -155080,7 +155509,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Craftsman's Writ: Herbalist's Gloves",
    "treasurePickerIds": [
     4817
@@ -160280,7 +160709,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Craftsman's Writ: Truesilver Transformer",
    "treasurePickerIds": [
     4819
@@ -161482,7 +161911,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Ravasaur Provisions",
    "zoneAreaId": 490
   },
@@ -161670,7 +162099,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "A Lesson in Divinity"
   },
   "94436": {
@@ -161689,7 +162118,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "A Lesson in Divinity"
   },
   "94438": {
@@ -161742,7 +162171,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "A Lesson in Divinity"
   },
   "94441": {
@@ -161771,7 +162200,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "A Lesson in Divinity"
   },
   "94449": {
@@ -163029,7 +163458,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Coyote Huntin'",
    "zoneAreaId": 16591
   },
@@ -164574,7 +165003,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "startItemId": 257685,
    "title": "Buying Friendship: Gelkis",
    "zoneAreaId": 405
@@ -166067,7 +166496,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Key Ingredients",
    "zoneAreaId": 16842
   },
@@ -166548,7 +166977,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Blight No More",
    "zoneAreaId": 616
   },
@@ -166688,7 +167117,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.75
    },
-   "sources": 3,
+   "sources": 4,
    "title": "A Moon-Kissed Blade"
   },
   "95041": {
@@ -169713,7 +170142,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "A Prolific Source",
    "zoneAreaId": 616
   },
@@ -169834,7 +170263,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "The Purple Ones",
    "zoneAreaId": 16591
   },
@@ -170382,7 +170811,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Vrang's Game",
    "zoneAreaId": 17
   },
@@ -170415,7 +170844,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Unwelcome Guests",
    "zoneAreaId": 17
   },
@@ -170994,7 +171423,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Trouble in the Valley",
    "zoneAreaId": 17
   },
@@ -171165,7 +171594,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 2.2
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Dragonmaw Rumors",
    "zoneAreaId": 16732
   },
@@ -172657,7 +173086,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "The Offering Stone",
    "zoneAreaId": 130
   },
@@ -173394,7 +173823,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Watching the Roads",
    "zoneAreaId": 130
   },
@@ -174039,7 +174468,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "As the Crow Flies",
    "zoneAreaId": 616
   },
@@ -175060,7 +175489,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 6,
    "title": "In Demand - Titan Relics",
    "zoneAreaId": 35
   },
@@ -175722,7 +176151,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Khan Hratha",
    "zoneAreaId": 405
   },
@@ -176215,7 +176644,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 274162,
    "title": "Power Wash",
    "zoneAreaId": 616
@@ -176307,7 +176736,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "startItemId": 273845,
    "title": "The Dying God",
    "zoneAreaId": 616
@@ -176514,7 +176943,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 2.2
    },
-   "sources": 5,
+   "sources": 6,
    "startItemId": 274077,
    "title": "More Valuable Than Gold",
    "zoneAreaId": 16620
@@ -176536,7 +176965,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Legacy Reward: Replica Ironforge Air Rifle",
    "zoneAreaId": 17
   },
@@ -177376,7 +177805,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Aeonas's Secret Refuge"
   },
   "96476": {
@@ -177504,7 +177933,7 @@
     "xpDifficulty": 2,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "startItemId": 274795,
    "title": "Battle Recall",
    "zoneAreaId": 616
@@ -177633,7 +178062,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 4,
+   "sources": 5,
    "title": "CLUCK! CLUCK!"
   },
   "96603": {
@@ -179048,7 +179477,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "A Heavy Responsibility",
    "zoneAreaId": 4
   },
@@ -179242,7 +179671,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "For Honor",
    "zoneAreaId": 14
   },
@@ -179347,6 +179776,53 @@
    },
    "sources": 2,
    "title": "A Pain in the Neck",
+   "zoneAreaId": 14
+  },
+  "96874": {
+   "description": "Have you seen the huge beasts of Thunder Ridge? I keep thinking the spines on their backs would be perfect for crafting the head of a mighty axe. Saru laughed when I told him... but what does he know!?\r\n\r\nAs part of your smithing lessons, you can help me out! Bring me some of those spines, along with grinding stones to sharpen them.",
+   "flags": 8,
+   "level": 10,
+   "minLevel": 6,
+   "objectives": [
+    {
+     "amount": 5,
+     "id": 474495,
+     "objectId": 275719,
+     "storageIndex": 0,
+     "type": "item",
+     "typeId": 1
+    },
+    {
+     "amount": 5,
+     "id": 474496,
+     "objectId": 3470,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "Ug'thok in Orgrimmar wants you to collect 5 Weathered Spines from beasts in Thunder Ridge, along with 5 Rough Grinding Stones.",
+   "questType": 2,
+   "raceMask": "aa2aaaaa4e0ab3b2",
+   "rewards": {
+    "items": [
+     {
+      "count": 1,
+      "itemId": 277673
+     }
+    ],
+    "money": 175,
+    "reputation": [
+     {
+      "factionId": 76,
+      "tier": 4
+     }
+    ],
+    "xpDifficulty": 5,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "This Is Spinal Axe",
    "zoneAreaId": 14
   },
   "96875": {
@@ -179825,7 +180301,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Field of Honor: Week 6",
    "zoneAreaId": 16606
   },
@@ -179903,6 +180379,43 @@
    "title": "Field of Honor: Week 8",
    "zoneAreaId": 1741
   },
+  "96920": {
+   "description": "There's a saying I've heard... quantity over quality? Yeah, that must be it, let's see that!",
+   "flags": 36700160,
+   "level": 60,
+   "minLevel": 60,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 475018,
+     "objectId": 229478,
+     "storageIndex": 0,
+     "text": "Kill 200 players in Alterac Valley",
+     "type": "criteriaTree",
+     "typeId": 14
+    }
+   ],
+   "objectivesText": "Kill 200 players in Alterac Valley.",
+   "questType": 2,
+   "raceMask": "ffffffffffffffff",
+   "rewards": {
+    "currencies": [
+     {
+      "amount": 300,
+      "currencyId": 1792
+     },
+     {
+      "amount": 100000,
+      "currencyId": 3468
+     }
+    ],
+    "xpDifficulty": 0,
+    "xpMultiplier": 1.0
+   },
+   "sources": 4,
+   "title": "Field of Honor: Week 9",
+   "zoneAreaId": 2597
+  },
   "96930": {
    "description": "We need powerful magic indeed to counter the strength that Ve'han Talongrasp now commands. The staff Velician snatched might just be the key.\r\n\r\nMy powers as a druid are not what they once were. We will need aid from the divine denizens of the mountain in order to stop this evil.\r\n\r\nReturn to the crow you met up the mountain. She is wise but the spirits of the wilds are ever-capricious, even in the face of dire threats. She may be challenging, but we will need her help.",
    "flags": 36700168,
@@ -179977,7 +180490,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Bone Sweet Bone",
    "zoneAreaId": 616
   },
@@ -180031,7 +180544,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "A Clever Creature",
    "zoneAreaId": 616
   },
@@ -180081,7 +180594,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Violent Venison",
    "zoneAreaId": 616
   },
@@ -180219,7 +180732,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Yashiro's Windwalk",
    "zoneAreaId": 616
   },
@@ -180301,7 +180814,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 2.375
    },
-   "sources": 4,
+   "sources": 5,
    "title": "The Grave Knight",
    "zoneAreaId": 16544
   },
@@ -180375,7 +180888,7 @@
     "xpDifficulty": 7,
     "xpMultiplier": 2.375
    },
-   "sources": 4,
+   "sources": 5,
    "title": "Source of Power",
    "zoneAreaId": 16544
   },
@@ -182086,7 +182599,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "startItemId": 18752,
    "title": "Exorcising Terrordale"
   },
@@ -183599,7 +184112,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "Unsullied Owl Statuette",
    "zoneAreaId": 16871
   },
@@ -184760,7 +185273,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 2.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "An Earnest Proposition",
    "zoneAreaId": 1637
   },
@@ -185553,6 +186066,39 @@
    "sources": 3,
    "title": "Hides for the Forsaken",
    "zoneAreaId": 85
+  },
+  "97583": {
+   "categoryId": 284,
+   "description": "<The little slime seems delighted and is attempting to mirror your motions as you dance. It begins to look weary though.\r\n\r\nThe little slime hovers over a bit of sludge and absorbs it, looking slightly rejuvenated.\r\n\r\nIt seems all of this dancing has tuckered it out. Perhaps someone in the Undercity canals sells more of this nutritious sludge?>",
+   "flags": 2097408,
+   "level": 1,
+   "minLevel": 1,
+   "objectives": [
+    {
+     "amount": 1,
+     "id": 476138,
+     "objectId": 278265,
+     "storageIndex": 1,
+     "type": "item",
+     "typeId": 1
+    }
+   ],
+   "objectivesText": "Purchase Nutritious Slime Sludge and return to your befriended excitable slime. If it seems tired, try dancing with it again to catch its attention.",
+   "questType": 2,
+   "raceMask": "aa2aaaaa4e0ab3b2",
+   "rewards": {
+    "choices": [
+     {
+      "count": 1,
+      "itemId": 275682
+     }
+    ],
+    "spellId": 1320162,
+    "xpDifficulty": 1,
+    "xpMultiplier": 1.0
+   },
+   "sources": 1,
+   "title": "WRIGGLE."
   },
   "97617": {
    "description": "Hullo there, you look like the helpful sort.\r\n\r\nThe name's Dorgaron, and I'm with the Explorers' League. We've not had the best of luck with diggin' in the Badlands, but I know darn well there's artifacts to find and collect!\r\n\r\nBefore I can convince the boss to let us send another crew out here, I need to prove that the dig sites are safe AND haven't been picked clean.\r\n\r\nIf you find yourself down south, gather a few reasonably intact artifacts and some leftover equipment that hasn't been smashed yet.",
@@ -188163,7 +188709,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Thundering Hearts",
    "zoneAreaId": 1497
   },
@@ -188736,7 +189282,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Stop the Screeching",
    "zoneAreaId": 400
   },
@@ -188895,7 +189441,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "startItemId": 279394,
    "title": "Scout Support",
    "zoneAreaId": 267
@@ -188998,7 +189544,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Bleeding Edge",
    "zoneAreaId": 139
   },
@@ -189344,7 +189890,7 @@
     "xpDifficulty": 6,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Witch Doctor Ti'ik",
    "zoneAreaId": 47
   },
@@ -190026,7 +190572,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "timeLimitSeconds": 240,
    "title": "A Void Path",
    "zoneAreaId": 16169
@@ -191719,7 +192265,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "The Longwalkers",
    "zoneAreaId": 215
   },
@@ -191903,7 +192449,7 @@
     "xpDifficulty": 1,
     "xpMultiplier": 1.0
    },
-   "sources": 3,
+   "sources": 4,
    "title": "Talk of the Town",
    "zoneAreaId": 33
   },
@@ -192353,7 +192899,7 @@
     "xpDifficulty": 3,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "Blessings of the Great Cat Spirit"
   },
   "98738": {
@@ -195168,7 +195714,7 @@
     "xpDifficulty": 4,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "Patience",
    "zoneAreaId": 85
   },
@@ -195283,7 +195829,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 5,
+   "sources": 6,
    "title": "A Winter Veil Gift"
   },
   "99152": {
@@ -195346,7 +195892,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 2,
+   "sources": 3,
    "title": "The One That Got Away",
    "zoneAreaId": 85
   },
@@ -196014,7 +196560,7 @@
     "xpDifficulty": 0,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 4,
    "title": "Swift as the Wind",
    "zoneAreaId": 12
   },
@@ -196811,7 +197357,7 @@
     "xpDifficulty": 5,
     "xpMultiplier": 1.0
    },
-   "sources": 1,
+   "sources": 2,
    "title": "A Heart of Crystal",
    "zoneAreaId": 16651
   },
