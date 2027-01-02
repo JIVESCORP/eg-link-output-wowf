@@ -36,6 +36,10 @@
    "sources": 1,
    "times": 1
   },
+  "2278": {
+   "sources": 1,
+   "times": 1
+  },
   "2992": {
    "positions": [
     {
@@ -73,6 +77,20 @@
      "uiMap": 1427,
      "worldX": -6494.1,
      "worldY": -982.1
+    }
+   ],
+   "sources": 1,
+   "times": 1
+  },
+  "3441": {
+   "positions": [
+    {
+     "instance": 0,
+     "mapX": 0.3923,
+     "mapY": 0.3916,
+     "uiMap": 1427,
+     "worldX": -6682.6,
+     "worldY": -1198.2
     }
    ],
    "sources": 1,
@@ -176,6 +194,12 @@
   }
  },
  "gossip": {
+  "3441": {
+   "npc:352|option:96455": {
+    "before": 1,
+    "sources": 1
+   }
+  },
   "6981": {
    "npc:3442|option:96379": {
     "soon": 1,
@@ -194,13 +218,13 @@
   "clientBuild": "1.60.1.71619",
   "collectedOn": {
    "first": "2026-12-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "dataset": "objectives",
   "license": "CC BY 4.0",
   "product": "wowf",
   "schemaVersion": 1,
-  "sources": 7
+  "sources": 9
  },
  "quests": {
   "6": {
@@ -1387,6 +1411,24 @@
     "type": "item"
    }
   },
+  "38": {
+   "4": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.562,
+      "mapY": 0.347,
+      "uiMap": 1436,
+      "worldX": -10209.8,
+      "worldY": 1049.7
+     }
+    ],
+    "required": 3,
+    "sources": 1,
+    "type": "item"
+   }
+  },
   "47": {
    "1": {
     "gains": 20,
@@ -1991,6 +2033,40 @@
     "type": "item"
    }
   },
+  "151": {
+   "1": {
+    "gains": 3,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.5614,
+      "mapY": 0.3433,
+      "uiMap": 1436,
+      "worldX": -10201,
+      "worldY": 1051.8
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5571,
+      "mapY": 0.3108,
+      "uiMap": 1436,
+      "worldX": -10125.3,
+      "worldY": 1066.8
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5572,
+      "mapY": 0.3086,
+      "uiMap": 1436,
+      "worldX": -10120.1,
+      "worldY": 1066.5
+     }
+    ],
+    "required": 8,
+    "sources": 1,
+    "type": "item"
+   }
+  },
   "156": {
    "1": {
     "gains": 8,
@@ -2177,6 +2253,24 @@
     "required": 6,
     "sources": 1,
     "type": "monster"
+   }
+  },
+  "176": {
+   "1": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.264,
+      "mapY": 0.8881,
+      "uiMap": 1429,
+      "worldX": -9995.3,
+      "worldY": 619.3
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
    }
   },
   "179": {
@@ -7033,7 +7127,7 @@
   },
   "709": {
    "1": {
-    "gains": 1,
+    "gains": 2,
     "positions": [
      {
       "instance": 0,
@@ -7042,10 +7136,18 @@
       "uiMap": 1418,
       "worldX": -6197.2,
       "worldY": -3055.4
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3945,
+      "mapY": 0.1845,
+      "uiMap": 1418,
+      "worldX": -6195.6,
+      "worldY": -3060.4
      }
     ],
     "required": 1,
-    "sources": 1,
+    "sources": 2,
     "type": "item"
    }
   },
@@ -7383,7 +7485,7 @@
   },
   "843": {
    "1": {
-    "gains": 15,
+    "gains": 30,
     "positions": [
      {
       "instance": 1,
@@ -7435,11 +7537,35 @@
      },
      {
       "instance": 1,
+      "mapX": 0.4727,
+      "mapY": 0.853,
+      "uiMap": 1413,
+      "worldX": -4150.4,
+      "worldY": -2167.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4722,
+      "mapY": 0.8528,
+      "uiMap": 1413,
+      "worldX": -4149,
+      "worldY": -2162.1
+     },
+     {
+      "instance": 1,
       "mapX": 0.4768,
       "mapY": 0.8526,
       "uiMap": 1413,
       "worldX": -4147.8,
       "worldY": -2208.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4754,
+      "mapY": 0.8522,
+      "uiMap": 1413,
+      "worldX": -4144.9,
+      "worldY": -2194.1
      },
      {
       "instance": 1,
@@ -7451,11 +7577,67 @@
      },
      {
       "instance": 1,
-      "mapX": 0.4757,
-      "mapY": 0.8507,
+      "mapX": 0.4742,
+      "mapY": 0.8516,
       "uiMap": 1413,
-      "worldX": -4134.8,
-      "worldY": -2197.3
+      "worldX": -4141.2,
+      "worldY": -2182.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4754,
+      "mapY": 0.8513,
+      "uiMap": 1413,
+      "worldX": -4139,
+      "worldY": -2194.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4771,
+      "mapY": 0.851,
+      "uiMap": 1413,
+      "worldX": -4136.8,
+      "worldY": -2211.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4728,
+      "mapY": 0.8508,
+      "uiMap": 1413,
+      "worldX": -4135.5,
+      "worldY": -2167.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4708,
+      "mapY": 0.8505,
+      "uiMap": 1413,
+      "worldX": -4133.8,
+      "worldY": -2147.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4751,
+      "mapY": 0.8497,
+      "uiMap": 1413,
+      "worldX": -4128.3,
+      "worldY": -2191.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4737,
+      "mapY": 0.8482,
+      "uiMap": 1413,
+      "worldX": -4118.4,
+      "worldY": -2177.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.476,
+      "mapY": 0.8478,
+      "uiMap": 1413,
+      "worldX": -4115.3,
+      "worldY": -2200.5
      },
      {
       "instance": 1,
@@ -7467,11 +7649,11 @@
      }
     ],
     "required": 15,
-    "sources": 1,
+    "sources": 2,
     "type": "monster"
    },
    "2": {
-    "gains": 5,
+    "gains": 10,
     "positions": [
      {
       "instance": 1,
@@ -7491,11 +7673,27 @@
      },
      {
       "instance": 1,
-      "mapX": 0.4757,
+      "mapX": 0.4738,
+      "mapY": 0.852,
+      "uiMap": 1413,
+      "worldX": -4143.9,
+      "worldY": -2178.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4753,
       "mapY": 0.8516,
       "uiMap": 1413,
-      "worldX": -4141.2,
-      "worldY": -2197.8
+      "worldX": -4141.4,
+      "worldY": -2193.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4761,
+      "mapY": 0.8513,
+      "uiMap": 1413,
+      "worldX": -4139.2,
+      "worldY": -2201.8
      },
      {
       "instance": 1,
@@ -7504,14 +7702,30 @@
       "uiMap": 1413,
       "worldX": -4134.8,
       "worldY": -2197.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4747,
+      "mapY": 0.8486,
+      "uiMap": 1413,
+      "worldX": -4121.1,
+      "worldY": -2186.9
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4737,
+      "mapY": 0.8484,
+      "uiMap": 1413,
+      "worldX": -4119.6,
+      "worldY": -2177.5
      }
     ],
     "required": 5,
-    "sources": 1,
+    "sources": 2,
     "type": "monster"
    },
    "3": {
-    "gains": 1,
+    "gains": 2,
     "positions": [
      {
       "instance": 1,
@@ -7520,10 +7734,18 @@
       "uiMap": 1413,
       "worldX": -4180.1,
       "worldY": -2235.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4753,
+      "mapY": 0.8502,
+      "uiMap": 1413,
+      "worldX": -4131.7,
+      "worldY": -2193.1
      }
     ],
     "required": 1,
-    "sources": 1,
+    "sources": 2,
     "type": "item"
    }
   },
@@ -8581,6 +8803,72 @@
     "type": "item"
    }
   },
+  "868": {
+   "1": {
+    "gains": 12,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4444,
+      "mapY": 0.7268,
+      "uiMap": 1413,
+      "worldX": -3297.9,
+      "worldY": -1880
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4285,
+      "mapY": 0.7148,
+      "uiMap": 1413,
+      "worldX": -3216.9,
+      "worldY": -1719.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4314,
+      "mapY": 0.7096,
+      "uiMap": 1413,
+      "worldX": -3181.9,
+      "worldY": -1748.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4359,
+      "mapY": 0.7022,
+      "uiMap": 1413,
+      "worldX": -3131.8,
+      "worldY": -1794.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4294,
+      "mapY": 0.6982,
+      "uiMap": 1413,
+      "worldX": -3104.9,
+      "worldY": -1728.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4343,
+      "mapY": 0.6979,
+      "uiMap": 1413,
+      "worldX": -3103,
+      "worldY": -1778.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4299,
+      "mapY": 0.6965,
+      "uiMap": 1413,
+      "worldX": -3093.4,
+      "worldY": -1733.1
+     }
+    ],
+    "required": 12,
+    "sources": 1,
+    "type": "item"
+   }
+  },
   "869": {
    "1": {
     "gains": 36,
@@ -9469,7 +9757,7 @@
   },
   "879": {
    "1": {
-    "gains": 1,
+    "gains": 2,
     "positions": [
      {
       "instance": 1,
@@ -9478,14 +9766,22 @@
       "uiMap": 1413,
       "worldX": -3820.6,
       "worldY": -1787.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4475,
+      "mapY": 0.7981,
+      "uiMap": 1413,
+      "worldX": -3780,
+      "worldY": -1911.7
      }
     ],
     "required": 1,
-    "sources": 1,
+    "sources": 2,
     "type": "item"
    },
    "2": {
-    "gains": 1,
+    "gains": 2,
     "positions": [
      {
       "instance": 1,
@@ -9494,14 +9790,22 @@
       "uiMap": 1413,
       "worldX": -4036.1,
       "worldY": -1806.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.437,
+      "mapY": 0.8331,
+      "uiMap": 1413,
+      "worldX": -4016,
+      "worldY": -1805.7
      }
     ],
     "required": 1,
-    "sources": 1,
+    "sources": 2,
     "type": "item"
    },
    "3": {
-    "gains": 1,
+    "gains": 2,
     "positions": [
      {
       "instance": 1,
@@ -9513,7 +9817,7 @@
      }
     ],
     "required": 1,
-    "sources": 1,
+    "sources": 2,
     "type": "item"
    }
   },
@@ -9991,6 +10295,56 @@
     "required": 6,
     "sources": 1,
     "type": "monster"
+   }
+  },
+  "893": {
+   "1": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4375,
+      "mapY": 0.8082,
+      "uiMap": 1413,
+      "worldX": -3847.8,
+      "worldY": -1810.9
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   },
+   "2": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4434,
+      "mapY": 0.8349,
+      "uiMap": 1413,
+      "worldX": -4028,
+      "worldY": -1870.6
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   },
+   "3": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4095,
+      "mapY": 0.8083,
+      "uiMap": 1413,
+      "worldX": -3848.3,
+      "worldY": -1527
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
    }
   },
   "895": {
@@ -10609,6 +10963,370 @@
     "required": 1,
     "sources": 2,
     "type": "item"
+   }
+  },
+  "1058": {
+   "1": {
+    "gains": 5,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4793,
+      "mapY": 0.3485,
+      "uiMap": 1442,
+      "worldX": 1781.8,
+      "worldY": 905.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.5073,
+      "mapY": 0.3432,
+      "uiMap": 1442,
+      "worldX": 1799.1,
+      "worldY": 768.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4755,
+      "mapY": 0.3315,
+      "uiMap": 1442,
+      "worldX": 1837.2,
+      "worldY": 923.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3867,
+      "mapY": 0.1868,
+      "uiMap": 1442,
+      "worldX": 2308.2,
+      "worldY": 1357.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3229,
+      "mapY": 0.1646,
+      "uiMap": 1442,
+      "worldX": 2380.7,
+      "worldY": 1668.9
+     }
+    ],
+    "required": 5,
+    "sources": 1,
+    "type": "item"
+   },
+   "2": {
+    "gains": 5,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.358,
+      "mapY": 0.1737,
+      "uiMap": 1442,
+      "worldX": 2351.1,
+      "worldY": 1497.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.326,
+      "mapY": 0.1067,
+      "uiMap": 1442,
+      "worldX": 2569.1,
+      "worldY": 1654.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3208,
+      "mapY": 0.103,
+      "uiMap": 1442,
+      "worldX": 2581.3,
+      "worldY": 1679.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3163,
+      "mapY": 0.0944,
+      "uiMap": 1442,
+      "worldX": 2609.3,
+      "worldY": 1701.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3301,
+      "mapY": 0.0886,
+      "uiMap": 1442,
+      "worldX": 2628,
+      "worldY": 1633.7
+     }
+    ],
+    "required": 5,
+    "sources": 1,
+    "type": "item"
+   },
+   "3": {
+    "gains": 30,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4785,
+      "mapY": 0.3654,
+      "uiMap": 1442,
+      "worldX": 1726.9,
+      "worldY": 909.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4915,
+      "mapY": 0.3489,
+      "uiMap": 1442,
+      "worldX": 1780.5,
+      "worldY": 845.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4685,
+      "mapY": 0.3153,
+      "uiMap": 1442,
+      "worldX": 1890,
+      "worldY": 957.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4685,
+      "mapY": 0.3029,
+      "uiMap": 1442,
+      "worldX": 1930.5,
+      "worldY": 958.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4672,
+      "mapY": 0.28,
+      "uiMap": 1442,
+      "worldX": 2004.9,
+      "worldY": 964.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4647,
+      "mapY": 0.2719,
+      "uiMap": 1442,
+      "worldX": 2031.4,
+      "worldY": 976.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4429,
+      "mapY": 0.251,
+      "uiMap": 1442,
+      "worldX": 2099.4,
+      "worldY": 1083.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4489,
+      "mapY": 0.2434,
+      "uiMap": 1442,
+      "worldX": 2124.2,
+      "worldY": 1053.9
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4486,
+      "mapY": 0.2385,
+      "uiMap": 1442,
+      "worldX": 2140,
+      "worldY": 1055.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4507,
+      "mapY": 0.2296,
+      "uiMap": 1442,
+      "worldX": 2169,
+      "worldY": 1045.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4526,
+      "mapY": 0.2242,
+      "uiMap": 1442,
+      "worldX": 2186.5,
+      "worldY": 1035.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4543,
+      "mapY": 0.2207,
+      "uiMap": 1442,
+      "worldX": 2198.2,
+      "worldY": 1027.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4519,
+      "mapY": 0.2138,
+      "uiMap": 1442,
+      "worldX": 2220.5,
+      "worldY": 1039.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4547,
+      "mapY": 0.2089,
+      "uiMap": 1442,
+      "worldX": 2236.3,
+      "worldY": 1025.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3481,
+      "mapY": 0.1684,
+      "uiMap": 1442,
+      "worldX": 2368.4,
+      "worldY": 1545.7
+     }
+    ],
+    "required": 30,
+    "sources": 1,
+    "type": "item"
+   },
+   "4": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.3583,
+      "mapY": 0.1775,
+      "uiMap": 1442,
+      "worldX": 2338.7,
+      "worldY": 1496
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "1087": {
+   "1": {
+    "gains": 4,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.3624,
+      "mapY": 0.1302,
+      "uiMap": 1442,
+      "worldX": 2492.8,
+      "worldY": 1475.9
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3789,
+      "mapY": 0.1221,
+      "uiMap": 1442,
+      "worldX": 2519,
+      "worldY": 1395.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3662,
+      "mapY": 0.1209,
+      "uiMap": 1442,
+      "worldX": 2523.1,
+      "worldY": 1457.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3548,
+      "mapY": 0.113,
+      "uiMap": 1442,
+      "worldX": 2548.6,
+      "worldY": 1513.1
+     }
+    ],
+    "required": 4,
+    "sources": 1,
+    "type": "monster"
+   },
+   "2": {
+    "gains": 4,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.3821,
+      "mapY": 0.1319,
+      "uiMap": 1442,
+      "worldX": 2487.3,
+      "worldY": 1380.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3648,
+      "mapY": 0.1305,
+      "uiMap": 1442,
+      "worldX": 2491.7,
+      "worldY": 1464.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3524,
+      "mapY": 0.1264,
+      "uiMap": 1442,
+      "worldX": 2505.1,
+      "worldY": 1524.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3537,
+      "mapY": 0.108,
+      "uiMap": 1442,
+      "worldX": 2565.1,
+      "worldY": 1518.6
+     }
+    ],
+    "required": 4,
+    "sources": 1,
+    "type": "monster"
+   },
+   "3": {
+    "gains": 4,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.3584,
+      "mapY": 0.1253,
+      "uiMap": 1442,
+      "worldX": 2508.6,
+      "worldY": 1495.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.345,
+      "mapY": 0.1224,
+      "uiMap": 1442,
+      "worldX": 2518.1,
+      "worldY": 1560.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3629,
+      "mapY": 0.1206,
+      "uiMap": 1442,
+      "worldX": 2524,
+      "worldY": 1473.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3491,
+      "mapY": 0.1181,
+      "uiMap": 1442,
+      "worldX": 2532.1,
+      "worldY": 1540.9
+     }
+    ],
+    "required": 4,
+    "sources": 1,
+    "type": "monster"
    }
   },
   "1204": {
@@ -11585,9 +12303,233 @@
     "type": "item"
    }
   },
+  "2202": {
+   "1": {
+    "gains": 12,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.361,
+      "mapY": 0.1266,
+      "uiMap": 1418,
+      "worldX": -6099.5,
+      "worldY": -2977.2
+     }
+    ],
+    "required": 12,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "2258": {
+   "1": {
+    "gains": 5,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.1608,
+      "mapY": 0.6181,
+      "uiMap": 1418,
+      "worldX": -6914.6,
+      "worldY": -2479.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.1811,
+      "mapY": 0.6143,
+      "uiMap": 1418,
+      "worldX": -6908.3,
+      "worldY": -2529.6
+     },
+     {
+      "instance": 0,
+      "mapX": 0.2685,
+      "mapY": 0.6125,
+      "uiMap": 1418,
+      "worldX": -6905.2,
+      "worldY": -2747.1
+     },
+     {
+      "instance": 0,
+      "mapX": 0.167,
+      "mapY": 0.5879,
+      "uiMap": 1418,
+      "worldX": -6864.5,
+      "worldY": -2494.7
+     },
+     {
+      "instance": 0,
+      "mapX": 0.1662,
+      "mapY": 0.5838,
+      "uiMap": 1418,
+      "worldX": -6857.7,
+      "worldY": -2492.7
+     }
+    ],
+    "required": 5,
+    "sources": 1,
+    "type": "item"
+   },
+   "2": {
+    "gains": 10,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.2411,
+      "mapY": 0.5778,
+      "uiMap": 1418,
+      "worldX": -6847.8,
+      "worldY": -2678.9
+     },
+     {
+      "instance": 0,
+      "mapX": 0.2678,
+      "mapY": 0.566,
+      "uiMap": 1418,
+      "worldX": -6828.2,
+      "worldY": -2745.4
+     },
+     {
+      "instance": 0,
+      "mapX": 0.1965,
+      "mapY": 0.5656,
+      "uiMap": 1418,
+      "worldX": -6827.5,
+      "worldY": -2567.8
+     },
+     {
+      "instance": 0,
+      "mapX": 0.2424,
+      "mapY": 0.5625,
+      "uiMap": 1418,
+      "worldX": -6822.3,
+      "worldY": -2682
+     },
+     {
+      "instance": 0,
+      "mapX": 0.2522,
+      "mapY": 0.5525,
+      "uiMap": 1418,
+      "worldX": -6805.8,
+      "worldY": -2706.6
+     },
+     {
+      "instance": 0,
+      "mapX": 0.1877,
+      "mapY": 0.5509,
+      "uiMap": 1418,
+      "worldX": -6803.2,
+      "worldY": -2546
+     },
+     {
+      "instance": 0,
+      "mapX": 0.2642,
+      "mapY": 0.5388,
+      "uiMap": 1418,
+      "worldX": -6783.1,
+      "worldY": -2736.3
+     }
+    ],
+    "required": 10,
+    "sources": 1,
+    "type": "item"
+   },
+   "3": {
+    "gains": 5,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.2144,
+      "mapY": 0.4639,
+      "uiMap": 1418,
+      "worldX": -6658.9,
+      "worldY": -2612.6
+     },
+     {
+      "instance": 0,
+      "mapX": 0.209,
+      "mapY": 0.4414,
+      "uiMap": 1418,
+      "worldX": -6621.6,
+      "worldY": -2599.1
+     },
+     {
+      "instance": 0,
+      "mapX": 0.1772,
+      "mapY": 0.4271,
+      "uiMap": 1418,
+      "worldX": -6597.9,
+      "worldY": -2520
+     },
+     {
+      "instance": 0,
+      "mapX": 0.1544,
+      "mapY": 0.4173,
+      "uiMap": 1418,
+      "worldX": -6581.6,
+      "worldY": -2463.2
+     }
+    ],
+    "required": 5,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "2283": {
+   "1": {
+    "gains": 1,
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "2339": {
+   "1": {
+    "gains": 1,
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   },
+   "2": {
+    "gains": 1,
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   },
+   "3": {
+    "gains": 1,
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   },
+   "4": {
+    "gains": 1,
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "2342": {
+   "1": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.3411,
+      "mapY": 0.1862,
+      "uiMap": 1418,
+      "worldX": -6198.4,
+      "worldY": -2927.7
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   }
+  },
   "2418": {
    "1": {
-    "gains": 11,
+    "gains": 14,
     "positions": [
      {
       "instance": 0,
@@ -11604,6 +12546,14 @@
       "uiMap": 1418,
       "worldX": -6111,
       "worldY": -3255.1
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3542,
+      "mapY": 0.1156,
+      "uiMap": 1418,
+      "worldX": -6081.2,
+      "worldY": -2960.2
      },
      {
       "instance": 0,
@@ -11647,11 +12597,11 @@
      }
     ],
     "required": 8,
-    "sources": 2,
+    "sources": 3,
     "type": "item"
    },
    "2": {
-    "gains": 13,
+    "gains": 16,
     "positions": [
      {
       "instance": 0,
@@ -11703,7 +12653,7 @@
      }
     ],
     "required": 8,
-    "sources": 2,
+    "sources": 3,
     "type": "item"
    }
   },
@@ -12469,6 +13419,162 @@
     "type": "item"
    }
   },
+  "3442": {
+   "1": {
+    "gains": 4,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.5515,
+      "mapY": 0.4573,
+      "uiMap": 1427,
+      "worldX": -6780.2,
+      "worldY": -1553.5
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5745,
+      "mapY": 0.4507,
+      "uiMap": 1427,
+      "worldX": -6770.4,
+      "worldY": -1604.7
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5462,
+      "mapY": 0.4358,
+      "uiMap": 1427,
+      "worldX": -6748.2,
+      "worldY": -1541.5
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5247,
+      "mapY": 0.3995,
+      "uiMap": 1427,
+      "worldX": -6694.2,
+      "worldY": -1493.8
+     }
+    ],
+    "required": 4,
+    "sources": 1,
+    "type": "item"
+   },
+   "2": {
+    "gains": 4,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.3113,
+      "mapY": 0.6936,
+      "uiMap": 1427,
+      "worldX": -7131.8,
+      "worldY": -1017.4
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4634,
+      "mapY": 0.5502,
+      "uiMap": 1427,
+      "worldX": -6918.4,
+      "worldY": -1356.8
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5515,
+      "mapY": 0.4573,
+      "uiMap": 1427,
+      "worldX": -6780.2,
+      "worldY": -1553.5
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5745,
+      "mapY": 0.4507,
+      "uiMap": 1427,
+      "worldX": -6770.4,
+      "worldY": -1604.7
+     }
+    ],
+    "required": 4,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "3443": {
+   "1": {
+    "gains": 8,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.3318,
+      "mapY": 0.5375,
+      "uiMap": 1427,
+      "worldX": -6899.5,
+      "worldY": -1063.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3344,
+      "mapY": 0.5241,
+      "uiMap": 1427,
+      "worldX": -6879.5,
+      "worldY": -1069.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3989,
+      "mapY": 0.5086,
+      "uiMap": 1427,
+      "worldX": -6856.5,
+      "worldY": -1213
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4051,
+      "mapY": 0.5054,
+      "uiMap": 1427,
+      "worldX": -6851.8,
+      "worldY": -1226.9
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3994,
+      "mapY": 0.4632,
+      "uiMap": 1427,
+      "worldX": -6789,
+      "worldY": -1214.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4329,
+      "mapY": 0.4275,
+      "uiMap": 1427,
+      "worldX": -6735.9,
+      "worldY": -1288.7
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4115,
+      "mapY": 0.4047,
+      "uiMap": 1427,
+      "worldX": -6701.9,
+      "worldY": -1241.1
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4901,
+      "mapY": 0.3698,
+      "uiMap": 1427,
+      "worldX": -6650.1,
+      "worldY": -1416.4
+     }
+    ],
+    "required": 8,
+    "sources": 1,
+    "type": "item"
+   }
+  },
   "3636": {
    "1": {
     "gains": 1,
@@ -12759,6 +13865,22 @@
      }
     ],
     "required": 20,
+    "sources": 1,
+    "type": "item"
+   },
+   "3": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.5405,
+      "mapY": 0.5586,
+      "uiMap": 1445,
+      "worldX": -3988.4,
+      "worldY": -3812.7
+     }
+    ],
+    "required": 1,
     "sources": 1,
     "type": "item"
    }
@@ -13579,6 +14701,384 @@
     "type": "monster"
    }
   },
+  "6282": {
+   "1": {
+    "gains": 3,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.307,
+      "mapY": 0.6397,
+      "uiMap": 1442,
+      "worldX": 833.6,
+      "worldY": 1746.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3032,
+      "mapY": 0.6357,
+      "uiMap": 1442,
+      "worldX": 846.7,
+      "worldY": 1765.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3561,
+      "mapY": 0.632,
+      "uiMap": 1442,
+      "worldX": 858.8,
+      "worldY": 1506.6
+     }
+    ],
+    "required": 7,
+    "sources": 1,
+    "type": "monster"
+   },
+   "2": {
+    "gains": 6,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.3194,
+      "mapY": 0.6603,
+      "uiMap": 1442,
+      "worldX": 766.7,
+      "worldY": 1686
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3244,
+      "mapY": 0.6557,
+      "uiMap": 1442,
+      "worldX": 781.5,
+      "worldY": 1661.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.321,
+      "mapY": 0.6541,
+      "uiMap": 1442,
+      "worldX": 786.8,
+      "worldY": 1678.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3119,
+      "mapY": 0.6424,
+      "uiMap": 1442,
+      "worldX": 825,
+      "worldY": 1722.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3258,
+      "mapY": 0.6322,
+      "uiMap": 1442,
+      "worldX": 858.2,
+      "worldY": 1654.9
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3561,
+      "mapY": 0.6317,
+      "uiMap": 1442,
+      "worldX": 859.7,
+      "worldY": 1507.1
+     }
+    ],
+    "required": 7,
+    "sources": 1,
+    "type": "monster"
+   },
+   "3": {
+    "gains": 3,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.3699,
+      "mapY": 0.7045,
+      "uiMap": 1442,
+      "worldX": 622.8,
+      "worldY": 1439.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.37,
+      "mapY": 0.6964,
+      "uiMap": 1442,
+      "worldX": 648.9,
+      "worldY": 1439.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3701,
+      "mapY": 0.677,
+      "uiMap": 1442,
+      "worldX": 712.2,
+      "worldY": 1438.5
+     }
+    ],
+    "required": 7,
+    "sources": 1,
+    "type": "monster"
+   }
+  },
+  "6284": {
+   "1": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.524,
+      "mapY": 0.718,
+      "uiMap": 1442,
+      "worldX": 578.8,
+      "worldY": 687.1
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "6301": {
+   "1": {
+    "gains": 10,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.498,
+      "mapY": 0.4511,
+      "uiMap": 1442,
+      "worldX": 1447.7,
+      "worldY": 814
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4793,
+      "mapY": 0.4431,
+      "uiMap": 1442,
+      "worldX": 1473.7,
+      "worldY": 905.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4901,
+      "mapY": 0.4383,
+      "uiMap": 1442,
+      "worldX": 1489.4,
+      "worldY": 852.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4887,
+      "mapY": 0.4376,
+      "uiMap": 1442,
+      "worldX": 1491.8,
+      "worldY": 859.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4966,
+      "mapY": 0.4323,
+      "uiMap": 1442,
+      "worldX": 1509,
+      "worldY": 820.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.458,
+      "mapY": 0.4307,
+      "uiMap": 1442,
+      "worldX": 1514.2,
+      "worldY": 1009.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4595,
+      "mapY": 0.407,
+      "uiMap": 1442,
+      "worldX": 1591.3,
+      "worldY": 1001.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4633,
+      "mapY": 0.396,
+      "uiMap": 1442,
+      "worldX": 1627.2,
+      "worldY": 983.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.5045,
+      "mapY": 0.3735,
+      "uiMap": 1442,
+      "worldX": 1700.6,
+      "worldY": 782.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.506,
+      "mapY": 0.3663,
+      "uiMap": 1442,
+      "worldX": 1723.9,
+      "worldY": 774.6
+     }
+    ],
+    "required": 10,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "6381": {
+   "1": {
+    "gains": 8,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.3375,
+      "mapY": 0.7288,
+      "uiMap": 1442,
+      "worldX": 543.5,
+      "worldY": 1597.9
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3684,
+      "mapY": 0.7206,
+      "uiMap": 1442,
+      "worldX": 570.2,
+      "worldY": 1446.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.336,
+      "mapY": 0.7079,
+      "uiMap": 1442,
+      "worldX": 611.7,
+      "worldY": 1605
+     },
+     {
+      "instance": 1,
+      "mapX": 0.322,
+      "mapY": 0.7002,
+      "uiMap": 1442,
+      "worldX": 636.5,
+      "worldY": 1673.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.309,
+      "mapY": 0.6656,
+      "uiMap": 1442,
+      "worldX": 749.3,
+      "worldY": 1736.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.361,
+      "mapY": 0.6534,
+      "uiMap": 1442,
+      "worldX": 789,
+      "worldY": 1483.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.2923,
+      "mapY": 0.6369,
+      "uiMap": 1442,
+      "worldX": 842.7,
+      "worldY": 1818.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3529,
+      "mapY": 0.6362,
+      "uiMap": 1442,
+      "worldX": 845.2,
+      "worldY": 1522.6
+     }
+    ],
+    "required": 10,
+    "sources": 1,
+    "type": "object"
+   }
+  },
+  "6393": {
+   "1": {
+    "gains": 8,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.3325,
+      "mapY": 0.7431,
+      "uiMap": 1442,
+      "worldX": 496.9,
+      "worldY": 1622.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3567,
+      "mapY": 0.7343,
+      "uiMap": 1442,
+      "worldX": 525.5,
+      "worldY": 1503.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3653,
+      "mapY": 0.7147,
+      "uiMap": 1442,
+      "worldX": 589.3,
+      "worldY": 1461.9
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3369,
+      "mapY": 0.7132,
+      "uiMap": 1442,
+      "worldX": 594.3,
+      "worldY": 1600.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3332,
+      "mapY": 0.7061,
+      "uiMap": 1442,
+      "worldX": 617.4,
+      "worldY": 1618.9
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3583,
+      "mapY": 0.6541,
+      "uiMap": 1442,
+      "worldX": 786.8,
+      "worldY": 1496.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3437,
+      "mapY": 0.6397,
+      "uiMap": 1442,
+      "worldX": 833.6,
+      "worldY": 1567.3
+     },
+     {
+      "instance": 1,
+      "mapX": 0.454,
+      "mapY": 0.4328,
+      "uiMap": 1442,
+      "worldX": 1507.5,
+      "worldY": 1029
+     }
+    ],
+    "required": 10,
+    "sources": 1,
+    "type": "item"
+   }
+  },
   "6502": {
    "1": {
     "gains": 1,
@@ -13667,6 +15167,24 @@
     "required": 9,
     "sources": 1,
     "type": "monster"
+   }
+  },
+  "6543": {
+   "1": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.7106,
+      "mapY": 0.6836,
+      "uiMap": 1440,
+      "worldX": 2045.4,
+      "worldY": -2397.8
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
    }
   },
   "6626": {
@@ -13937,7 +15455,7 @@
   },
   "7723": {
    "1": {
-    "gains": 9,
+    "gains": 20,
     "positions": [
      {
       "instance": 0,
@@ -13965,6 +15483,14 @@
      },
      {
       "instance": 0,
+      "mapX": 0.3753,
+      "mapY": 0.4665,
+      "uiMap": 1427,
+      "worldX": -6793.9,
+      "worldY": -1160.4
+     },
+     {
+      "instance": 0,
       "mapX": 0.3318,
       "mapY": 0.4592,
       "uiMap": 1427,
@@ -13973,11 +15499,27 @@
      },
      {
       "instance": 0,
+      "mapX": 0.4114,
+      "mapY": 0.4574,
+      "uiMap": 1427,
+      "worldX": -6780.4,
+      "worldY": -1240.8
+     },
+     {
+      "instance": 0,
       "mapX": 0.3352,
       "mapY": 0.4519,
       "uiMap": 1427,
       "worldX": -6772.1,
       "worldY": -1070.8
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3896,
+      "mapY": 0.4503,
+      "uiMap": 1427,
+      "worldX": -6769.8,
+      "worldY": -1192.3
      },
      {
       "instance": 0,
@@ -14005,11 +15547,75 @@
      },
      {
       "instance": 0,
+      "mapX": 0.3673,
+      "mapY": 0.4377,
+      "uiMap": 1427,
+      "worldX": -6751,
+      "worldY": -1142.4
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4406,
+      "mapY": 0.4309,
+      "uiMap": 1427,
+      "worldX": -6741,
+      "worldY": -1306.1
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3764,
+      "mapY": 0.4278,
+      "uiMap": 1427,
+      "worldX": -6736.4,
+      "worldY": -1162.8
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4302,
+      "mapY": 0.4211,
+      "uiMap": 1427,
+      "worldX": -6726.4,
+      "worldY": -1282.7
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4666,
+      "mapY": 0.4152,
+      "uiMap": 1427,
+      "worldX": -6717.7,
+      "worldY": -1364.1
+     },
+     {
+      "instance": 0,
       "mapX": 0.3674,
       "mapY": 0.4099,
       "uiMap": 1427,
       "worldX": -6709.7,
       "worldY": -1142.7
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4637,
+      "mapY": 0.3988,
+      "uiMap": 1427,
+      "worldX": -6693.2,
+      "worldY": -1357.5
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4954,
+      "mapY": 0.38,
+      "uiMap": 1427,
+      "worldX": -6665.2,
+      "worldY": -1428.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4788,
+      "mapY": 0.3785,
+      "uiMap": 1427,
+      "worldX": -6663,
+      "worldY": -1391.2
      }
     ],
     "required": 20,
@@ -14019,8 +15625,48 @@
   },
   "7724": {
    "1": {
-    "gains": 7,
+    "gains": 20,
     "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.2916,
+      "mapY": 0.7398,
+      "uiMap": 1427,
+      "worldX": -7200.5,
+      "worldY": -973.6
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3138,
+      "mapY": 0.6957,
+      "uiMap": 1427,
+      "worldX": -7134.8,
+      "worldY": -1023
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4407,
+      "mapY": 0.6892,
+      "uiMap": 1427,
+      "worldX": -7125.2,
+      "worldY": -1306.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3221,
+      "mapY": 0.6577,
+      "uiMap": 1427,
+      "worldX": -7078.3,
+      "worldY": -1041.6
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3125,
+      "mapY": 0.6042,
+      "uiMap": 1427,
+      "worldX": -6998.8,
+      "worldY": -1020.1
+     },
      {
       "instance": 0,
       "mapX": 0.2953,
@@ -14028,6 +15674,30 @@
       "uiMap": 1427,
       "worldX": -6954.7,
       "worldY": -981.8
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3117,
+      "mapY": 0.5628,
+      "uiMap": 1427,
+      "worldX": -6937.1,
+      "worldY": -1018.3
+     },
+     {
+      "instance": 0,
+      "mapX": 0.2793,
+      "mapY": 0.5422,
+      "uiMap": 1427,
+      "worldX": -6906.6,
+      "worldY": -946.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.2944,
+      "mapY": 0.541,
+      "uiMap": 1427,
+      "worldX": -6904.7,
+      "worldY": -979.9
      },
      {
       "instance": 0,
@@ -14044,6 +15714,14 @@
       "uiMap": 1427,
       "worldX": -6885.8,
       "worldY": -1022.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.266,
+      "mapY": 0.4932,
+      "uiMap": 1427,
+      "worldX": -6833.6,
+      "worldY": -916.3
      },
      {
       "instance": 0,
@@ -14071,6 +15749,38 @@
      },
      {
       "instance": 0,
+      "mapX": 0.3233,
+      "mapY": 0.4156,
+      "uiMap": 1427,
+      "worldX": -6718.2,
+      "worldY": -1044.3
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3032,
+      "mapY": 0.412,
+      "uiMap": 1427,
+      "worldX": -6712.9,
+      "worldY": -999.4
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3935,
+      "mapY": 0.4063,
+      "uiMap": 1427,
+      "worldX": -6704.4,
+      "worldY": -1201
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3208,
+      "mapY": 0.4051,
+      "uiMap": 1427,
+      "worldX": -6702.6,
+      "worldY": -1038.7
+     },
+     {
+      "instance": 0,
       "mapX": 0.3628,
       "mapY": 0.3553,
       "uiMap": 1427,
@@ -14084,6 +15794,22 @@
    }
   },
   "7728": {
+   "1": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.423,
+      "mapY": 0.5053,
+      "uiMap": 1427,
+      "worldX": -6851.6,
+      "worldY": -1266.8
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   },
    "2": {
     "gains": 1,
     "positions": [
@@ -14103,7 +15829,7 @@
   },
   "7729": {
    "1": {
-    "gains": 4,
+    "gains": 15,
     "positions": [
      {
       "instance": 0,
@@ -14123,6 +15849,14 @@
      },
      {
       "instance": 0,
+      "mapX": 0.4039,
+      "mapY": 0.5026,
+      "uiMap": 1427,
+      "worldX": -6847.6,
+      "worldY": -1224.1
+     },
+     {
+      "instance": 0,
       "mapX": 0.5552,
       "mapY": 0.4794,
       "uiMap": 1427,
@@ -14136,6 +15870,78 @@
       "uiMap": 1427,
       "worldX": -6802.2,
       "worldY": -1124.8
+     },
+     {
+      "instance": 0,
+      "mapX": 0.3535,
+      "mapY": 0.4546,
+      "uiMap": 1427,
+      "worldX": -6776.2,
+      "worldY": -1111.7
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4189,
+      "mapY": 0.4185,
+      "uiMap": 1427,
+      "worldX": -6722.5,
+      "worldY": -1257.7
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4157,
+      "mapY": 0.415,
+      "uiMap": 1427,
+      "worldX": -6717.4,
+      "worldY": -1250.4
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5072,
+      "mapY": 0.4124,
+      "uiMap": 1427,
+      "worldX": -6713.5,
+      "worldY": -1454.6
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5057,
+      "mapY": 0.4078,
+      "uiMap": 1427,
+      "worldX": -6706.6,
+      "worldY": -1451.3
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5108,
+      "mapY": 0.3943,
+      "uiMap": 1427,
+      "worldX": -6686.5,
+      "worldY": -1462.6
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5018,
+      "mapY": 0.3891,
+      "uiMap": 1427,
+      "worldX": -6678.8,
+      "worldY": -1442.5
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4689,
+      "mapY": 0.3738,
+      "uiMap": 1427,
+      "worldX": -6656,
+      "worldY": -1369.1
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4572,
+      "mapY": 0.3645,
+      "uiMap": 1427,
+      "worldX": -6642.2,
+      "worldY": -1343.1
      }
     ],
     "required": 15,
@@ -14143,7 +15949,7 @@
     "type": "monster"
    },
    "2": {
-    "gains": 13,
+    "gains": 15,
     "positions": [
      {
       "instance": 0,
@@ -14187,11 +15993,27 @@
      },
      {
       "instance": 0,
+      "mapX": 0.4396,
+      "mapY": 0.517,
+      "uiMap": 1427,
+      "worldX": -6869,
+      "worldY": -1303.8
+     },
+     {
+      "instance": 0,
       "mapX": 0.3934,
       "mapY": 0.5134,
       "uiMap": 1427,
       "worldX": -6863.7,
       "worldY": -1200.6
+     },
+     {
+      "instance": 0,
+      "mapX": 0.4172,
+      "mapY": 0.5034,
+      "uiMap": 1427,
+      "worldX": -6848.8,
+      "worldY": -1253.8
      },
      {
       "instance": 0,
@@ -15159,6 +16981,172 @@
      }
     ],
     "required": 1,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "84211": {
+   "1": {
+    "gains": 4,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.5314,
+      "mapY": 0.2681,
+      "uiMap": 1428,
+      "worldX": -7554.7,
+      "worldY": -1823.3
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5314,
+      "mapY": 0.2623,
+      "uiMap": 1428,
+      "worldX": -7543.3,
+      "worldY": -1823.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5247,
+      "mapY": 0.2505,
+      "uiMap": 1428,
+      "worldX": -7520.2,
+      "worldY": -1803.7
+     }
+    ],
+    "required": 5,
+    "sources": 1,
+    "type": "item"
+   },
+   "2": {
+    "gains": 5,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.5249,
+      "mapY": 0.2525,
+      "uiMap": 1428,
+      "worldX": -7524.1,
+      "worldY": -1804.2
+     },
+     {
+      "instance": 0,
+      "mapX": 0.529,
+      "mapY": 0.2483,
+      "uiMap": 1428,
+      "worldX": -7515.9,
+      "worldY": -1816.3
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5333,
+      "mapY": 0.2427,
+      "uiMap": 1428,
+      "worldX": -7505,
+      "worldY": -1828.8
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5345,
+      "mapY": 0.2379,
+      "uiMap": 1428,
+      "worldX": -7495.7,
+      "worldY": -1832.4
+     },
+     {
+      "instance": 0,
+      "mapX": 0.5303,
+      "mapY": 0.2377,
+      "uiMap": 1428,
+      "worldX": -7495.2,
+      "worldY": -1820.1
+     }
+    ],
+    "required": 5,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "84213": {
+   "1": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.5371,
+      "mapY": 0.397,
+      "uiMap": 1436,
+      "worldX": -10326.4,
+      "worldY": 1136.8
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "monster"
+   }
+  },
+  "86576": {
+   "1": {
+    "gains": 10,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.3699,
+      "mapY": 0.7036,
+      "uiMap": 1442,
+      "worldX": 625.5,
+      "worldY": 1439.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3191,
+      "mapY": 0.6606,
+      "uiMap": 1442,
+      "worldX": 765.7,
+      "worldY": 1687.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3244,
+      "mapY": 0.6559,
+      "uiMap": 1442,
+      "worldX": 780.9,
+      "worldY": 1661.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.321,
+      "mapY": 0.6542,
+      "uiMap": 1442,
+      "worldX": 786.5,
+      "worldY": 1678.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3107,
+      "mapY": 0.644,
+      "uiMap": 1442,
+      "worldX": 819.7,
+      "worldY": 1728.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3255,
+      "mapY": 0.6324,
+      "uiMap": 1442,
+      "worldX": 857.4,
+      "worldY": 1656.2
+     },
+     {
+      "instance": 1,
+      "mapX": 0.3561,
+      "mapY": 0.6317,
+      "uiMap": 1442,
+      "worldX": 859.7,
+      "worldY": 1507.1
+     }
+    ],
+    "required": 15,
     "sources": 1,
     "type": "item"
    }
@@ -16413,6 +18401,24 @@
     "type": "item"
    }
   },
+  "94239": {
+   "2": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.5345,
+      "mapY": 0.6551,
+      "uiMap": 1454,
+      "worldX": 1661.1,
+      "worldY": -4430.2
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   }
+  },
   "94249": {
    "2": {
     "gains": 1,
@@ -16424,6 +18430,24 @@
       "uiMap": 1454,
       "worldX": 1657.1,
       "worldY": -4431.2
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "94270": {
+   "2": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.5345,
+      "mapY": 0.6551,
+      "uiMap": 1454,
+      "worldX": 1661.1,
+      "worldY": -4430.2
      }
     ],
     "required": 1,
@@ -16460,6 +18484,24 @@
       "uiMap": 1454,
       "worldX": 1660.8,
       "worldY": -4429.9
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "94355": {
+   "2": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.533,
+      "mapY": 0.6584,
+      "uiMap": 1454,
+      "worldX": 1658,
+      "worldY": -4428.2
      }
     ],
     "required": 1,
@@ -17839,6 +19881,40 @@
     "type": "item"
    }
   },
+  "97250": {
+   "1": {
+    "gains": 2,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4872,
+      "mapY": 0.7726,
+      "uiMap": 1413,
+      "worldX": -3607.2,
+      "worldY": -2314
+     }
+    ],
+    "required": 2,
+    "sources": 1,
+    "type": "monster"
+   },
+   "2": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4875,
+      "mapY": 0.7728,
+      "uiMap": 1413,
+      "worldX": -3608.5,
+      "worldY": -2316.6
+     }
+    ],
+    "required": 1,
+    "sources": 1,
+    "type": "monster"
+   }
+  },
   "97253": {
    "1": {
     "gains": 15,
@@ -18075,6 +20151,104 @@
     "type": "monster"
    }
   },
+  "97538": {
+   "1": {
+    "gains": 30,
+    "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4904,
+      "mapY": 0.4263,
+      "uiMap": 1442,
+      "worldX": 1528.6,
+      "worldY": 851.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4897,
+      "mapY": 0.4208,
+      "uiMap": 1442,
+      "worldX": 1546.4,
+      "worldY": 854.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.492,
+      "mapY": 0.416,
+      "uiMap": 1442,
+      "worldX": 1562,
+      "worldY": 843.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4949,
+      "mapY": 0.4118,
+      "uiMap": 1442,
+      "worldX": 1575.8,
+      "worldY": 828.9
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4984,
+      "mapY": 0.4063,
+      "uiMap": 1442,
+      "worldX": 1593.8,
+      "worldY": 811.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4954,
+      "mapY": 0.4057,
+      "uiMap": 1442,
+      "worldX": 1595.6,
+      "worldY": 826.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4993,
+      "mapY": 0.4035,
+      "uiMap": 1442,
+      "worldX": 1602.8,
+      "worldY": 807.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.497,
+      "mapY": 0.3984,
+      "uiMap": 1442,
+      "worldX": 1619.5,
+      "worldY": 818.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4942,
+      "mapY": 0.3984,
+      "uiMap": 1442,
+      "worldX": 1619.5,
+      "worldY": 832.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4957,
+      "mapY": 0.3898,
+      "uiMap": 1442,
+      "worldX": 1647.4,
+      "worldY": 825.1
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4934,
+      "mapY": 0.3819,
+      "uiMap": 1442,
+      "worldX": 1673,
+      "worldY": 836.2
+     }
+    ],
+    "required": 30,
+    "sources": 1,
+    "type": "item"
+   }
+  },
   "97617": {
    "1": {
     "gains": 8,
@@ -18193,8 +20367,40 @@
   },
   "98093": {
    "1": {
-    "gains": 7,
+    "gains": 14,
     "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4728,
+      "mapY": 0.8178,
+      "uiMap": 1413,
+      "worldX": -3912.8,
+      "worldY": -2168.4
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4733,
+      "mapY": 0.8175,
+      "uiMap": 1413,
+      "worldX": -3910.7,
+      "worldY": -2173.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.468,
+      "mapY": 0.8156,
+      "uiMap": 1413,
+      "worldX": -3897.6,
+      "worldY": -2119.8
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4654,
+      "mapY": 0.8116,
+      "uiMap": 1413,
+      "worldX": -3870.9,
+      "worldY": -2093.6
+     },
      {
       "instance": 1,
       "mapX": 0.4801,
@@ -18213,11 +20419,27 @@
      },
      {
       "instance": 1,
+      "mapX": 0.465,
+      "mapY": 0.8022,
+      "uiMap": 1413,
+      "worldX": -3807.2,
+      "worldY": -2089
+     },
+     {
+      "instance": 1,
       "mapX": 0.4803,
       "mapY": 0.7964,
       "uiMap": 1413,
       "worldX": -3768.4,
       "worldY": -2244.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4731,
+      "mapY": 0.796,
+      "uiMap": 1413,
+      "worldX": -3765.4,
+      "worldY": -2171
      },
      {
       "instance": 1,
@@ -18237,12 +20459,20 @@
      }
     ],
     "required": 7,
-    "sources": 1,
+    "sources": 2,
     "type": "monster"
    },
    "2": {
-    "gains": 7,
+    "gains": 14,
     "positions": [
+     {
+      "instance": 1,
+      "mapX": 0.4644,
+      "mapY": 0.8081,
+      "uiMap": 1413,
+      "worldX": -3847,
+      "worldY": -2083.5
+     },
      {
       "instance": 1,
       "mapX": 0.4672,
@@ -18285,6 +20515,14 @@
      },
      {
       "instance": 1,
+      "mapX": 0.4785,
+      "mapY": 0.7996,
+      "uiMap": 1413,
+      "worldX": -3789.9,
+      "worldY": -2225.9
+     },
+     {
+      "instance": 1,
       "mapX": 0.4798,
       "mapY": 0.7961,
       "uiMap": 1413,
@@ -18293,15 +20531,55 @@
      },
      {
       "instance": 1,
+      "mapX": 0.4745,
+      "mapY": 0.7941,
+      "uiMap": 1413,
+      "worldX": -3752.8,
+      "worldY": -2185.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4821,
+      "mapY": 0.7935,
+      "uiMap": 1413,
+      "worldX": -3748.9,
+      "worldY": -2262.7
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4789,
+      "mapY": 0.7914,
+      "uiMap": 1413,
+      "worldX": -3734.2,
+      "worldY": -2229.5
+     },
+     {
+      "instance": 1,
+      "mapX": 0.4762,
+      "mapY": 0.7827,
+      "uiMap": 1413,
+      "worldX": -3675.9,
+      "worldY": -2202.6
+     },
+     {
+      "instance": 1,
       "mapX": 0.4768,
       "mapY": 0.7791,
       "uiMap": 1413,
       "worldX": -3651.5,
       "worldY": -2208.6
+     },
+     {
+      "instance": 1,
+      "mapX": 0.475,
+      "mapY": 0.7713,
+      "uiMap": 1413,
+      "worldX": -3598.6,
+      "worldY": -2190
      }
     ],
     "required": 7,
-    "sources": 1,
+    "sources": 2,
     "type": "monster"
    }
   },
@@ -18389,6 +20667,24 @@
      }
     ],
     "required": 8,
+    "sources": 1,
+    "type": "item"
+   }
+  },
+  "99127": {
+   "1": {
+    "gains": 1,
+    "positions": [
+     {
+      "instance": 0,
+      "mapX": 0.4766,
+      "mapY": 0.6378,
+      "uiMap": 1429,
+      "worldX": -9415.8,
+      "worldY": -118.9
+     }
+    ],
+    "required": 7,
     "sources": 1,
     "type": "item"
    }
@@ -18487,7 +20783,7 @@
   },
   "100361": {
    "1": {
-    "gains": 2,
+    "gains": 3,
     "positions": [
      {
       "instance": 1,
